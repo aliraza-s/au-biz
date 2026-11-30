@@ -31,21 +31,32 @@ Never invent prices, awards, licences, staff names or services. Only use what a 
 Ratings rule: show the star rating only if it is 4.5★ or higher with no pattern of bad reviews;
 otherwise omit "rating"/"reviewCount" from the JSON and only show the good reviews (reviewsSub "From Google reviews.").
 
-## 3. Build
+## 3. Build (Node.js + React)
+The sites are built with **React** (Node.js + Vite): every page is prerendered with React at build time and
+hydrated in the browser (menu, scroll reveal and the quote form run in React). Do NOT hand-write HTML and do not
+use any other generator.
+- Once per run: `cd _builder && npm ci` (Node 18+).
 - Write _builder/sites/<slug>.json by copying the structure of an existing JSON file in that folder.
   slug = business name + town, lowercase-hyphenated (e.g. hp-roofing-gympie).
-- Every site must look DIFFERENT: new palette, Google Font pair, logo icon (see _builder/icons.py; add a simple SVG
-  icon there if none suits), and set theme.layout (options in the docstring at the top of build.py:
+- Every site must look DIFFERENT: new palette, Google Font pair, logo icon (see _builder/src/icons.js; add a simple
+  SVG icon there if none suits), and set theme.layout (options in the comment at the top of _builder/build.mjs:
   nav, hero, stats, services, why, gallery, reviews, hours, cta, footer, pagehead, decor, btn, order, eyebrow).
   Run `grep -h '"hero"\|"services"\|"nav"' _builder/sites/*.json | sort | uniq -c` and pick combinations the
   5 sites of the day don't share with each other or with recent sites of the same trade.
-- Photos: real photos beat stock — if <slug>/img/ exists build.py uses it. Otherwise Unsplash IDs that match the
+- Components live in _builder/src/App.jsx (pages + sections), styles in _builder/src/css.js. Change those only if a
+  site genuinely needs something new, and then rebuild ALL sites (`node build.mjs`) so every site stays in sync.
+- Photos: real photos beat stock — if <slug>/img/ exists the build uses it. Otherwise Unsplash IDs that match the
   trade, found by WebFetch of https://unsplash.com/s/photos/<keyword>; use only IDs from images.unsplash.com
   (never plus.unsplash.com).
 - Footer credit is automatic ("Developed with ❤ by Mr. Developer" -> gemprogrammers.com).
-- `python3 _builder/build.py _builder/sites/<slug>.json`, then screenshot index + contact + services at 390px and
-  1366px with Playwright (executablePath /opt/pw-browsers/chromium; stub external requests; force
-  `.rv-up{opacity:1}` because of scroll animations) and fix any horizontal overflow or broken layout.
+- Build: `cd _builder && node build.mjs sites/<slug1>.json sites/<slug2>.json ...` → writes ../<slug>/ with
+  index/services/about/contact/thanks.html, style.css and assets/app-*.js (the React bundle). Commit all of it
+  (node_modules and _builder/.build are git-ignored).
+- Check: serve the repo root (`python3 -m http.server 8765` from the repo root) and open each page with Playwright
+  (executablePath /opt/pw-browsers/chromium) at 390px and 1366px: no console errors from the site's own JS
+  (hydration errors = something differs between server and browser render), no horizontal overflow, burger menu
+  opens on mobile. Screenshot index + contact + services (force `.rv-up{opacity:1}` because of scroll animations)
+  and fix any broken layout.
 
 ## 4. Publish and record
 - One commit ("Add previews: <names>") and push to main.

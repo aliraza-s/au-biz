@@ -1,4 +1,3 @@
-
 :root{--bg:#FFFFFF;--surface:#EEF0F2;--ink:#151B21;--muted:#525C66;--brand:#1F2A33;--brand2:#131A20;--accent:#D9502B;--on-brand:#FFFFFF;--on-accent:#FFFFFF;--line:#D8DDE2;--r:0px;--rb:0px;--hf:"Barlow Condensed",Impact,sans-serif;--bf:Barlow,system-ui,sans-serif;--hw:800;--hbg:#FFFFFF;--hink:#1F2A33}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}

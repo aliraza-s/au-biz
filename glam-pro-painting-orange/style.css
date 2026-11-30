@@ -1,4 +1,3 @@
-
 :root{--bg:#FBF8F6;--surface:#F3ECE8;--ink:#221A24;--muted:#625866;--brand:#2B2132;--brand2:#1C1521;--accent:#D98C87;--on-brand:#FFFFFF;--on-accent:#1C1521;--line:#E8DDD8;--r:18px;--rb:999px;--hf:Fraunces,Georgia,serif;--bf:Manrope,system-ui,sans-serif;--hw:700;--hbg:#FBF8F6;--hink:#2B2132}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
