@@ -1,0 +1,249 @@
+{
+ "schemaType": "HomeAndConstructionBusiness",
+ "formButton": "Send request",
+ "formHead": "Estimate request",
+ "reviewsHead": "What customers say",
+ "ctaLabel": "Get a free estimate",
+ "slug": "gr-lawn-mowing-australind",
+ "name": "G R Lawn Mowing and Gardening",
+ "short": "G R Lawn Mowing",
+ "tag": "Lawns & gardens · Australind",
+ "street": "",
+ "suburb": "Australind",
+ "state": "WA",
+ "postcode": "6233",
+ "phone": "0427 824 677",
+ "phoneIntl": "+61427824677",
+ "topline": "Bunbury & Australind lawns and gardens since 2004 · Call Grant 0427 824 677",
+ "addressLine": "Australind WA 6233",
+ "area": "Bunbury, Australind and surrounding areas",
+ "areaShort": "Bunbury & Australind",
+ "areaText": "G R Lawn Mowing and Gardening works across Bunbury, Australind and surrounding areas, for homes, commercial and industrial sites. Call Grant on 0427 824 677.",
+ "mapQuery": "G R Lawn Mowing and Gardening, Australind WA 6233",
+ "seoTitle": "Lawn mowing & garden care in Bunbury and Australind",
+ "metaDesc": "G R Lawn Mowing and Gardening: mowing, edging, hedge trimming, pruning and garden maintenance in Bunbury and Australind since 2004. Fully insured. Call 0427 824 677.",
+ "ownerOrUs": "Grant",
+ "badge": [
+  "Since 2004",
+  "Fully insured"
+ ],
+ "hero": {
+  "title": "Lawns and gardens, sorted.",
+  "titleHtml": "Lawns and<br>gardens, sorted.",
+  "lede": "Mowing, edging, hedges and garden maintenance in Bunbury and Australind since 2004. Great work at affordable prices, with a $10 discount for pensioners.",
+  "trust": [
+   "Locally owned since 2004",
+   "Fully insured",
+   "Free estimates"
+  ]
+ },
+ "images": {
+  "hero": "1734303023491-db8037a21f09",
+  "heroAlt": "Man mowing a lawn",
+  "about": "1689728318937-17d24bc0a65c",
+  "about2": "1764969370921-7c8df49171cd",
+  "aboutAlt": "Edging a lawn with a trimmer",
+  "gallery": [
+   "1458245201577-fc8a130b8829",
+   "1779636489740-6077a4198be6",
+   "1764969370921-7c8df49171cd",
+   "1738193830098-2d92352a1856",
+   "1623358519330-00f61d89396b",
+   "1621272156568-7306716648df"
+  ]
+ },
+ "servicesHead": "Lawn & garden services",
+ "servicesSub": "Small to medium areas, homes and businesses.",
+ "services": [
+  {
+   "id": "mowing",
+   "title": "Mowing & edging",
+   "img": "1734303023491-db8037a21f09",
+   "short": "A neat lawn, edges and all.",
+   "long": "Lawn mowing, edging and trimming, with the cuttings removed and everything cleaned up after the job.",
+   "points": [
+    "Mowing",
+    "Edging & trimming",
+    "Clean up after"
+   ]
+  },
+  {
+   "id": "hedges",
+   "title": "Hedge trimming & pruning",
+   "img": "1689728318937-17d24bc0a65c",
+   "short": "Hedges back in shape.",
+   "long": "Hedge trimming and pruning to keep the garden tidy.",
+   "points": [
+    "Hedges",
+    "Pruning",
+    "Tidy finish"
+   ]
+  },
+  {
+   "id": "gardens",
+   "title": "Garden maintenance",
+   "img": "1738193830098-2d92352a1856",
+   "short": "Weeding and regular care.",
+   "long": "Weeding and general garden maintenance for homes, commercial and industrial sites.",
+   "points": [
+    "Weeding",
+    "Regular care",
+    "Commercial too"
+   ]
+  },
+  {
+   "id": "lawn-care",
+   "title": "Slashing & lawn care",
+   "img": "1764969370921-7c8df49171cd",
+   "short": "Healthier, greener lawns.",
+   "long": "Slashing, top dressing and fertilising for lawns that need more than a mow.",
+   "points": [
+    "Slashing",
+    "Top dressing",
+    "Fertilising"
+   ]
+  }
+ ],
+ "whyHead": "Why locals call Grant",
+ "whyText": "Hard working, reliable and happy to fit in with what you need.",
+ "why": [
+  "Locally owned since 2004",
+  "Fully insured",
+  "Free estimates",
+  "$10 pensioner discount"
+ ],
+ "galleryHead": "Fresh cut",
+ "gallerySub": "Lawns and gardens around Bunbury.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Bunbury, Australind and surrounding areas."
+  ],
+  [
+   "What are your hours?",
+   "Monday to Friday, 7am to 5pm."
+  ],
+  [
+   "Are you insured?",
+   "Yes, fully insured."
+  ],
+  [
+   "Do you offer a pensioner discount?",
+   "Yes, $10 off for pensioners."
+  ]
+ ],
+ "aboutHead": "About G R Lawn Mowing",
+ "aboutSub": "Grant and the team, since 2004.",
+ "aboutParas": [
+  "G R Lawn Mowing and Gardening is a locally owned business that has looked after lawns and gardens in Bunbury and Australind since 2004.",
+  "We specialise in small to medium areas and are fully insured, servicing residential, commercial and industrial properties.",
+  "Call Grant on 0427 824 677 for a free estimate."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Reliable",
+   "Turns up and works hard."
+  ],
+  [
+   "Flexible",
+   "Fits around you."
+  ],
+  [
+   "Affordable",
+   "Great work, fair prices."
+  ]
+ ],
+ "contactHead": "Get a free estimate",
+ "contactSub": "Tell Grant about your lawn or garden and he'll get back to you. Or call 0427 824 677.",
+ "bandText": "Lawn getting away from you?",
+ "footerBlurb": "Lawn mowing and garden care in Bunbury and Australind since 2004.",
+ "hours": [
+  [
+   "Mon – Fri",
+   "7am – 5pm"
+  ],
+  [
+   "Sat – Sun",
+   "Closed"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Grant really does go above and beyond what you expect and all for a really reasonable price.",
+   "who": "Shane P. · Yellow Pages"
+  },
+  {
+   "text": "Grant is hard working, reliable and is very willing to accommodate the customer.",
+   "who": "Margaret D. · Yellow Pages"
+  },
+  {
+   "text": "Grant is a lovely bloke and knows his gardens.",
+   "who": "Yellow Pages review"
+  },
+  {
+   "text": "They did an amazing job with both the edging and the mowing.",
+   "who": "Craig J. · Yellow Pages"
+  },
+  {
+   "text": "Grant and his team were amazing today.",
+   "who": "Sharyn M. · Yellow Pages"
+  }
+ ],
+ "reviewsSub": "From Yellow Pages reviews.",
+ "formExtra": [
+  [
+   "Mowing, hedges or garden care?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "20px",
+  "btnRadius": "999px",
+  "h1max": "88px",
+  "logoRadius": 999,
+  "headTrack": "-.02em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "bg": "#FAFCF5",
+  "onAccent": "#1E1500",
+  "icon": "mower",
+  "fontsQuery": "family=Lexend:wght@500;700&family=Karla:wght@400;500;700",
+  "headFont": "Lexend,system-ui,sans-serif",
+  "bodyFont": "Karla,system-ui,sans-serif",
+  "surface": "#EEF5E2",
+  "ink": "#17240F",
+  "muted": "#4F5E45",
+  "line": "#DCE7CC",
+  "brand": "#2F7D32",
+  "brand2": "#215A24",
+  "accent": "#FFB703",
+  "headerInk": "#215A24",
+  "overlay": "rgba(26,70,28,.78)",
+  "footBg": "#183F1A",
+  "footInk": "#BFD3B5",
+  "footHead": "#FFB703",
+  "logoBg": "#2F7D32",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "pill",
+   "hero": "center",
+   "stats": "none",
+   "services": "tiles",
+   "why": "split",
+   "gallery": "grid",
+   "reviews": "cards",
+   "hours": "grid",
+   "cta": "card",
+   "footer": "bold",
+   "pagehead": "image",
+   "decor": "dots",
+   "btn": "shadow",
+   "order": "F",
+   "eyebrow": true
+  },
+  "hero": "center"
+ }
+}

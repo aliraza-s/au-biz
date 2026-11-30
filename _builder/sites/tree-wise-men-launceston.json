@@ -1,0 +1,253 @@
+{
+ "schemaType": "HomeAndConstructionBusiness",
+ "formButton": "Send request",
+ "formHead": "Quote request",
+ "reviewsHead": "What customers say",
+ "ctaLabel": "Get a free quote",
+ "slug": "tree-wise-men-launceston",
+ "name": "Tree-Wise Men Tasmania",
+ "short": "Tree-Wise Men",
+ "tag": "Tree services · Launceston",
+ "street": "45-47 Talbot Road",
+ "suburb": "South Launceston",
+ "state": "TAS",
+ "postcode": "7249",
+ "phone": "0408 145 286",
+ "phoneIntl": "+61408145286",
+ "topline": "Launceston tree services since 1992 · Call Pete 0408 145 286",
+ "addressLine": "45-47 Talbot Road, South Launceston TAS 7249",
+ "area": "Launceston",
+ "areaShort": "Launceston",
+ "areaText": "Tree-Wise Men Tasmania is in South Launceston and services Launceston and nearby suburbs. Call Pete on 0408 145 286.",
+ "mapQuery": "Tree-Wise Men Tasmania, Talbot Rd, South Launceston TAS 7249",
+ "seoTitle": "Tree pruning & removal in Launceston",
+ "metaDesc": "Tree-Wise Men Tasmania, Launceston: tree pruning, tree and stump removal, stump grinding, palm removal and line clearance since 1992. Call Pete on 0408 145 286.",
+ "ownerOrUs": "Pete",
+ "badge": [
+  "Established 1992",
+  "Launceston locals"
+ ],
+ "hero": {
+  "title": "From pruning to full removals.",
+  "titleHtml": "From pruning<br>to full removals.",
+  "lede": "Launceston tree services since 1992. Pete and the team prune, trim and remove trees and stumps, and give honest advice on the rest of the garden.",
+  "trust": [
+   "Established 1992",
+   "Homes & commercial",
+   "Flexible hours"
+  ]
+ },
+ "images": {
+  "hero": "1765064519883-651c506ec70d",
+  "heroAlt": "Arborist in a harness pruning a tree",
+  "about": "1626828476637-5bd713ef9f22",
+  "about2": "1588878309774-4b3f42a19a8f",
+  "aboutAlt": "Arborist climbing a tree",
+  "gallery": [
+   "1754322449185-31f56117ed87",
+   "1754321860056-ca7254d5e7ac",
+   "1754321902809-5c21cbc67228",
+   "1781642945922-b9452456d658",
+   "1754321889123-0485c7fea5f1",
+   "1669065054992-3151b15aab08"
+  ]
+ },
+ "servicesHead": "Tree services",
+ "servicesSub": "Specialising in everything from tree pruning to complete removals.",
+ "services": [
+  {
+   "id": "pruning",
+   "title": "Tree pruning & trimming",
+   "img": "1754321902809-5c21cbc67228",
+   "short": "Healthier, tidier trees.",
+   "long": "Tree pruning and trimming to keep trees safe and in shape, with good advice on the other trees in your yard.",
+   "points": [
+    "Pruning",
+    "Trimming",
+    "Honest advice"
+   ]
+  },
+  {
+   "id": "removal",
+   "title": "Tree removal",
+   "img": "1684332666088-f35b252b5aca",
+   "short": "Trees taken down safely.",
+   "long": "Tree lopping and complete tree removals, including palm tree removal, for homes and commercial sites.",
+   "points": [
+    "Complete removals",
+    "Palm trees",
+    "Commercial work"
+   ]
+  },
+  {
+   "id": "stumps",
+   "title": "Stump removal & grinding",
+   "img": "1781642945922-b9452456d658",
+   "short": "No stump left behind.",
+   "long": "Stump removal and stump grinding so the ground is ready to use again.",
+   "points": [
+    "Stump grinding",
+    "Stump removal",
+    "Clean finish"
+   ]
+  },
+  {
+   "id": "line-clearance",
+   "title": "Line clearance",
+   "img": "1754321889123-0485c7fea5f1",
+   "short": "Branches kept clear of lines.",
+   "long": "Line clearance work to keep branches away from power lines and structures.",
+   "points": [
+    "Clear of lines",
+    "Careful work",
+    "Homes & business"
+   ]
+  }
+ ],
+ "whyHead": "Why Launceston calls Pete",
+ "whyText": "Punctual, courteous and a professional outfit, according to the people who've used them.",
+ "why": [
+  "In business since 1992",
+  "Turn up when they say",
+  "Good advice on your trees",
+  "Flexible hours, 7 days"
+ ],
+ "galleryHead": "Up in the trees",
+ "gallerySub": "Pruning, removals and stump grinding.",
+ "faq": [
+  [
+   "Where are you based?",
+   "45-47 Talbot Road, South Launceston TAS 7249."
+  ],
+  [
+   "What are your hours?",
+   "Monday to Friday 7:30am to 8pm, Saturday 9am to 5pm and Sunday 9am to 6pm. Flexible hours are available, so call to discuss."
+  ],
+  [
+   "Do you remove stumps?",
+   "Yes, stump removal and stump grinding."
+  ],
+  [
+   "Do you do commercial work?",
+   "Yes, homes and commercial."
+  ]
+ ],
+ "aboutHead": "About Tree-Wise Men",
+ "aboutSub": "Pete and the team, since 1992.",
+ "aboutParas": [
+  "Tree-Wise Men Tasmania has looked after Launceston's trees since 1992.",
+  "Pete and his team do tree pruning and trimming, tree and stump removal, stump grinding, palm tree removal and line clearance for homes and commercial clients.",
+  "Call Pete on 0408 145 286 for a quote."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Punctual",
+   "On time, every time."
+  ],
+  [
+   "Courteous",
+   "Easy to deal with."
+  ],
+  [
+   "Professional",
+   "Done to your satisfaction."
+  ]
+ ],
+ "contactHead": "Get a free quote",
+ "contactSub": "Tell Pete about your trees and he'll get back to you. Or call 0408 145 286.",
+ "bandText": "Tree need some work?",
+ "footerBlurb": "Tree pruning, removals and stump grinding in Launceston since 1992.",
+ "hours": [
+  [
+   "Mon – Fri",
+   "7:30am – 8pm"
+  ],
+  [
+   "Saturday",
+   "9am – 5pm"
+  ],
+  [
+   "Sunday",
+   "9am – 6pm"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "TWM were punctual, helpful, courteous and a delight to work with. I thoroughly recommend their business.",
+   "who": "Debra C. · Yellow Pages"
+  },
+  {
+   "text": "I have always had the best service from Pete and his team.",
+   "who": "Pam D. · Yellow Pages"
+  },
+  {
+   "text": "The job was done to our complete satisfaction and he was also able to give me good advice about some other trees.",
+   "who": "Anne D. · Yellow Pages"
+  },
+  {
+   "text": "All in all, a very professional outfit we're completely confident to recommend to others.",
+   "who": "Phillip M. · Yellow Pages"
+  },
+  {
+   "text": "Great service. Arranged for quote, turned up when they would.",
+   "who": "Carol · Yellow Pages"
+  }
+ ],
+ "reviewsSub": "From Yellow Pages reviews.",
+ "formExtra": [
+  [
+   "Pruning, removal or stump?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "26px",
+  "btnRadius": "999px",
+  "h1max": "96px",
+  "logoRadius": 999,
+  "headTrack": "-.01em",
+  "headExtra": "",
+  "headWeight": "400",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#F7F5EE",
+  "bg": "#F7F5EE",
+  "onAccent": "#1C1A0E",
+  "icon": "branchcut",
+  "fontsQuery": "family=DM+Serif+Display&family=DM+Sans:wght@400;500;700",
+  "headFont": "\"DM Serif Display\",Georgia,serif",
+  "bodyFont": "\"DM Sans\",system-ui,sans-serif",
+  "surface": "#ECE8DA",
+  "ink": "#1C261F",
+  "muted": "#56625A",
+  "line": "#DCD7C6",
+  "brand": "#1E4D3A",
+  "brand2": "#143628",
+  "accent": "#E0B84C",
+  "headerInk": "#1E4D3A",
+  "overlay": "rgba(20,54,40,.78)",
+  "footBg": "#122E22",
+  "footInk": "#B8C8BD",
+  "footHead": "#E0B84C",
+  "logoBg": "#1E4D3A",
+  "logoFg": "#E0B84C",
+  "layout": {
+   "nav": "center",
+   "hero": "arch",
+   "stats": "pills",
+   "services": "alt",
+   "why": "stackimg",
+   "gallery": "tilt",
+   "reviews": "light",
+   "hours": "mapbg",
+   "cta": "card",
+   "footer": "simple",
+   "pagehead": "light",
+   "decor": "blob",
+   "btn": "arrow",
+   "order": "C",
+   "eyebrow": true
+  },
+  "hero": "arch"
+ }
+}
