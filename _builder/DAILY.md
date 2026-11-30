@@ -1,36 +1,60 @@
 # Daily preview run (instructions for Claude)
 
-Goal: build 5 new preview websites per day for leads in the Google Sheet
+Goal: every day, have 5 NEW preview websites live by 10am Australian (Sydney) time.
+Each run FINDS 5 new Australian local businesses that have NO website, adds them to the Google Sheet
 "AU Leads – Master Tracker" (Drive file id 1w7IjqXy6khEPR9OfoEJ9K0KNIl8HWfrwwzecnLM7nrI, tab "Leads"),
-push them to this repo (aliraza-s/au-biz, branch main; GitHub Pages publishes to https://aliraza-s.github.io/au-biz/<slug>/),
-and record them in the sheet.
+builds their sites in this repo (aliraza-s/au-biz, branch main; GitHub Pages publishes to
+https://aliraza-s.github.io/au-biz/<slug>/) and records them in the sheet.
+Never send WhatsApp messages, emails or any outreach — Ali sends them himself.
 
-1. Read the sheet (Drive read_file_content). Pick 5 rows where Status = "New" and Preview folder is empty.
-   Work top to bottom (the sheet is already in priority order). Prefer "No site", "DOWN", "GONE", "UNFINISHED", "EMPTY" statuses.
-   Skip migration agents unless no other rows are left.
-2. For each business, research real details: Google Places search (name + town) for rating, review count,
-   hours, address and 4-6 real review excerpts; web search for services, owner first name, socials.
-   Never invent prices, awards, licences or staff names.
-3. Write _builder/sites/<slug>.json by copying the structure of an existing JSON file.
-   - Each site needs a DIFFERENT look: pick a new palette, font pair (Google Fonts) and a logo icon
-     (see _builder/icons.py; add a new simple SVG icon there if none suits the trade).
-   - Also set theme.layout (see the docstring at the top of build.py for every option):
-     nav, hero, stats, services, why, gallery, reviews, hours, cta, footer, pagehead, decor, btn, order, eyebrow.
-     Run `grep -h '"hero"\|"services"\|"nav"' _builder/sites/*.json | sort | uniq -c` and choose a combination
-     (hero + services + why + nav) that no existing site in the same trade uses. If layout is missing, build.py
-     derives one from the slug, but pick it deliberately so the 5 daily sites all look different from each other.
-   - Real photos beat stock: if Ali has dropped photos/logo into <slug>/img/ (hero.jpg, about.jpg, about2.jpg,
-     gallery-1..6.jpg, svc-<id>.jpg, logo.png) build.py uses them automatically. Otherwise use Unsplash as below.
-   - Photos: Unsplash photo IDs that match the trade. Find them by WebFetch of
-     https://unsplash.com/s/photos/<trade-keyword> and use only IDs that appear on that page
-     (images.unsplash.com/photo-<id>), never plus.unsplash.com.
-   - Footer credit is automatic ("Developed with ❤ by Mr. Developer" -> gemprogrammers.com).
-4. Run `python3 _builder/build.py _builder/sites/<slug>.json` for each, screenshot index + contact at 390px and
-   1366px with Playwright (executablePath /opt/pw-browsers/chromium; stub unsplash/fonts/maps requests)
-   and fix any horizontal overflow or broken layout.
-5. Commit ("Add previews: <names>") and push to main.
-6. Update the sheet rows by HEADER NAME (column letters can change, read row 1 first):
-   "Preview folder" = slug, "Site built on" = today's date (YYYY-MM-DD), "Status" = "Site built". Use the Google Sheets connector if available; otherwise use Claude in Chrome
-   on the sheet (Name box -> cell -> type value). Do not touch the formula columns (Follow-up due, Preview link, Message to send, WhatsApp, Google Maps) or the Netlify address cell.
-   If neither works, list the 5 slugs + links in the final message so Ali can paste them.
-7. Final message (Roman Urdu, short): the 5 businesses with their live links.
+## 1. Find 5 new leads (no website)
+- Trades: plumbers, painters, electricians, roofing, removalists/moving, cleaning, and other local trades
+  (fencing, concreting, landscaping, mowing, pest control, tree services, handyman, glaziers, mechanics…).
+  Mix trades and states; prefer regional towns (smaller businesses are less likely to have a site).
+- Read the whole Leads sheet first and skip any business already in it (any Status, incl. "Not interested").
+- Find candidates with Google Places search ("<trade> <town> <state>"), then VERIFY EACH ONE, one by one:
+  WebSearch the exact name + town (and name + facebook/instagram), and check directory profiles
+  (SureQuote, Yellow Pages, Localsearch, Top4, TradeRefer, Birdeye…), which usually show a "website" field.
+  Reject the business if ANY own website/domain turns up (even a basic or dead-looking one).
+  Keep it only if all you find is Google, Facebook/Instagram and directories.
+- Prefer a mobile number (04xx xxx xxx) — only mobiles can get WhatsApp; landlines (02/03/07/08) cannot.
+  A landline-only lead is allowed only if nothing better is found, and say so in "Website status".
+- Prefer businesses with a few real Google reviews (needed for the site content).
+- Append the 5 rows to the sheet (next empty rows), filling by HEADER NAME:
+  Niche, State, Business name, Town, Phone, Email, Contact (owner first name if known), Facebook,
+  Website status (e.g. "No site (Facebook + directories only)"), Status = "New".
+
+## 2. Research details
+For each: Google Places for rating, review count, hours, address and 4–6 real review excerpts;
+web/directory profiles for services, owner first name, email, socials.
+Never invent prices, awards, licences, staff names or services. Only use what a source says.
+Ratings rule: show the star rating only if it is 4.5★ or higher with no pattern of bad reviews;
+otherwise omit "rating"/"reviewCount" from the JSON and only show the good reviews (reviewsSub "From Google reviews.").
+
+## 3. Build
+- Write _builder/sites/<slug>.json by copying the structure of an existing JSON file in that folder.
+  slug = business name + town, lowercase-hyphenated (e.g. hp-roofing-gympie).
+- Every site must look DIFFERENT: new palette, Google Font pair, logo icon (see _builder/icons.py; add a simple SVG
+  icon there if none suits), and set theme.layout (options in the docstring at the top of build.py:
+  nav, hero, stats, services, why, gallery, reviews, hours, cta, footer, pagehead, decor, btn, order, eyebrow).
+  Run `grep -h '"hero"\|"services"\|"nav"' _builder/sites/*.json | sort | uniq -c` and pick combinations the
+  5 sites of the day don't share with each other or with recent sites of the same trade.
+- Photos: real photos beat stock — if <slug>/img/ exists build.py uses it. Otherwise Unsplash IDs that match the
+  trade, found by WebFetch of https://unsplash.com/s/photos/<keyword>; use only IDs from images.unsplash.com
+  (never plus.unsplash.com).
+- Footer credit is automatic ("Developed with ❤ by Mr. Developer" -> gemprogrammers.com).
+- `python3 _builder/build.py _builder/sites/<slug>.json`, then screenshot index + contact + services at 390px and
+  1366px with Playwright (executablePath /opt/pw-browsers/chromium; stub external requests; force
+  `.rv-up{opacity:1}` because of scroll animations) and fix any horizontal overflow or broken layout.
+
+## 4. Publish and record
+- One commit ("Add previews: <names>") and push to main.
+- Update the 5 sheet rows by HEADER NAME (read row 1 first): "Preview folder" = slug,
+  "Site built on" = today's date like "30 Nov 2026", "Status" = "Site built".
+  Never touch the formula columns (Follow-up due, Preview link, Message to send, WhatsApp, Google Maps — their
+  ARRAYFORMULAs live in row 2) or the site address cell W1.
+- After GitHub Pages deploys (~1 min), check every page of the 5 sites returns 200.
+
+## 5. Final message
+Short, casual Roman Urdu: the 5 businesses, trade/town, and their live links; flag any lead with a hidden
+rating or a landline-only number.
