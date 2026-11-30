@@ -1,0 +1,248 @@
+{
+ "ctaLabel": "Get a free quote",
+ "schemaType": "HomeAndConstructionBusiness",
+ "formButton": "Send request",
+ "formHead": "Quote request",
+ "reviewsHead": "What customers say",
+ "slug": "hp-roofing-gympie",
+ "name": "HP Roofing Co",
+ "short": "HP Roofing",
+ "tag": "Metal roofing · Gympie",
+ "street": "59b Louisa Street",
+ "suburb": "Gympie",
+ "state": "QLD",
+ "postcode": "4570",
+ "phone": "0477 550 115",
+ "phoneIntl": "+61477550115",
+ "topline": "Locally owned Gympie roofers · Call Andrew 0477 550 115",
+ "addressLine": "59b Louisa Street, Gympie QLD 4570",
+ "area": "Gympie",
+ "areaShort": "Gympie",
+ "areaText": "HP Roofing is at 59b Louisa Street, Gympie. Call Andrew on 0477 550 115.",
+ "mapQuery": "HP Roofing Co, 59b Louisa St, Gympie QLD 4570",
+ "seoTitle": "Metal roofing & reroofs in Gympie",
+ "metaDesc": "HP Roofing Co, Gympie: locally owned metal roofing — new roofs, reroofs and roof screw replacement. 4.7★ on Google. Call Andrew on 0477 550 115.",
+ "ownerOrUs": "Andrew",
+ "rating": 4.7,
+ "reviewCount": 13,
+ "ratingSource": "Google",
+ "badge": [
+  "4.7★ on Google",
+  "Family owned · Gympie"
+ ],
+ "hero": {
+  "title": "New roofs, done properly.",
+  "titleHtml": "New roofs,<br>done properly.",
+  "lede": "Locally owned metal roofing in Gympie. New roofs, reroofs and tricky roofs other trades won't touch, with clear communication every step.",
+  "trust": [
+   "4.7★ from 13 Google reviews",
+   "Local family business",
+   "Tricky roofs welcome"
+  ]
+ },
+ "images": {
+  "hero": "1780445392484-5fb7d5610708",
+  "heroAlt": "Hands fastening metal roofing",
+  "about": "1635424824849-1b09bdcc55b1",
+  "about2": "1673645652350-6a4c31c1c78f",
+  "aboutAlt": "Roofer working with a drill",
+  "gallery": [
+   "1779941373840-a93f6e0d5db0",
+   "1635424709961-f3a150459ad4",
+   "1763665814485-a0a1b6f51ed7",
+   "1787672357715-46d73872fe79",
+   "1779941674155-429b26d214c4",
+   "1632759145351-1d592919f522"
+  ]
+ },
+ "servicesHead": "Roofing services",
+ "servicesSub": "Metal roofing for homes and buildings around Gympie.",
+ "services": [
+  {
+   "id": "new-roofs",
+   "title": "New metal roofs",
+   "img": "1787672357715-46d73872fe79",
+   "short": "A brand-new roof, start to finish.",
+   "long": "New metal roofs for homes and buildings, with a quality finish in a good time frame.",
+   "points": [
+    "Homes",
+    "Sheds & buildings",
+    "Quality finish"
+   ]
+  },
+  {
+   "id": "reroofs",
+   "title": "Reroofing",
+   "img": "1635424709961-f3a150459ad4",
+   "short": "Old roof off, new roof on.",
+   "long": "Full reroofs that make the whole house look new, well priced and done right.",
+   "points": [
+    "Strip & replace",
+    "Well priced",
+    "Tidy site"
+   ]
+  },
+  {
+   "id": "screws",
+   "title": "Roof screw replacement",
+   "img": "1780445392484-5fb7d5610708",
+   "short": "Fresh screws before it's too late.",
+   "long": "Roof screws replaced, including jobs that need doing before solar goes on.",
+   "points": [
+    "Before solar",
+    "Leak prevention",
+    "Quick quotes"
+   ]
+  },
+  {
+   "id": "tricky",
+   "title": "Tricky roofs",
+   "img": "1635424824849-1b09bdcc55b1",
+   "short": "The roofs others won't do.",
+   "long": "Awkward roofs other trades have refused. Andrew will take a look.",
+   "points": [
+    "Difficult access",
+    "Careful work",
+    "Honest advice"
+   ]
+  }
+ ],
+ "whyHead": "Why Gympie calls Andrew",
+ "whyText": "A local family business that answers the phone and turns up.",
+ "why": [
+  "4.7 stars from 13 Google reviews",
+  "Prompt quotes",
+  "Communication at every step",
+  "Locally owned and run"
+ ],
+ "galleryHead": "Roofs we're proud of",
+ "gallerySub": "Metal roofing around Gympie.",
+ "faq": [
+  [
+   "Where are you based?",
+   "59b Louisa Street, Gympie QLD 4570."
+  ],
+  [
+   "What are your hours?",
+   "Monday to Friday, 7am to 5pm (Wednesday until 5:30pm)."
+  ],
+  [
+   "Do you do reroofs?",
+   "Yes, new roofs and full reroofs."
+  ],
+  [
+   "Can you replace roof screws before solar goes on?",
+   "Yes. We've prioritised jobs so screws could be replaced before a booked solar install."
+  ]
+ ],
+ "aboutHead": "About HP Roofing",
+ "aboutSub": "Andrew and the team, Gympie.",
+ "aboutParas": [
+  "HP Roofing Co is a locally owned, family run roofing business in Gympie.",
+  "Andrew and his team do new metal roofs and reroofs, and take on tricky roofs that others turn down.",
+  "Call Andrew on 0477 550 115 for a quote."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Local",
+   "Family owned in Gympie."
+  ],
+  [
+   "Prompt",
+   "Quick quotes, on time."
+  ],
+  [
+   "Clear",
+   "Updates at every step."
+  ]
+ ],
+ "contactHead": "Get a free quote",
+ "contactSub": "Tell Andrew about your roof and he'll get back to you. Or call 0477 550 115.",
+ "bandText": "Time for a new roof?",
+ "footerBlurb": "Locally owned metal roofing in Gympie.",
+ "hours": [
+  [
+   "Mon, Tue, Thu, Fri",
+   "7am – 5pm"
+  ],
+  [
+   "Wednesday",
+   "7am – 5:30pm"
+  ],
+  [
+   "Sat – Sun",
+   "Closed"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Absolutely over the moon with the job Andrew and his team did on our buildings. Quality job done in a great time frame with excellent communication throughout. Very happy we stuck with a local family owned company."
+  },
+  {
+   "text": "Simply a superior roofing service, locally owned and run. Andrew and his team are extremely well priced and the finished job is 100%."
+  },
+  {
+   "text": "Other tradespeople had flat out refused to service our house. Andrew was prompt to quote and prioritised our job so the roof screws could be replaced before a pre-booked solar installation."
+  },
+  {
+   "text": "Andrew from HP Roofing was extremely friendly, helpful and professional. He made the entire process so easy and affordable."
+  }
+ ],
+ "reviewsSub": "From Google reviews (4.7★, 13 reviews).",
+ "formExtra": [
+  [
+   "New roof, reroof or repair?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "0px",
+  "btnRadius": "0px",
+  "h1max": "104px",
+  "logoRadius": 0,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "800",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "bg": "#FFFFFF",
+  "icon": "house",
+  "fontsQuery": "family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600",
+  "headFont": "\"Barlow Condensed\",Impact,sans-serif",
+  "bodyFont": "Barlow,system-ui,sans-serif",
+  "surface": "#EEF0F2",
+  "ink": "#151B21",
+  "muted": "#525C66",
+  "line": "#D8DDE2",
+  "brand": "#1F2A33",
+  "brand2": "#131A20",
+  "accent": "#D9502B",
+  "onAccent": "#FFFFFF",
+  "headerInk": "#1F2A33",
+  "overlay": "rgba(19,26,32,.84)",
+  "footBg": "#131A20",
+  "footInk": "#B5BEC6",
+  "footHead": "#F07A53",
+  "logoBg": "#D9502B",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "stripe",
+   "hero": "diagonal",
+   "stats": "strip",
+   "services": "side",
+   "why": "dark",
+   "gallery": "strip",
+   "reviews": "featured",
+   "hours": "grid",
+   "cta": "dark",
+   "footer": "grid",
+   "pagehead": "solid",
+   "decor": "lines",
+   "btn": "flat",
+   "order": "A",
+   "eyebrow": false
+  },
+  "hero": "diagonal"
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "ctaLabel": "Get a moving quote",
+ "schemaType": "HomeAndConstructionBusiness",
+ "formButton": "Send request",
+ "formHead": "Moving quote",
+ "reviewsHead": "What customers say",
+ "slug": "shaun-frater-removals-mackay",
+ "name": "Shaun Frater Removals",
+ "short": "Shaun Frater",
+ "tag": "Removals · Mackay",
+ "street": "37 Renae Street",
+ "suburb": "Andergrove",
+ "state": "QLD",
+ "postcode": "4740",
+ "phone": "0412 776 002",
+ "phoneIntl": "+61412776002",
+ "facebook": "https://www.facebook.com/shaunfraterremovals/",
+ "topline": "Mackay removalists · 7 days · Call Shaun 0412 776 002",
+ "addressLine": "37 Renae Street, Andergrove (Mackay) QLD 4740",
+ "area": "Mackay",
+ "areaShort": "Mackay & beyond",
+ "areaText": "Shaun Frater Removals is based in Andergrove, Mackay, and moves people around Mackay and out to regional towns. Call Shaun on 0412 776 002.",
+ "mapQuery": "Shaun Frater Removals, 37 Renae St, Mackay QLD 4740",
+ "seoTitle": "Removalists in Mackay",
+ "metaDesc": "Shaun Frater Removals, Mackay: local and regional house moves, careful packing and quick loading. Open 7 days. Call Shaun on 0412 776 002.",
+ "ownerOrUs": "Shaun",
+ "badge": [
+  "Mackay locals",
+  "Open 7 days"
+ ],
+ "hero": {
+  "title": "Your move, handled with care.",
+  "titleHtml": "Your move,<br>handled with care.",
+  "lede": "House moves around Mackay and out to regional towns. Careful packing, fast loading and clear communication from Shaun and the lads.",
+  "trust": [
+   "Open 7 days",
+   "Short-notice moves",
+   "Mackay & regional"
+  ]
+ },
+ "images": {
+  "hero": "1776885008664-68b2988373e6",
+  "heroAlt": "People unloading furniture from a moving truck",
+  "about": "1714647211902-bb711d643a17",
+  "about2": "1768638687895-b5ee4a586c7f",
+  "aboutAlt": "Moving boxes in a living room",
+  "gallery": [
+   "1766040923580-16ad32fae8b4",
+   "1757837593538-b4a8654132f1",
+   "1730154838368-c37b1fdebcf6",
+   "1600725935160-f67ee4f6084a",
+   "1773625706534-4cfa0e74f229",
+   "1695222833131-54ee679ae8e5"
+  ]
+ },
+ "servicesHead": "Removal services",
+ "servicesSub": "Local moves, regional moves and everything in between.",
+ "services": [
+  {
+   "id": "local",
+   "title": "Local house moves",
+   "img": "1776885008664-68b2988373e6",
+   "short": "Moves around Mackay.",
+   "long": "Furniture moved efficiently and carefully around Mackay and the Northern Beaches.",
+   "points": [
+    "Houses",
+    "Units",
+    "Careful handling"
+   ]
+  },
+  {
+   "id": "regional",
+   "title": "Regional moves",
+   "img": "1695222833131-54ee679ae8e5",
+   "short": "Mackay to the bush and back.",
+   "long": "Longer moves out to regional towns like Middlemount, loaded fast and unloaded faster.",
+   "points": [
+    "Regional QLD",
+    "Fast loading",
+    "Constant updates"
+   ]
+  },
+  {
+   "id": "packing",
+   "title": "Packing & loading",
+   "img": "1766040923580-16ad32fae8b4",
+   "short": "Packed properly, placed properly.",
+   "long": "Everything carefully placed in the truck and unpacked well at the destination.",
+   "points": [
+    "Packing",
+    "Loading",
+    "Unloading"
+   ]
+  },
+  {
+   "id": "urgent",
+   "title": "Short-notice moves",
+   "img": "1768638687895-b5ee4a586c7f",
+   "short": "Need to move tomorrow?",
+   "long": "Call Shaun. Short-notice moves have been sorted for the very next day.",
+   "points": [
+    "Next-day",
+    "7 days",
+    "Call direct"
+   ]
+  }
+ ],
+ "whyHead": "Why Mackay calls Shaun",
+ "whyText": "Clear communication, efficient crews and furniture that arrives the way it left.",
+ "why": [
+  "Open 7 days",
+  "Moves sorted at short notice",
+  "Organised, efficient crews",
+  "Constant communication"
+ ],
+ "galleryHead": "On the move",
+ "gallerySub": "Boxes, trucks and happy new homes.",
+ "faq": [
+  [
+   "Where are you based?",
+   "Andergrove, Mackay QLD 4740."
+  ],
+  [
+   "What are your hours?",
+   "Monday to Friday 7am–8pm, Saturday and Sunday 8am–6pm."
+  ],
+  [
+   "Do you do regional moves?",
+   "Yes, including moves from Mackay out to towns like Middlemount."
+  ],
+  [
+   "Can you move me at short notice?",
+   "Call Shaun. Customers have had moves sorted for the next day."
+  ]
+ ],
+ "aboutHead": "About Shaun Frater Removals",
+ "aboutSub": "Shaun and the lads, Mackay.",
+ "aboutParas": [
+  "Shaun Frater Removals is a Mackay removalist run by Shaun.",
+  "Shaun and his crew pack carefully, load efficiently and keep you updated, from local moves to regional runs.",
+  "Call Shaun on 0412 776 002 for a quote."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Careful",
+   "Furniture handled with care."
+  ],
+  [
+   "Efficient",
+   "Loaded fast, unloaded faster."
+  ],
+  [
+   "In touch",
+   "Constant communication."
+  ]
+ ],
+ "contactHead": "Get a moving quote",
+ "contactSub": "Tell Shaun where you're moving from and to, and he'll be in touch. Or call 0412 776 002.",
+ "bandText": "Moving soon?",
+ "footerBlurb": "House moves around Mackay and regional Queensland.",
+ "hours": [
+  [
+   "Mon – Fri",
+   "7am – 8pm"
+  ],
+  [
+   "Sat – Sun",
+   "8am – 6pm"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Great job by Isiah and Glen today. The boys were very clear in their capabilities, organised the tasks well. Our furniture was moved efficiently and carefully."
+  },
+  {
+   "text": "Shaun and his lads helped us move from Northern Beaches Mackay out to Middlemount. Constant communication and they loaded the truck in under 3hrs. And on drop off day they had it unloaded even faster!"
+  },
+  {
+   "text": "Contacted Shaun Frater Removals the day before moving as I had fractured my ankle and he was able to get it sorted for the next day. Very happy with everything."
+  },
+  {
+   "text": "Shaun and his team were great with our move. Everything was carefully placed in truck and unpacked well at destination. Highly recommend their services."
+  }
+ ],
+ "reviewsSub": "From Google reviews.",
+ "formExtra": [
+  [
+   "Moving from / to",
+   "route"
+  ]
+ ],
+ "theme": {
+  "radius": "6px",
+  "btnRadius": "6px",
+  "h1max": "96px",
+  "logoRadius": 10,
+  "headTrack": "-.01em",
+  "headExtra": "",
+  "headWeight": "400",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "bg": "#FFFFFF",
+  "icon": "truck",
+  "fontsQuery": "family=Archivo+Black&family=Archivo:wght@400;500;700",
+  "headFont": "\"Archivo Black\",Impact,sans-serif",
+  "bodyFont": "Archivo,system-ui,sans-serif",
+  "surface": "#F2F3F7",
+  "ink": "#111827",
+  "muted": "#4E5668",
+  "line": "#DDE0E8",
+  "brand": "#14213D",
+  "brand2": "#0B1530",
+  "accent": "#FCA311",
+  "onAccent": "#14213D",
+  "headerInk": "#14213D",
+  "overlay": "rgba(11,21,48,.86)",
+  "footBg": "#0B1530",
+  "footInk": "#B9C0D4",
+  "footHead": "#FCA311",
+  "logoBg": "#FCA311",
+  "logoFg": "#14213D",
+  "layout": {
+   "nav": "bar",
+   "hero": "mosaic",
+   "stats": "ticker",
+   "services": "alt",
+   "why": "stackimg",
+   "gallery": "bento",
+   "reviews": "light",
+   "hours": "cards",
+   "cta": "dark",
+   "footer": "bold",
+   "pagehead": "image",
+   "decor": "grid",
+   "btn": "shadow",
+   "order": "D",
+   "eyebrow": false
+  },
+  "hero": "mosaic"
+ }
+}

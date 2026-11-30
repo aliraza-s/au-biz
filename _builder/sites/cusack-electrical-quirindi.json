@@ -1,0 +1,244 @@
+{
+ "ctaLabel": "Get a free quote",
+ "schemaType": "HomeAndConstructionBusiness",
+ "formButton": "Send request",
+ "formHead": "Quote request",
+ "reviewsHead": "What customers say",
+ "slug": "cusack-electrical-quirindi",
+ "name": "V & E Cusack Electrical",
+ "short": "Cusack Electrical",
+ "tag": "Electrician · Quirindi",
+ "street": "1 Collarene Road",
+ "suburb": "Quirindi",
+ "state": "NSW",
+ "postcode": "2343",
+ "phone": "0481 101 155",
+ "phoneIntl": "+61481101155",
+ "topline": "Quirindi electrician · Call Vaughan 0481 101 155",
+ "addressLine": "1 Collarene Road, Quirindi NSW 2343",
+ "area": "Quirindi",
+ "areaShort": "Quirindi & district",
+ "areaText": "V & E Cusack Electrical is based in Quirindi. Call Vaughan on 0481 101 155.",
+ "mapQuery": "V & E Cusack Electrical, Quirindi NSW 2343",
+ "seoTitle": "Electrician in Quirindi",
+ "metaDesc": "V & E Cusack Electrical, Quirindi NSW: reliable, honest local electrician for homes and new builds. 5.0★ from 23 Google reviews. Call Vaughan on 0481 101 155.",
+ "ownerOrUs": "Vaughan",
+ "rating": 5.0,
+ "reviewCount": 23,
+ "ratingSource": "Google",
+ "badge": [
+  "5.0★ · 23 Google reviews",
+  "Quirindi local"
+ ],
+ "hero": {
+  "title": "A sparky you can rely on.",
+  "titleHtml": "A sparky you<br>can <em style=\"font-style:normal;color:var(--accent)\">rely</em> on.",
+  "lede": "Electrical work for homes and new builds around Quirindi. On time, honest pricing and workmanship that's second to none.",
+  "trust": [
+   "5.0★ from 23 Google reviews",
+   "Honest, fair pricing",
+   "Arrives when he says"
+  ]
+ },
+ "images": {
+  "hero": "1621905251189-08b45d6a269e",
+  "heroAlt": "Electrician installing wiring",
+  "about": "1758101755915-462eddc23f57",
+  "about2": "1544724569-5f546fd6f2b5",
+  "aboutAlt": "Electrician testing a panel",
+  "gallery": [
+   "1660330589693-99889d60181e",
+   "1635335874521-7987db781153",
+   "1682345262055-8f95f3c513ea",
+   "1780034766312-73825064806c",
+   "1646640381839-02748ae8ddf0",
+   "1555963966-b7ae5404b6ed"
+  ]
+ },
+ "servicesHead": "Electrical services",
+ "servicesSub": "Big jobs, small jobs and everything in between.",
+ "services": [
+  {
+   "id": "general",
+   "title": "General electrical",
+   "img": "1660330589693-99889d60181e",
+   "short": "Repairs and everyday jobs.",
+   "long": "Everyday electrical jobs and repairs, done quickly and tidily.",
+   "points": [
+    "Repairs",
+    "Power points",
+    "Lighting"
+   ]
+  },
+  {
+   "id": "new-homes",
+   "title": "New homes",
+   "img": "1621905251189-08b45d6a269e",
+   "short": "Wiring for your new build.",
+   "long": "Electrical work for new homes, listening to what you want and getting it right.",
+   "points": [
+    "New builds",
+    "Planning",
+    "Quality work"
+   ]
+  },
+  {
+   "id": "faults",
+   "title": "Fault finding",
+   "img": "1758101755915-462eddc23f57",
+   "short": "Practical fixes for tricky faults.",
+   "long": "Knowledgeable diagnosis and practical solutions, with everything explained as we go.",
+   "points": [
+    "Diagnosis",
+    "Testing",
+    "Clear advice"
+   ]
+  },
+  {
+   "id": "upgrades",
+   "title": "Switchboards & upgrades",
+   "img": "1544724569-5f546fd6f2b5",
+   "short": "Bring your power up to date.",
+   "long": "Switchboard and electrical upgrades around the home.",
+   "points": [
+    "Switchboards",
+    "Upgrades",
+    "Safety"
+   ]
+  }
+ ],
+ "whyHead": "Why Quirindi calls Vaughan",
+ "whyText": "Locals say it best: skilled, honest and a good bloke.",
+ "why": [
+  "5.0 stars from 23 Google reviews",
+  "Punctual and reliable",
+  "Honest, fair pricing",
+  "Tidy and helpful"
+ ],
+ "galleryHead": "On the job",
+ "gallerySub": "Electrical work around Quirindi.",
+ "faq": [
+  [
+   "Where are you based?",
+   "1 Collarene Road, Quirindi NSW 2343."
+  ],
+  [
+   "What are your hours?",
+   "Monday to Friday, 8am to 5pm."
+  ],
+  [
+   "Do you do new homes?",
+   "Yes. Vaughan has done electrical work for new homes in the area."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text Vaughan on 0481 101 155, or use the quote form."
+  ]
+ ],
+ "aboutHead": "About Cusack Electrical",
+ "aboutSub": "Vaughan Cusack, Quirindi.",
+ "aboutParas": [
+  "V & E Cusack Electrical is Vaughan Cusack's local electrical business in Quirindi.",
+  "Vaughan is known for skilled workmanship, attention to detail and fair, honest pricing, and for turning up when he says he will.",
+  "Call Vaughan on 0481 101 155."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Reliable",
+   "On time, every time."
+  ],
+  [
+   "Honest",
+   "Fair pricing, no surprises."
+  ],
+  [
+   "Detailed",
+   "Workmanship second to none."
+  ]
+ ],
+ "contactHead": "Get a free quote",
+ "contactSub": "Tell Vaughan about the job and he'll be in touch. Or call 0481 101 155.",
+ "bandText": "Need a sparky?",
+ "footerBlurb": "Local electrician in Quirindi NSW.",
+ "hours": [
+  [
+   "Mon – Fri",
+   "8am – 5pm"
+  ],
+  [
+   "Sat – Sun",
+   "Closed"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Vaughan's knowledge base is comforting, his skilled workmanship is impressive, and his attention to detail is second-to-none. Not to mention he's a good bloke!"
+  },
+  {
+   "text": "Prompt, reliable, efficient, friendly and knowledgeable service. He is very honest and fair in his pricing, tidy, helpful and goes above and beyond."
+  },
+  {
+   "text": "Welcome to Quirindi Vaughan, so pleased to have such a skilled electrician in our lovely town. Arrives when he says he will, and works quickly and consistently."
+  },
+  {
+   "text": "Vaughan communicated well, listened to our wants, was reliable and did a great electrical job for our new home."
+  }
+ ],
+ "reviewsSub": "From Google reviews (5.0★, 23 reviews).",
+ "formExtra": [
+  [
+   "Type of job",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "12px",
+  "btnRadius": "12px",
+  "h1max": "92px",
+  "logoRadius": 10,
+  "headTrack": "-.03em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "bg": "#FFFFFF",
+  "icon": "bolt",
+  "fontsQuery": "family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600",
+  "headFont": "\"Space Grotesk\",system-ui,sans-serif",
+  "bodyFont": "Inter,system-ui,sans-serif",
+  "surface": "#F4F5F0",
+  "ink": "#0B1D2A",
+  "muted": "#4D5B66",
+  "line": "#E1E4DC",
+  "brand": "#0B1D2A",
+  "brand2": "#06121B",
+  "accent": "#FFC300",
+  "onAccent": "#0B1D2A",
+  "headerInk": "#0B1D2A",
+  "overlay": "rgba(6,18,27,.86)",
+  "footBg": "#06121B",
+  "footInk": "#AFBAC3",
+  "footHead": "#FFC300",
+  "logoBg": "#FFC300",
+  "logoFg": "#0B1D2A",
+  "layout": {
+   "nav": "split",
+   "hero": "frame",
+   "stats": "pills",
+   "services": "list",
+   "why": "split",
+   "gallery": "strip",
+   "reviews": "slider",
+   "hours": "grid",
+   "cta": "card",
+   "footer": "simple",
+   "pagehead": "solid",
+   "decor": "none",
+   "btn": "arrow",
+   "order": "E",
+   "eyebrow": true
+  },
+  "hero": "frame"
+ }
+}

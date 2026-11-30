@@ -1,0 +1,245 @@
+{
+ "ctaLabel": "Get a free quote",
+ "schemaType": "HomeAndConstructionBusiness",
+ "formButton": "Send request",
+ "formHead": "Quote request",
+ "reviewsHead": "What customers say",
+ "slug": "glam-pro-painting-orange",
+ "name": "Glam Pro Painting",
+ "short": "Glam Pro",
+ "tag": "Painting · Orange NSW",
+ "street": "16 Keithian Place",
+ "suburb": "Orange",
+ "state": "NSW",
+ "postcode": "2800",
+ "phone": "0412 579 010",
+ "phoneIntl": "+61412579010",
+ "facebook": "https://www.facebook.com/glampropainting",
+ "topline": "Painting across Orange & the Central West · glampropainting@gmail.com",
+ "addressLine": "16 Keithian Place, Orange NSW 2800",
+ "area": "Orange",
+ "areaShort": "Orange & Central West",
+ "areaText": "Glam Pro Painting is based in Orange and works across the Central West. Call Grant on 0412 579 010 or email glampropainting@gmail.com.",
+ "mapQuery": "Glam Pro Painting, 16 Keithian Pl, Orange NSW 2800",
+ "seoTitle": "Painters in Orange NSW",
+ "metaDesc": "Glam Pro Painting, Orange NSW: interior and exterior painting, deck restoration and epoxy floors. 5.0★ from 22 Google reviews. Call Grant on 0412 579 010.",
+ "ownerOrUs": "Grant",
+ "rating": 5.0,
+ "reviewCount": 22,
+ "ratingSource": "Google",
+ "badge": [
+  "5.0★ · 22 Google reviews",
+  "Orange, NSW"
+ ],
+ "hero": {
+  "title": "A finish worth showing off.",
+  "titleHtml": "A finish worth <em style=\"font-style:italic;color:var(--accent)\">showing off.</em>",
+  "lede": "Interior and exterior painting, deck restoration and epoxy floors across Orange. Meticulous prep, clear communication, no mess.",
+  "trust": [
+   "5.0★ from 22 Google reviews",
+   "Meticulous prep",
+   "Homes & commercial"
+  ]
+ },
+ "images": {
+  "hero": "1742900280861-32bed068938b",
+  "heroAlt": "Painter on a ladder painting a wall",
+  "about": "1717281234297-3def5ae3eee1",
+  "about2": "1525909002-1b05e0c869d8",
+  "aboutAlt": "Painter rolling a wall",
+  "gallery": [
+   "1734475318787-b2b737296469",
+   "1574359411659-15573a27fd0c",
+   "1727786467215-116f0dbb9696",
+   "1652829069862-87874e119527",
+   "1599619585752-c3edb42a414c",
+   "1652829069807-95a2f6d1a601"
+  ]
+ },
+ "servicesHead": "Painting services",
+ "servicesSub": "From a single room to the whole outside of the house.",
+ "services": [
+  {
+   "id": "interior",
+   "title": "Interior painting",
+   "img": "1717281234297-3def5ae3eee1",
+   "short": "Walls, doors, skirting and trims.",
+   "long": "Careful prep on walls, doors, skirting and architraves, then a clean, even finish.",
+   "points": [
+    "Walls & ceilings",
+    "Doors & trims",
+    "Careful prep"
+   ]
+  },
+  {
+   "id": "exterior",
+   "title": "Exterior painting",
+   "img": "1734475318787-b2b737296469",
+   "short": "Give the outside a refresh.",
+   "long": "Exterior repaints for homes and offices, done quickly with transparent pricing.",
+   "points": [
+    "Homes",
+    "Offices",
+    "Weatherboards & render"
+   ]
+  },
+  {
+   "id": "decks",
+   "title": "Deck restoration",
+   "img": "1574359411659-15573a27fd0c",
+   "short": "Tired decks stripped and resurfaced.",
+   "long": "Front and back decks stripped back and resurfaced for a finish that looks new again.",
+   "points": [
+    "Stripping",
+    "Resurfacing",
+    "Re-coating"
+   ]
+  },
+  {
+   "id": "epoxy",
+   "title": "Epoxy floors & driveways",
+   "img": "1652829069807-95a2f6d1a601",
+   "short": "Durable epoxy coatings.",
+   "long": "Epoxy flooring and driveway coatings for a tough, good-looking surface.",
+   "points": [
+    "Garages",
+    "Driveways",
+    "Floors"
+   ]
+  }
+ ],
+ "whyHead": "Why Orange calls Grant",
+ "whyText": "Customers keep mentioning the same things: communication, preparation and a spotless finish.",
+ "why": [
+  "5.0 stars from 22 Google reviews",
+  "Starts within days of quote approval",
+  "Transparent fees",
+  "No mess left behind"
+ ],
+ "galleryHead": "Fresh paint, fresh look",
+ "gallerySub": "Interiors, exteriors and decks.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Orange and the Central West of NSW."
+  ],
+  [
+   "What are your hours?",
+   "Monday to Friday, 7am to 5pm."
+  ],
+  [
+   "Do you do commercial jobs?",
+   "Yes, including office exteriors."
+  ],
+  [
+   "Can you fix another painter's work?",
+   "Yes. We've stepped into projects to fix mistakes left by others and get them back on track."
+  ]
+ ],
+ "aboutHead": "About Glam Pro Painting",
+ "aboutSub": "Grant and the team, Orange NSW.",
+ "aboutParas": [
+  "Glam Pro Painting is Grant and his team, painting homes and businesses around Orange and the Central West.",
+  "We take care of the whole job, from surface preparation to the final coat, and keep you updated the whole way.",
+  "Call Grant on 0412 579 010 or email glampropainting@gmail.com."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Prep first",
+   "Meticulous work on every surface."
+  ],
+  [
+   "Clear",
+   "Honest updates and transparent fees."
+  ],
+  [
+   "Tidy",
+   "No mess when we leave."
+  ]
+ ],
+ "contactHead": "Get a free quote",
+ "contactSub": "Tell Grant about your job and he'll get back to you. Or call 0412 579 010.",
+ "bandText": "Ready for a fresh coat?",
+ "footerBlurb": "Interior, exterior, deck and epoxy painting in Orange NSW.",
+ "hours": [
+  [
+   "Mon – Fri",
+   "7am – 5pm"
+  ],
+  [
+   "Sat – Sun",
+   "Closed"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Grant and his team did a brilliant job of stripping back and resurfacing my front and back decks which were in desperate need of some help. The final finish is amazing. He's a true professional."
+  },
+  {
+   "text": "Grant, Chris and the team were faultless. Clear communication, on time, no mess and above all, a very good job and finish."
+  },
+  {
+   "text": "Grant came straight away to quote and started the job within a day or two of quote approval. Quality of work was second to none."
+  },
+  {
+   "text": "Glam Pro is good at communicating throughout the process, the fees are transparent and the job was done well and quickly."
+  }
+ ],
+ "reviewsSub": "From Google reviews (5.0★, 22 reviews).",
+ "formExtra": [
+  [
+   "Interior, exterior, deck or epoxy?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "18px",
+  "btnRadius": "999px",
+  "h1max": "96px",
+  "logoRadius": 10,
+  "headTrack": "-.02em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FBF8F6",
+  "bg": "#FBF8F6",
+  "icon": "roller",
+  "fontsQuery": "family=Fraunces:ital,wght@0,600;0,800;1,600&family=Manrope:wght@400;600;700",
+  "headFont": "Fraunces,Georgia,serif",
+  "bodyFont": "Manrope,system-ui,sans-serif",
+  "surface": "#F3ECE8",
+  "ink": "#221A24",
+  "muted": "#625866",
+  "line": "#E8DDD8",
+  "brand": "#2B2132",
+  "brand2": "#1C1521",
+  "accent": "#D98C87",
+  "onAccent": "#1C1521",
+  "headerInk": "#2B2132",
+  "overlay": "rgba(28,21,33,.85)",
+  "footBg": "#1C1521",
+  "footInk": "#CFC4CC",
+  "footHead": "#E7A6A1",
+  "logoBg": "#2B2132",
+  "logoFg": "#E7A6A1",
+  "layout": {
+   "nav": "pill",
+   "hero": "editorial",
+   "stats": "pills",
+   "services": "bento",
+   "why": "splitR",
+   "gallery": "tilt",
+   "reviews": "slider",
+   "hours": "cards",
+   "cta": "card",
+   "footer": "bold",
+   "pagehead": "image",
+   "decor": "blob",
+   "btn": "shadow",
+   "order": "C",
+   "eyebrow": true
+  },
+  "hero": "editorial"
+ }
+}
