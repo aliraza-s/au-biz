@@ -1,0 +1,271 @@
+{
+ "schemaType": "Plumber",
+ "formButton": "Send request",
+ "formHead": "Request a quote",
+ "reviewsHead": "What Forbes says",
+ "ctaLabel": "Request a free estimate",
+ "slug": "cheneys-plumbing-forbes",
+ "name": "Cheney's Plumbing Services",
+ "short": "Cheney's Plumbing",
+ "tag": "Plumbing & gas · Forbes NSW",
+ "street": "",
+ "suburb": "Forbes",
+ "state": "NSW",
+ "postcode": "2871",
+ "phone": "0400 523 615",
+ "phoneIntl": "+61400523615",
+ "topline": "Forbes plumbing & gasfitting since 1995 · Call Grant 0400 523 615",
+ "addressLine": "Forbes NSW 2871",
+ "area": "Forbes and the Central West",
+ "areaShort": "Forbes",
+ "areaText": "Cheney's Plumbing Services is based in Forbes and works across the Central West. Call Grant on 0400 523 615.",
+ "mapQuery": "Cheney's Plumbing Services, Forbes NSW 2871",
+ "seoTitle": "Plumber & gasfitter in Forbes NSW",
+ "metaDesc": "Cheney's Plumbing Services, Forbes NSW: domestic and commercial plumbing, gas fitting, hot water, drains, pipe relining, CCTV and backflow testing since 1995. Call Grant on 0400 523 615.",
+ "ownerOrUs": "Grant",
+ "badge": [
+  "Since 1995",
+  "Locally owned"
+ ],
+ "rating": 5.0,
+ "reviewCount": 3,
+ "ratingSource": "Google",
+ "hero": {
+  "title": "Good old fashioned plumbing service.",
+  "titleHtml": "Good old fashioned<br>plumbing service.",
+  "lede": "Domestic and commercial plumbing, gas fitting and hot water in Forbes since 1995. Grant turns up when he says he will.",
+  "trust": [
+   "Since 1995",
+   "Licence 72962C",
+   "Free estimates"
+  ]
+ },
+ "images": {
+  "hero": "1749532125405-70950966b0e5",
+  "heroAlt": "Plumber repairing bathroom pipes",
+  "about": "1772442198677-10c8e7b46a5f",
+  "about2": "1620653713380-7a34b773fef8",
+  "aboutAlt": "Plumber at work",
+  "gallery": [
+   "1768321918210-a775e4c88f08",
+   "1761758674188-2b8e4c89c5e2",
+   "1542013936693-884638332954",
+   "1676210133055-eab6ef033ce3",
+   "1768321913920-d3ac011e0683",
+   "1676210134188-4c05dd172f89"
+  ]
+ },
+ "servicesHead": "Plumbing, gas & drains",
+ "servicesSub": "An all-inclusive, accredited plumbing service for homes, farms and businesses.",
+ "services": [
+  {
+   "id": "plumbing",
+   "title": "Domestic & commercial plumbing",
+   "img": "1768321918210-a775e4c88f08",
+   "short": "Homes, shops and sites.",
+   "long": "General plumbing and property maintenance for home owners, real estate agents, councils, hotels, motels and construction companies.",
+   "points": [
+    "Domestic",
+    "Commercial",
+    "Maintenance"
+   ]
+  },
+  {
+   "id": "gas",
+   "title": "Gas fitting",
+   "img": "1761758674188-2b8e4c89c5e2",
+   "short": "Natural gas and LPG.",
+   "long": "Gas fitting for natural gas and LPG, done safely and legally.",
+   "points": [
+    "Natural gas",
+    "LPG",
+    "Bottle fittings"
+   ]
+  },
+  {
+   "id": "hot-water",
+   "title": "Hot water",
+   "img": "1542013936693-884638332954",
+   "short": "Electric, solar and gas.",
+   "long": "Hot water systems: electric, solar and gas.",
+   "points": [
+    "Electric",
+    "Solar",
+    "Gas"
+   ]
+  },
+  {
+   "id": "drains",
+   "title": "Drains & pipe relining",
+   "img": "1768321913920-d3ac011e0683",
+   "short": "Clear and repair, no digging.",
+   "long": "Drain cleaning, CCTV inspections, pipe relining, trenchless pipe repair and excavations.",
+   "points": [
+    "Drain cleaning",
+    "CCTV",
+    "Relining"
+   ]
+  },
+  {
+   "id": "bathrooms",
+   "title": "Bathroom renovations",
+   "img": "1676210133055-eab6ef033ce3",
+   "short": "New bathrooms, plumbed right.",
+   "long": "Plumbing for bathroom renovations, plus toilet and tap repairs.",
+   "points": [
+    "Renovations",
+    "Toilets",
+    "Taps"
+   ]
+  },
+  {
+   "id": "backflow",
+   "title": "Backflow & TMV certification",
+   "img": "1620653713380-7a34b773fef8",
+   "short": "Testing and certificates.",
+   "long": "Backflow and TMV certification, plus irrigation work for farms and dairies.",
+   "points": [
+    "Backflow",
+    "TMV",
+    "Irrigation"
+   ]
+  }
+ ],
+ "whyHead": "Why the Central West calls Grant",
+ "whyText": "Over 35 years' experience in the trade, and a business built from humble beginnings into a fully accredited service.",
+ "why": [
+  "Established 1995",
+  "Fully accredited work",
+  "On time and on budget",
+  "Free estimates"
+ ],
+ "galleryHead": "On the tools",
+ "gallerySub": "Plumbing, gas, hot water and drains around Forbes.",
+ "faq": [
+  [
+   "Where are you based?",
+   "Forbes NSW, working across the Central West."
+  ],
+  [
+   "What are your hours?",
+   "Monday to Friday 7:30am to 4:30pm. Weekends are flexible, so give Grant a call."
+  ],
+  [
+   "Do you do gas work?",
+   "Yes, gas fitting for natural gas and LPG."
+  ],
+  [
+   "Do you work on farms and commercial jobs?",
+   "Yes. Clients include councils, government departments, mining and construction companies, hotels, motels, dairies, pastoral companies and real estate agents."
+  ]
+ ],
+ "aboutHead": "About Cheney's Plumbing",
+ "aboutSub": "Owned and operated by Grant Cheney.",
+ "aboutParas": [
+  "Cheney's Plumbing Services offers good old fashioned service at affordable prices, and you can rely on us to be there when we say we'll be there.",
+  "With over 35 years' experience in the trade, Grant has grown the business from humble beginnings into a company that offers an all-inclusive, accredited service, with Advanced Plumbing, Backflow and TMV certificates.",
+  "Our aim is complete customer satisfaction: fully accredited work, on time and on budget. Call Grant on 0400 523 615."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Reliable",
+   "There when we say we'll be."
+  ],
+  [
+   "Accredited",
+   "Licence 72962C."
+  ],
+  [
+   "Affordable",
+   "Free estimates."
+  ]
+ ],
+ "contactHead": "Request a free estimate",
+ "contactSub": "Tell Grant what needs doing and he'll get back to you. Or call 0400 523 615.",
+ "bandText": "Leak, blockage or no hot water?",
+ "footerBlurb": "Plumbing, gas fitting and hot water in Forbes and the Central West since 1995.",
+ "hours": [
+  [
+   "Mon – Fri",
+   "7:30am – 4:30pm"
+  ],
+  [
+   "Weekends",
+   "Flexible, call Grant"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Best plumber in the Central West. Totally trustworthy, would highly recommend.",
+   "who": "Angela K. · Google",
+   "src": "Google"
+  },
+  {
+   "text": "Grant made sure the job was done safely changing my gas bottle fittings.",
+   "who": "Eloise P. · Google",
+   "src": "Google"
+  },
+  {
+   "text": "Fantastic service. Best plumber in the Central West. Would highly recommend!",
+   "who": "Anna · Yellow Pages",
+   "src": "Yellow Pages"
+  }
+ ],
+ "reviewsSub": "From Google and Yellow Pages reviews.",
+ "formExtra": [
+  [
+   "Plumbing, gas or hot water?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "10px",
+  "btnRadius": "8px",
+  "h1max": "84px",
+  "logoRadius": 10,
+  "headTrack": "-.02em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "onAccent": "#FFFFFF",
+  "icon": "wrench",
+  "fontsQuery": "family=Bitter:wght@600;800&family=Public+Sans:wght@400;500;700",
+  "headFont": "\"Bitter\",Georgia,serif",
+  "bodyFont": "\"Public Sans\",system-ui,sans-serif",
+  "headerBg": "#FFFFFF",
+  "bg": "#FFFFFF",
+  "surface": "#EEF2F6",
+  "ink": "#14202B",
+  "muted": "#51606E",
+  "line": "#D8E0E8",
+  "brand": "#123A5E",
+  "brand2": "#0B2740",
+  "accent": "#C8733A",
+  "headerInk": "#123A5E",
+  "overlay": "rgba(11,39,64,.8)",
+  "footBg": "#0B2740",
+  "footInk": "#AFC0D0",
+  "footHead": "#E59A64",
+  "logoBg": "#123A5E",
+  "logoFg": "#E59A64",
+  "layout": {
+   "nav": "stripe",
+   "hero": "editorial",
+   "stats": "strip",
+   "services": "cards",
+   "why": "dark",
+   "gallery": "grid",
+   "reviews": "featured",
+   "hours": "cards",
+   "cta": "band",
+   "footer": "grid",
+   "pagehead": "solid",
+   "decor": "lines",
+   "btn": "flat",
+   "order": "A",
+   "eyebrow": true
+  },
+  "hero": "editorial"
+ }
+}

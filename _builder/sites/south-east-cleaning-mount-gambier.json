@@ -1,0 +1,274 @@
+{
+ "schemaType": "LocalBusiness",
+ "formButton": "Send enquiry",
+ "formHead": "Cleaning enquiry",
+ "reviewsHead": "Trusted by local offices",
+ "ctaLabel": "Get a cleaning quote",
+ "slug": "south-east-cleaning-mount-gambier",
+ "name": "South East Domestic And Office Cleaning",
+ "short": "South East Cleaning",
+ "tag": "Cleaning · Mount Gambier SA",
+ "street": "",
+ "suburb": "Mount Gambier",
+ "state": "SA",
+ "postcode": "5290",
+ "phone": "0401 728 754",
+ "phoneIntl": "+61401728754",
+ "topline": "Office, home & end-of-lease cleaning · 7 days · 0401 728 754",
+ "addressLine": "Mount Gambier SA 5290",
+ "area": "Mount Gambier and the Limestone Coast",
+ "areaShort": "Mount Gambier",
+ "areaText": "South East Domestic And Office Cleaning is based in Mount Gambier and cleans across the Limestone Coast, including Naracoorte, Penola and Millicent. Call 0401 728 754.",
+ "mapQuery": "Mount Gambier SA 5290",
+ "seoTitle": "Office & home cleaning in Mount Gambier",
+ "metaDesc": "South East Domestic And Office Cleaning, Mount Gambier: office, commercial, domestic, end-of-lease and window cleaning, 7 days. Insured, police-cleared cleaners. Call 0401 728 754.",
+ "ownerOrUs": "us",
+ "badge": [
+  "Since 2012",
+  "7 days a week"
+ ],
+ "rating": 5.0,
+ "reviewCount": 11,
+ "ratingSource": "Yellow Pages",
+ "hero": {
+  "title": "Spotless offices. Fresh homes.",
+  "titleHtml": "Spotless offices.<br>Fresh homes.",
+  "lede": "Mount Gambier cleaners available 7 days a week for offices, businesses and homes, with fully insured cleaners who hold police clearances.",
+  "trust": [
+   "Since 2012",
+   "Insured & police-cleared",
+   "After-hours available"
+  ]
+ },
+ "images": {
+  "hero": "1581578731548-c64695cc6952",
+  "heroAlt": "Cleaner wiping a window frame",
+  "about": "1646980241033-cd7abda2ee88",
+  "about2": "1563453392212-326f5e854473",
+  "aboutAlt": "Cleaner carrying a cleaning caddy",
+  "gallery": [
+   "1757387240036-d7eb9b096c40",
+   "1583847268964-b28dc8f51f92",
+   "1581578949510-fa7315c4c350",
+   "1484154218962-a197022b5858",
+   "1502005097973-6a7082348e28",
+   "1647381518264-97ff1835026f"
+  ]
+ },
+ "servicesHead": "Cleaning services",
+ "servicesSub": "Daily, weekly, fortnightly, monthly or one-off.",
+ "services": [
+  {
+   "id": "office",
+   "title": "Office & commercial cleaning",
+   "img": "1583847268964-b28dc8f51f92",
+   "short": "Offices kept to a high standard.",
+   "long": "Regular office, commercial and industrial cleaning, including after-hours, Sunday and public holiday appointments.",
+   "points": [
+    "Offices",
+    "After-hours",
+    "Regular schedules"
+   ]
+  },
+  {
+   "id": "domestic",
+   "title": "Domestic cleaning",
+   "img": "1757387240036-d7eb9b096c40",
+   "short": "Homes, NDIS included.",
+   "long": "Domestic cleaning for homes, including NDIS domestic cleaning.",
+   "points": [
+    "Homes",
+    "NDIS",
+    "One-off or regular"
+   ]
+  },
+  {
+   "id": "end-of-lease",
+   "title": "End-of-lease cleaning",
+   "img": "1581578949510-fa7315c4c350",
+   "short": "Ready for the inspection.",
+   "long": "End-of-lease cleans, plus carpet and window cleaning to finish the job.",
+   "points": [
+    "Bond cleans",
+    "Carpets",
+    "Windows"
+   ]
+  },
+  {
+   "id": "windows",
+   "title": "Window cleaning",
+   "img": "1581578731548-c64695cc6952",
+   "short": "Clear glass, home or business.",
+   "long": "Domestic and business window cleaning.",
+   "points": [
+    "Homes",
+    "Businesses",
+    "Streak-free"
+   ]
+  },
+  {
+   "id": "cover",
+   "title": "On-call & one-off cleans",
+   "img": "1647381518264-97ff1835026f",
+   "short": "Cover when you need it.",
+   "long": "On-call cover when your regular cleaner is away, plus clean-ups, floor scrubbing, stripping and sealing, sanitising and rubbish removal.",
+   "points": [
+    "On-call cover",
+    "Floor care",
+    "Rubbish removal"
+   ]
+  }
+ ],
+ "whyHead": "Why local businesses stay with us",
+ "whyText": "Some offices have had us cleaning weekly for years. Friendly, professional, flexible.",
+ "why": [
+  "Fully insured",
+  "Police-cleared cleaners",
+  "7 days, after-hours too",
+  "Workmanship guaranteed"
+ ],
+ "galleryHead": "Clean and fresh",
+ "gallerySub": "Offices, kitchens, floors and windows.",
+ "faq": [
+  [
+   "Which areas do you cover?",
+   "Mount Gambier and the Limestone Coast, including Naracoorte, Penola and Millicent."
+  ],
+  [
+   "Can you clean after hours?",
+   "Yes. We specialise in after-hours, Sunday and public holiday appointments."
+  ],
+  [
+   "How often can you clean?",
+   "Daily, weekly, fortnightly, monthly or a one-off clean."
+  ],
+  [
+   "Do you do end-of-lease cleans?",
+   "Yes, including carpet and window cleaning."
+  ]
+ ],
+ "aboutHead": "About South East Cleaning",
+ "aboutSub": "Locally owned, cleaning Mount Gambier since 2012.",
+ "aboutParas": [
+  "South East Domestic And Office Cleaning is a locally owned Mount Gambier business, cleaning offices, businesses and homes since 2012.",
+  "We're available 7 days a week, with fully insured cleaners who hold police clearances, and we specialise in after-hours, Sunday and public holiday appointments.",
+  "Call 0401 728 754 for a free estimate."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Thorough",
+   "A high standard, every visit."
+  ],
+  [
+   "Reliable",
+   "Week in, week out."
+  ],
+  [
+   "Flexible",
+   "After-hours and weekends."
+  ]
+ ],
+ "contactHead": "Get a cleaning quote",
+ "contactSub": "Tell us what needs cleaning and how often, and we'll get back to you. Or call 0401 728 754.",
+ "bandText": "Want your office sparkling on Monday?",
+ "footerBlurb": "Office, commercial, domestic and end-of-lease cleaning in Mount Gambier since 2012.",
+ "hours": [
+  [
+   "Mon – Sun",
+   "9am – 5pm"
+  ],
+  [
+   "After-hours",
+   "By appointment"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Great communication, and the cleaning service for our offices is superb. Highly recommend.",
+   "who": "Matthew · Yellow Pages",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "They are very thorough and continue to maintain a high standard.",
+   "who": "Dee · Yellow Pages",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Very friendly, professional and reliable service maintaining our offices.",
+   "who": "Erica · Yellow Pages",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "I wish to thank Michael for his outstanding service and reliability in maintaining our offices.",
+   "who": "Tom S. · Yellow Pages",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Great cleaning service. Flexible reliable and gets the job done.",
+   "who": "Jason L. · Yellow Pages",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Efficient, thorough, and reliable!",
+   "who": "Peter J. · Yellow Pages",
+   "src": "Yellow Pages"
+  }
+ ],
+ "reviewsSub": "From Yellow Pages reviews.",
+ "formExtra": [
+  [
+   "Office, home or end-of-lease?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "20px",
+  "btnRadius": "999px",
+  "h1max": "84px",
+  "logoRadius": 999,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "onAccent": "#12303A",
+  "icon": "squeegee",
+  "fontsQuery": "family=Josefin+Sans:wght@600;700&family=Nunito:wght@400;600;700",
+  "headFont": "\"Josefin Sans\",system-ui,sans-serif",
+  "bodyFont": "\"Nunito\",system-ui,sans-serif",
+  "headerBg": "#FFFFFF",
+  "bg": "#F7FBFB",
+  "surface": "#E6F3F2",
+  "ink": "#12303A",
+  "muted": "#4F6A72",
+  "line": "#D3E6E5",
+  "brand": "#0E7C86",
+  "brand2": "#0A5C64",
+  "accent": "#B6D94C",
+  "headerInk": "#0E7C86",
+  "overlay": "rgba(10,92,100,.78)",
+  "footBg": "#0B3B44",
+  "footInk": "#A9C9CD",
+  "footHead": "#B6D94C",
+  "logoBg": "#0E7C86",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "split",
+   "hero": "split",
+   "stats": "strip",
+   "services": "side",
+   "why": "stackimg",
+   "gallery": "strip",
+   "reviews": "cards",
+   "hours": "cards",
+   "cta": "card",
+   "footer": "bold",
+   "pagehead": "solid",
+   "decor": "none",
+   "btn": "flat",
+   "order": "C",
+   "eyebrow": false
+  },
+  "hero": "split"
+ }
+}

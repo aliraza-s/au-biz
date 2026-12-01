@@ -1,0 +1,251 @@
+{
+ "schemaType": "HousePainter",
+ "formButton": "Send request",
+ "formHead": "Free quote request",
+ "reviewsHead": "Client feedback",
+ "ctaLabel": "Get a free quote",
+ "slug": "cutting-edge-painting-warrnambool",
+ "name": "Cutting Edge Painting Contractors",
+ "short": "Cutting Edge",
+ "tag": "Painting & decorating · Warrnambool",
+ "street": "",
+ "suburb": "Warrnambool",
+ "state": "VIC",
+ "postcode": "3280",
+ "phone": "0408 339 535",
+ "phoneIntl": "+61408339535",
+ "topline": "Serving Warrnambool since 2004 · Call Sam 0408 339 535",
+ "addressLine": "Warrnambool VIC 3280",
+ "area": "Warrnambool and Southwest Victoria",
+ "areaShort": "Warrnambool",
+ "areaText": "Cutting Edge Painting Contractors is based in Warrnambool and paints across Southwest Victoria. Call Sam on 0408 339 535.",
+ "mapQuery": "Warrnambool VIC 3280",
+ "seoTitle": "Painters & decorators in Warrnambool",
+ "metaDesc": "Cutting Edge Painting Contractors, Warrnambool: domestic, commercial and industrial painting, restorations, spraying and decorative finishes since 2004. Call Sam on 0408 339 535.",
+ "ownerOrUs": "Sam",
+ "badge": [
+  "Since 2004",
+  "Locally owned"
+ ],
+ "facebook": "https://www.facebook.com/profile.php?id=100063489249929",
+ "hero": {
+  "title": "A finish worth looking at twice.",
+  "titleHtml": "A finish worth<br><em>looking at twice.</em>",
+  "lede": "Locally owned painting and decorating, serving Warrnambool since 2004. Homes, rentals, commercial and heritage work with fully qualified tradespeople.",
+  "trust": [
+   "Since 2004",
+   "Free quotes",
+   "Southwest Victoria"
+  ]
+ },
+ "images": {
+  "hero": "1742900280864-bcc27353ceba",
+  "heroAlt": "Painter working on a building exterior",
+  "about": "1574359411659-15573a27fd0c",
+  "about2": "1525909002-1b05e0c869d8",
+  "aboutAlt": "Painters on ladders",
+  "gallery": [
+   "1688372199140-cade7ae820fe",
+   "1734475318787-b2b737296469",
+   "1745665777586-09381ba528d6",
+   "1679018179962-06922435f6bc",
+   "1776269077163-e26abbc6189d",
+   "1742900280861-32bed068938b"
+  ]
+ },
+ "servicesHead": "Painting & decorating",
+ "servicesSub": "New work and restorations, inside and out.",
+ "services": [
+  {
+   "id": "residential",
+   "title": "Domestic painting",
+   "img": "1745665777586-09381ba528d6",
+   "short": "Homes and rentals.",
+   "long": "Interior and exterior painting for homes and rental properties, with free colour consultations.",
+   "points": [
+    "Interior",
+    "Exterior",
+    "Colour advice"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Commercial & industrial",
+   "img": "1742900280864-bcc27353ceba",
+   "short": "Bigger jobs, done right.",
+   "long": "Commercial and industrial painting, protective coatings, waterproofing and high-access jobs.",
+   "points": [
+    "Commercial",
+    "Protective coatings",
+    "High access"
+   ]
+  },
+  {
+   "id": "restoration",
+   "title": "Restorations & repairs",
+   "img": "1734475318787-b2b737296469",
+   "short": "Heritage and period work.",
+   "long": "Heritage and period restorations, plus repairs to smoke, water, fire, timber decay and graffiti damage.",
+   "points": [
+    "Heritage",
+    "Damage repair",
+    "Surface prep"
+   ]
+  },
+  {
+   "id": "spraying",
+   "title": "Spraying",
+   "img": "1679018179962-06922435f6bc",
+   "short": "Airless and low-pressure.",
+   "long": "Airless and low-pressure spray painting for a smooth, even finish.",
+   "points": [
+    "Airless",
+    "Low-pressure",
+    "Even finish"
+   ]
+  },
+  {
+   "id": "decorative",
+   "title": "Decorative finishes",
+   "img": "1525909002-1b05e0c869d8",
+   "short": "Something a bit special.",
+   "long": "Marbling, staining, stencilling, sponging and mirror finishes.",
+   "points": [
+    "Marbling",
+    "Staining",
+    "Stencilling"
+   ]
+  }
+ ],
+ "whyHead": "Why Warrnambool calls Sam",
+ "whyText": "Reliable painting and maintenance, competitive pricing and fully qualified tradespeople.",
+ "why": [
+  "Serving Warrnambool since 2004",
+  "Fully qualified tradespeople",
+  "Free quotes & colour advice",
+  "Weekend work by appointment"
+ ],
+ "galleryHead": "Recent colour",
+ "gallerySub": "Interiors, exteriors and restorations.",
+ "faq": [
+  [
+   "Which areas do you cover?",
+   "Warrnambool and Southwest Victoria."
+  ],
+  [
+   "What are your hours?",
+   "Monday to Friday 7am to 5pm. Saturdays by appointment."
+  ],
+  [
+   "Do you give free quotes?",
+   "Yes, free quotes and colour consultations."
+  ],
+  [
+   "Do you do heritage work?",
+   "Yes, heritage and period restorations."
+  ]
+ ],
+ "aboutHead": "About Cutting Edge",
+ "aboutSub": "Locally owned, serving Warrnambool since 2004.",
+ "aboutParas": [
+  "Cutting Edge Painting Contractors is a locally owned painting and decorating business that has served Warrnambool since 2004.",
+  "We offer reliable painting and maintenance at competitive prices, from homes and rentals to commercial, industrial and heritage work, all by fully qualified tradespeople.",
+  "Call Sam on 0408 339 535 for a free quote."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Reliable",
+   "Fitted into tight timeframes."
+  ],
+  [
+   "Qualified",
+   "Fully qualified tradespeople."
+  ],
+  [
+   "Detailed",
+   "Quality of finish first."
+  ]
+ ],
+ "contactHead": "Get a free quote",
+ "contactSub": "Tell Sam about the job and he'll get back to you. Or call 0408 339 535.",
+ "bandText": "Ready for a fresh coat?",
+ "footerBlurb": "Painting and decorating in Warrnambool and Southwest Victoria since 2004.",
+ "hours": [
+  [
+   "Mon – Fri",
+   "7am – 5pm"
+  ],
+  [
+   "Saturday",
+   "By appointment"
+  ],
+  [
+   "Sunday",
+   "Closed"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Sam was great to deal with. He inspected the property and provided a quote on the same day. Sam fitted us into his schedule and completed the job early and on budget. The property looks fantastic and the attention to detail and quality of finish is everything you would hope for.",
+   "who": "Kate D. · Yellow Pages",
+   "src": "Yellow Pages"
+  }
+ ],
+ "reviewsSub": "From Yellow Pages.",
+ "formExtra": [
+  [
+   "Inside, outside or both?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "2px",
+  "btnRadius": "2px",
+  "h1max": "84px",
+  "logoRadius": 2,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "onAccent": "#FFFFFF",
+  "icon": "brush",
+  "fontsQuery": "family=Playfair+Display:ital,wght@0,700;1,700&family=Mulish:wght@400;600;700",
+  "headFont": "\"Playfair Display\",Georgia,serif",
+  "bodyFont": "\"Mulish\",system-ui,sans-serif",
+  "headerBg": "#FBF7F2",
+  "bg": "#FBF7F2",
+  "surface": "#F1E9DF",
+  "ink": "#2A211C",
+  "muted": "#6B5D54",
+  "line": "#E3D8CB",
+  "brand": "#B4532A",
+  "brand2": "#8A3C1C",
+  "accent": "#7E9C83",
+  "headerInk": "#2A211C",
+  "overlay": "rgba(42,33,28,.72)",
+  "footBg": "#2A211C",
+  "footInk": "#C9BBAF",
+  "footHead": "#E8A27F",
+  "logoBg": "#B4532A",
+  "logoFg": "#FBF7F2",
+  "layout": {
+   "nav": "center",
+   "hero": "center",
+   "stats": "none",
+   "services": "list",
+   "why": "band",
+   "gallery": "bento",
+   "reviews": "featured",
+   "hours": "mapbg",
+   "cta": "card",
+   "footer": "simple",
+   "pagehead": "light",
+   "decor": "dots",
+   "btn": "arrow",
+   "order": "D",
+   "eyebrow": true
+  },
+  "hero": "center"
+ }
+}

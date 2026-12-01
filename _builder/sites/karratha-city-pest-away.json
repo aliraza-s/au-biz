@@ -1,0 +1,255 @@
+{
+ "schemaType": "HomeAndConstructionBusiness",
+ "formButton": "Request a call back",
+ "formHead": "Book a treatment",
+ "reviewsHead": "Karratha says",
+ "ctaLabel": "Book a treatment",
+ "slug": "karratha-city-pest-away",
+ "name": "Karratha City Pest Away",
+ "short": "City Pest Away",
+ "tag": "Pest control · Karratha WA",
+ "street": "",
+ "suburb": "Millars Well",
+ "state": "WA",
+ "postcode": "6714",
+ "phone": "0438 622 486",
+ "phoneIntl": "+61438622486",
+ "topline": "Karratha pest control · Open 24/7 · Call 0438 622 486",
+ "addressLine": "Millars Well, Karratha WA 6714",
+ "area": "Karratha",
+ "areaShort": "Karratha",
+ "areaText": "Karratha City Pest Away is based in Millars Well, Karratha. Call 0438 622 486 to set up an appointment.",
+ "mapQuery": "Millars Well WA 6714",
+ "seoTitle": "Pest control in Karratha",
+ "metaDesc": "Karratha City Pest Away: local pest control for homes and businesses in Karratha since 2013, including cockroach treatments. Open 24/7. Call 0438 622 486.",
+ "ownerOrUs": "us",
+ "badge": [
+  "Open 24/7",
+  "Since 2013"
+ ],
+ "formEmail": "northstarpestcontrol@yahoo.com.au",
+ "hero": {
+  "title": "Pests out. Peace of mind in.",
+  "titleHtml": "Pests out.<br>Peace of mind in.",
+  "lede": "Local Karratha pest control since 2013, for homes and businesses. Give us a call to set up an appointment. We're open 24/7.",
+  "trust": [
+   "Open 24/7",
+   "Since 2013",
+   "Homes & commercial"
+  ]
+ },
+ "images": {
+  "hero": "1747659629851-a92bd71149f6",
+  "heroAlt": "Technician holding a spray unit",
+  "about": "1583847268964-b28dc8f51f92",
+  "about2": "1484154218962-a197022b5858",
+  "aboutAlt": "Clean, pest-free living room",
+  "gallery": [
+   "1747659629851-a92bd71149f6",
+   "1484154218962-a197022b5858",
+   "1502005097973-6a7082348e28",
+   "1541123437800-1bb1317badc2",
+   "1757387240036-d7eb9b096c40",
+   "1583847268964-b28dc8f51f92"
+  ]
+ },
+ "servicesHead": "Pest control",
+ "servicesSub": "Call to set up an appointment, any day of the week.",
+ "services": [
+  {
+   "id": "cockroaches",
+   "title": "Cockroach treatment",
+   "img": "1484154218962-a197022b5858",
+   "short": "Kitchens back to normal.",
+   "long": "Cockroach treatments for homes, including new homes before you settle in.",
+   "points": [
+    "Homes",
+    "New homes",
+    "Kitchens"
+   ]
+  },
+  {
+   "id": "homes",
+   "title": "Home pest control",
+   "img": "1583847268964-b28dc8f51f92",
+   "short": "For Karratha households.",
+   "long": "Pest control for Karratha homes, on time and on budget.",
+   "points": [
+    "On time",
+    "Thorough",
+    "Friendly"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Commercial premises",
+   "img": "1502005097973-6a7082348e28",
+   "short": "Businesses covered too.",
+   "long": "Pest control for commercial premises around Karratha.",
+   "points": [
+    "Commercial",
+    "Local",
+    "Responsive"
+   ]
+  },
+  {
+   "id": "24-7",
+   "title": "24/7 appointments",
+   "img": "1757387240036-d7eb9b096c40",
+   "short": "Open around the clock.",
+   "long": "We're open 24/7, including public holidays. Give us a call to set up an appointment.",
+   "points": [
+    "24/7",
+    "Public holidays",
+    "Call to book"
+   ]
+  }
+ ],
+ "whyHead": "Why Karratha calls us",
+ "whyText": "Customers describe arriving on time, being thorough and going above and beyond.",
+ "why": [
+  "In Karratha since 2013",
+  "Open 24/7",
+  "Public Health Lic 2247",
+  "Homes & commercial"
+ ],
+ "galleryHead": "Pest-free homes",
+ "gallerySub": "Kitchens, living areas and the places pests like to hide.",
+ "faq": [
+  [
+   "Where are you based?",
+   "Millars Well, Karratha WA 6714."
+  ],
+  [
+   "When can you come out?",
+   "We're open 24/7, including public holidays. Call 0438 622 486 to set up an appointment."
+  ],
+  [
+   "Do you treat cockroaches?",
+   "Yes, cockroach treatments for homes."
+  ],
+  [
+   "Do you do commercial pest control?",
+   "Yes, commercial premises as well as homes."
+  ]
+ ],
+ "aboutHead": "About Karratha City Pest Away",
+ "aboutSub": "Local pest control since 2013.",
+ "aboutParas": [
+  "Karratha City Pest Away has looked after Karratha homes and businesses since 2013.",
+  "We hold Public Health Licence 2247 and we're open 24/7, including public holidays.",
+  "Give us a call on 0438 622 486 to set up an appointment."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "On time",
+   "We turn up when we say."
+  ],
+  [
+   "Thorough",
+   "Done properly."
+  ],
+  [
+   "Responsive",
+   "Open 24/7."
+  ]
+ ],
+ "contactHead": "Book a treatment",
+ "contactSub": "Send your details and we'll call you back. Or call 0438 622 486, 24/7.",
+ "bandText": "Seen something scuttle?",
+ "footerBlurb": "Pest control for Karratha homes and businesses since 2013.",
+ "hours": [
+  [
+   "Mon – Sun",
+   "Open 24 hours"
+  ],
+  [
+   "Public holidays",
+   "Open 24 hours"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Operator arrived on time and did a fantastic job. Will definitely use them again!",
+   "who": "Tania B. · Yellow Pages",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Excellent service, I would not recommend anyone other than Darren!",
+   "who": "Keni B. · Yellow Pages",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Always goes above and beyond at my place!",
+   "who": "Mike A. · Yellow Pages",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Great bloke. Good at his work!",
+   "who": "Dave M. · Yellow Pages",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Very thorough",
+   "who": "Sharnie R. · Yellow Pages",
+   "src": "Yellow Pages"
+  }
+ ],
+ "reviewsSub": "From Yellow Pages reviews.",
+ "formExtra": [
+  [
+   "What pest?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "16px",
+  "btnRadius": "12px",
+  "h1max": "72px",
+  "logoRadius": 14,
+  "headTrack": "-.03em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "onAccent": "#FFFFFF",
+  "icon": "bugshield",
+  "fontsQuery": "family=Unbounded:wght@600;800&family=Figtree:wght@400;500;700",
+  "headFont": "\"Unbounded\",system-ui,sans-serif",
+  "bodyFont": "\"Figtree\",system-ui,sans-serif",
+  "headerBg": "#FFFFFF",
+  "bg": "#FFFFFF",
+  "surface": "#F6EEE8",
+  "ink": "#1F1612",
+  "muted": "#64554D",
+  "line": "#EADDD3",
+  "brand": "#0F4C4C",
+  "brand2": "#093636",
+  "accent": "#D2552B",
+  "headerInk": "#0F4C4C",
+  "overlay": "rgba(9,54,54,.78)",
+  "footBg": "#093636",
+  "footInk": "#A8C4C2",
+  "footHead": "#F08A5E",
+  "logoBg": "#D2552B",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "bar",
+   "hero": "overlay",
+   "stats": "strip",
+   "services": "tiles",
+   "why": "split",
+   "gallery": "tilt",
+   "reviews": "slider",
+   "hours": "grid",
+   "cta": "band",
+   "footer": "grid",
+   "pagehead": "image",
+   "decor": "blob",
+   "btn": "shadow",
+   "order": "E",
+   "eyebrow": true
+  },
+  "hero": "overlay"
+ }
+}

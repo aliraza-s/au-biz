@@ -1,0 +1,215 @@
+{
+ "schemaType": "Electrician",
+ "formButton": "Send job details",
+ "formHead": "Book a job",
+ "reviewsHead": "From a Warwick customer",
+ "ctaLabel": "Book an electrician",
+ "slug": "noble-electrical-warwick",
+ "name": "Noble Electrical",
+ "short": "Noble Electrical",
+ "tag": "Electrician · Warwick QLD",
+ "street": "82 Hawker Road",
+ "suburb": "Warwick",
+ "state": "QLD",
+ "postcode": "4370",
+ "phone": "0418 730 495",
+ "phoneIntl": "+61418730495",
+ "topline": "Local Warwick electrician · Call Sean 0418 730 495",
+ "addressLine": "82 Hawker Road, Warwick QLD 4370",
+ "area": "Warwick",
+ "areaShort": "Warwick",
+ "areaText": "Noble Electrical is on Hawker Road in Warwick. Call Sean on 0418 730 495.",
+ "mapQuery": "82 Hawker Road, Warwick QLD 4370",
+ "seoTitle": "Electrician in Warwick QLD",
+ "metaDesc": "Noble Electrical, Warwick QLD: local electrical contractor for homes, including cooktop and oven repairs. Call Sean on 0418 730 495.",
+ "ownerOrUs": "Sean",
+ "badge": [
+  "Warwick local",
+  "Electrical contractor"
+ ],
+ "formEmail": "sean.noble@rocketmail.com",
+ "hero": {
+  "title": "Your local Warwick sparky.",
+  "titleHtml": "Your local<br>Warwick sparky.",
+  "lede": "Electrical work around Warwick from Sean at Noble Electrical. Cooktop down? Oven not heating? Call or send the job details.",
+  "trust": [
+   "Warwick local",
+   "Prompt service",
+   "Call Sean direct"
+  ]
+ },
+ "images": {
+  "hero": "1758101755915-462eddc23f57",
+  "heroAlt": "Electrician testing a switchboard",
+  "about": "1787672357491-d43acdf974cb",
+  "about2": "1645651964715-d200ce0939cc",
+  "aboutAlt": "Tradesman in work uniform",
+  "gallery": [
+   "1635335874521-7987db781153",
+   "1761507320645-b11a00bfcc34",
+   "1780034766312-73825064806c",
+   "1783419752280-46a2073ef7dc",
+   "1576446468729-7674e99608f5",
+   "1783419482520-2f8b80a40369"
+  ]
+ },
+ "servicesHead": "Electrical work",
+ "servicesSub": "Electrical contracting for Warwick homes.",
+ "services": [
+  {
+   "id": "electrical",
+   "title": "Electrical contracting",
+   "img": "1780034766312-73825064806c",
+   "short": "Local electrical work.",
+   "long": "Electrical contracting for homes around Warwick. Call Sean to talk through the job.",
+   "points": [
+    "Homes",
+    "Warwick",
+    "Call Sean"
+   ]
+  },
+  {
+   "id": "appliances",
+   "title": "Cooktop & oven repairs",
+   "img": "1635335874521-7987db781153",
+   "short": "Back to cooking, fast.",
+   "long": "Electric cooktop and oven faults diagnosed and fixed, with an estimate if parts are needed.",
+   "points": [
+    "Cooktops",
+    "Ovens",
+    "Estimates"
+   ]
+  },
+  {
+   "id": "callouts",
+   "title": "Prompt call-outs",
+   "img": "1758101755915-462eddc23f57",
+   "short": "No weeks-long wait.",
+   "long": "When something fails, Sean aims to get there quickly. One customer had him there the next morning.",
+   "points": [
+    "Prompt",
+    "Courteous",
+    "Local"
+   ]
+  }
+ ],
+ "whyHead": "Why Warwick calls Sean",
+ "whyText": "When other electricians quoted a two to six week wait, Sean came the next morning.",
+ "why": [
+  "Prompt service",
+  "Courteous and friendly",
+  "Estimates up front",
+  "Local to Warwick"
+ ],
+ "galleryHead": "Electrical work",
+ "gallerySub": "Wiring, switchboards and appliances.",
+ "faq": [
+  [
+   "Where are you based?",
+   "82 Hawker Road, Warwick QLD 4370."
+  ],
+  [
+   "How do I book?",
+   "Call Sean on 0418 730 495 or send the job details with the form."
+  ],
+  [
+   "Do you fix cooktops and ovens?",
+   "Yes. Sean repairs electric cooktops and ovens and gives an estimate first where parts are needed."
+  ]
+ ],
+ "aboutHead": "About Noble Electrical",
+ "aboutSub": "Sean Noble, Warwick electrician.",
+ "aboutParas": [
+  "Noble Electrical is a Warwick electrical contractor run by Sean Noble, based on Hawker Road.",
+  "Customers describe prompt, courteous service from a genuinely nice bloke.",
+  "Call Sean on 0418 730 495 to book a job."
+ ],
+ "valuesHead": "How Sean works",
+ "values": [
+  [
+   "Prompt",
+   "Gets there fast."
+  ],
+  [
+   "Courteous",
+   "Easy to deal with."
+  ],
+  [
+   "Upfront",
+   "Estimates before work."
+  ]
+ ],
+ "contactHead": "Book an electrician",
+ "contactSub": "Send Sean the job details and he'll get back to you. Or call 0418 730 495.",
+ "bandText": "Something stopped working?",
+ "footerBlurb": "Electrical contractor in Warwick QLD.",
+ "hours": [
+  [
+   "Bookings",
+   "Call 0418 730 495"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Prompt and courteous service and a genuinely nice bloke. My cooktop and oven both failed one after the other. But Sean Noble came the next morning and fixed the cooktop immediately, and gave me an estimate on fixing the oven. Thank you Sean.",
+   "who": "Gerri · Yellow Pages",
+   "src": "Yellow Pages"
+  }
+ ],
+ "reviewsSub": "From Yellow Pages.",
+ "formExtra": [
+  [
+   "What needs fixing?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "4px",
+  "btnRadius": "4px",
+  "h1max": "84px",
+  "logoRadius": 4,
+  "headTrack": "-.02em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "onAccent": "#16181D",
+  "icon": "plug",
+  "fontsQuery": "family=Sora:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600",
+  "headFont": "\"Sora\",system-ui,sans-serif",
+  "bodyFont": "\"IBM Plex Sans\",system-ui,sans-serif",
+  "headerBg": "#16181D",
+  "bg": "#FAFAF7",
+  "surface": "#F0EFE8",
+  "ink": "#16181D",
+  "muted": "#5A5D66",
+  "line": "#DEDDD5",
+  "brand": "#16181D",
+  "brand2": "#0C0D10",
+  "accent": "#FFC72C",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(12,13,16,.8)",
+  "footBg": "#0C0D10",
+  "footInk": "#A9ABB3",
+  "footHead": "#FFC72C",
+  "logoBg": "#FFC72C",
+  "logoFg": "#16181D",
+  "layout": {
+   "nav": "pill",
+   "hero": "mosaic",
+   "stats": "ticker",
+   "services": "bento",
+   "why": "splitR",
+   "gallery": "strip",
+   "reviews": "featured",
+   "hours": "grid",
+   "cta": "dark",
+   "footer": "bold",
+   "pagehead": "image",
+   "decor": "grid",
+   "btn": "shadow",
+   "order": "B",
+   "eyebrow": false
+  },
+  "hero": "mosaic"
+ }
+}
