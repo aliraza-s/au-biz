@@ -1,0 +1,233 @@
+{
+ "schemaType": "RoofingContractor",
+ "formButton": "Send roof details",
+ "formHead": "Ask for a free quote",
+ "reviewsHead": "From a Toowoomba customer",
+ "ctaLabel": "Get a free roofing quote",
+ "slug": "mick-hayward-roofing-toowoomba",
+ "name": "Mick Hayward Roofing",
+ "short": "Mick Hayward Roofing",
+ "tag": "Roofing · Toowoomba QLD",
+ "street": "",
+ "suburb": "Westbrook",
+ "state": "QLD",
+ "postcode": "4350",
+ "phone": "0407 556 967",
+ "phoneIntl": "+61407556967",
+ "topline": "Family-owned Toowoomba roofer · QBCC 15025924 · Call Mick 0407 556 967",
+ "addressLine": "Westbrook, Toowoomba QLD",
+ "area": "the Toowoomba region",
+ "areaShort": "Toowoomba",
+ "areaText": "Mick Hayward Roofing is a family-owned roofer covering homes, offices and sheds across the Toowoomba region. Call Mick on 0407 556 967.",
+ "mapQuery": "Westbrook QLD 4350",
+ "seoTitle": "Roofer in Toowoomba QLD",
+ "metaDesc": "Mick Hayward Roofing, Toowoomba QLD: family-owned roofer for re-roofing, repairs, new roofs, restorations, gutters, skylights and whirlybirds. QBCC 15025924. Call Mick on 0407 556 967.",
+ "ownerOrUs": "Mick",
+ "badge": [
+  "Family owned",
+  "QBCC licensed"
+ ],
+ "rating": 5.0,
+ "reviewCount": 1,
+ "ratingSource": "Localsearch",
+ "hero": {
+  "title": "Roofs done right in Toowoomba.",
+  "titleHtml": "Roofs done right<br>in Toowoomba.",
+  "lede": "Re-roofing, repairs, new roofs and restorations for homes, offices and sheds. Gutters, fascia, skylights and whirlybirds too.",
+  "trust": [
+   "Family owned",
+   "QBCC 15025924",
+   "Free quotes"
+  ]
+ },
+ "images": {
+  "hero": "1780445392484-5fb7d5610708",
+  "heroAlt": "Hands fastening metal roofing",
+  "about": "1673645652350-6a4c31c1c78f",
+  "about2": "1635424824849-1b09bdcc55b1",
+  "aboutAlt": "Roofer at work",
+  "gallery": [
+   "1763665814485-a0a1b6f51ed7",
+   "1632759145351-1d592919f522",
+   "1779941373840-a93f6e0d5db0",
+   "1779941674155-429b26d214c4",
+   "1787672357715-46d73872fe79",
+   "1635424709961-f3a150459ad4"
+  ]
+ },
+ "servicesHead": "Roofing services",
+ "servicesSub": "For homes, offices and sheds across the Toowoomba region.",
+ "services": [
+  {
+   "id": "reroof",
+   "title": "Re-roofing & new roofs",
+   "img": "1787672357715-46d73872fe79",
+   "short": "A new roof overhead.",
+   "long": "Re-roofing and new roofs for residential and commercial properties, from homes to sheds.",
+   "points": [
+    "Re-roofing",
+    "New roofs",
+    "Sheds"
+   ]
+  },
+  {
+   "id": "repairs",
+   "title": "Repairs & restorations",
+   "img": "1635424709961-f3a150459ad4",
+   "short": "Fix it before it spreads.",
+   "long": "Roof repairs and roof restorations, plus roof reports for insurance builders.",
+   "points": [
+    "Repairs",
+    "Restorations",
+    "Insurance reports"
+   ]
+  },
+  {
+   "id": "gutters",
+   "title": "Gutters, fascia & downpipes",
+   "img": "1763665814485-a0a1b6f51ed7",
+   "short": "Water off, the right way.",
+   "long": "Fascia, gutters and downpipes installed and repaired, with leaf guards to keep them clear.",
+   "points": [
+    "Gutters",
+    "Fascia",
+    "Leaf guards"
+   ]
+  },
+  {
+   "id": "skylights",
+   "title": "Skylights & whirlybirds",
+   "img": "1780445392484-5fb7d5610708",
+   "short": "Light and air in.",
+   "long": "Skylights and whirlybirds supplied and installed for homes and sheds.",
+   "points": [
+    "Skylights",
+    "Whirlybirds",
+    "Homes & sheds"
+   ]
+  }
+ ],
+ "whyHead": "Why Toowoomba calls Mick",
+ "whyText": "A family-owned roofer: one customer says Mick and his crew are a pleasure to deal with and their workmanship is second to none.",
+ "why": [
+  "Family-owned business",
+  "QBCC licence 15025924",
+  "Homes, offices and sheds",
+  "Free quotes"
+ ],
+ "galleryHead": "Up on the roof",
+ "gallerySub": "Metal roofing, gutters and repairs.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "The Toowoomba region."
+  ],
+  [
+   "Are you licensed?",
+   "Yes. QBCC licence no. 15025924."
+  ],
+  [
+   "Do you do insurance work?",
+   "Yes. Mick provides roof reports for insurance builders."
+  ]
+ ],
+ "aboutHead": "About Mick Hayward Roofing",
+ "aboutSub": "A family-owned roofer in Toowoomba.",
+ "aboutParas": [
+  "Mick Hayward Roofing is a family-owned roofing business serving the Toowoomba region, working on residential and commercial properties including homes, offices and sheds.",
+  "As well as roofing, Mick supplies skylights and whirlybirds and looks after gutters and fascia.",
+  "Call Mick on 0407 556 967 for a free quote."
+ ],
+ "valuesHead": "How Mick works",
+ "values": [
+  [
+   "Family owned",
+   "Local business."
+  ],
+  [
+   "Licensed",
+   "QBCC 15025924."
+  ],
+  [
+   "Free quotes",
+   "Know the cost first."
+  ]
+ ],
+ "contactHead": "Ask for a free quote",
+ "contactSub": "Tell Mick about the roof and he'll get back to you. Or call 0407 556 967.",
+ "bandText": "Leaking roof or rusty gutters?",
+ "footerBlurb": "Family-owned roofing in the Toowoomba region.",
+ "hours": [
+  [
+   "Mon – Fri",
+   "9:00am – 5:00pm"
+  ],
+  [
+   "Weekends",
+   "Closed"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "The team here are the best at what they do. Not only is their workmanship second to none, Mick and his crew are a pleasure to deal with. Highly recommend.",
+   "who": "Ryan · Localsearch",
+   "src": "Localsearch"
+  }
+ ],
+ "reviewsSub": "From Localsearch.",
+ "formExtra": [
+  [
+   "Roof, gutters or skylight?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "2px",
+  "btnRadius": "2px",
+  "h1max": "92px",
+  "logoRadius": 2,
+  "headTrack": ".01em",
+  "headExtra": "text-transform:uppercase;",
+  "headWeight": "800",
+  "onBrand": "#FFFFFF",
+  "onAccent": "#16181D",
+  "icon": "layers",
+  "fontsQuery": "family=Saira+Condensed:wght@600;800&family=Source+Sans+3:wght@400;600;700",
+  "headFont": "\"Saira Condensed\",Impact,sans-serif",
+  "bodyFont": "\"Source Sans 3\",system-ui,sans-serif",
+  "headerBg": "#1E1B1A",
+  "bg": "#F6F3F1",
+  "surface": "#ECE5E1",
+  "ink": "#1E1B1A",
+  "muted": "#615956",
+  "line": "#DDD3CE",
+  "brand": "#7A2E1F",
+  "brand2": "#5A2016",
+  "accent": "#F2C14E",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(30,27,26,.72)",
+  "footBg": "#1E1B1A",
+  "footInk": "#B9AEA9",
+  "footHead": "#F2C14E",
+  "logoBg": "#7A2E1F",
+  "logoFg": "#F2C14E",
+  "layout": {
+   "nav": "pill",
+   "hero": "overlay",
+   "stats": "strip",
+   "services": "list",
+   "why": "band",
+   "gallery": "strip",
+   "reviews": "featured",
+   "hours": "grid",
+   "cta": "card",
+   "footer": "bold",
+   "pagehead": "solid",
+   "decor": "lines",
+   "btn": "flat",
+   "order": "C",
+   "eyebrow": true
+  },
+  "hero": "overlay"
+ }
+}

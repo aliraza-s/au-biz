@@ -1,0 +1,225 @@
+{
+ "schemaType": "Electrician",
+ "formButton": "Send job details",
+ "formHead": "Book an electrician",
+ "reviewsHead": "Reviews",
+ "ctaLabel": "Book an electrician",
+ "slug": "adam-wilkins-electrical-port-lincoln",
+ "name": "Adam Wilkins Electrical",
+ "short": "Adam Wilkins Electrical",
+ "tag": "Electrician · Port Lincoln SA",
+ "street": "",
+ "suburb": "Port Lincoln",
+ "state": "SA",
+ "postcode": "5606",
+ "phone": "0428 260 570",
+ "phoneIntl": "+61428260570",
+ "topline": "Port Lincoln electrical contractor since 1987 · Call Adam 0428 260 570",
+ "addressLine": "Port Lincoln SA 5606",
+ "area": "Port Lincoln, Coffin Bay, Cummins and Tumby Bay",
+ "areaShort": "Port Lincoln",
+ "areaText": "Adam Wilkins Electrical is based in Port Lincoln and travels to Coffin Bay, Cummins and Tumby Bay. Call Adam on 0428 260 570.",
+ "mapQuery": "Port Lincoln SA 5606",
+ "seoTitle": "Electrician in Port Lincoln SA",
+ "metaDesc": "Adam Wilkins Electrical, Port Lincoln SA: locally owned electrical contractor since 1987. Wiring, LED lighting, solar, safety switches, test and tag. Call Adam on 0428 260 570.",
+ "ownerOrUs": "Adam",
+ "badge": [
+  "Since 1987",
+  "Locally owned"
+ ],
+ "formEmail": "adamwilkinselectrical@gmail.com",
+ "hero": {
+  "title": "Port Lincoln's electrician since 1987.",
+  "titleHtml": "Port Lincoln's<br>electrician since 1987.",
+  "lede": "Prompt, reliable service for all kinds of electrical jobs, domestic and commercial. Wiring, lighting, solar and more across Lower Eyre Peninsula.",
+  "trust": [
+   "Established 1987",
+   "Domestic & commercial",
+   "Locally owned"
+  ]
+ },
+ "images": {
+  "hero": "1621905251189-08b45d6a269e",
+  "heroAlt": "Electrician installing wiring",
+  "about": "1544724569-5f546fd6f2b5",
+  "about2": "1758101755915-462eddc23f57",
+  "aboutAlt": "Electrician at work",
+  "gallery": [
+   "1682345262055-8f95f3c513ea",
+   "1646640381839-02748ae8ddf0",
+   "1555963966-b7ae5404b6ed",
+   "1660330589693-99889d60181e",
+   "1783419752280-46a2073ef7dc",
+   "1576446468729-7674e99608f5"
+  ]
+ },
+ "servicesHead": "Electrical services",
+ "servicesSub": "Domestic and commercial electrical work around Port Lincoln.",
+ "services": [
+  {
+   "id": "wiring",
+   "title": "Wiring & rewiring",
+   "img": "1660330589693-99889d60181e",
+   "short": "Cabling done properly.",
+   "long": "Cabling, connections, wiring and rewiring for homes and businesses, plus power point installation.",
+   "points": [
+    "Cabling",
+    "Rewiring",
+    "Power points"
+   ]
+  },
+  {
+   "id": "lighting",
+   "title": "LED lighting",
+   "img": "1555963966-b7ae5404b6ed",
+   "short": "Brighter, for less.",
+   "long": "LED lighting installed inside and out, for homes and commercial premises.",
+   "points": [
+    "LED",
+    "Indoor",
+    "Outdoor"
+   ]
+  },
+  {
+   "id": "solar",
+   "title": "Solar systems",
+   "img": "1682345262055-8f95f3c513ea",
+   "short": "Install, maintain, repair.",
+   "long": "Solar system installation, maintenance and repair.",
+   "points": [
+    "Installation",
+    "Maintenance",
+    "Repairs"
+   ]
+  },
+  {
+   "id": "safety",
+   "title": "Safety switches & test and tag",
+   "img": "1646640381839-02748ae8ddf0",
+   "short": "Stay safe and compliant.",
+   "long": "Safety switches, testing and tagging, variable speed drives and high-voltage maintenance.",
+   "points": [
+    "Safety switches",
+    "Test & tag",
+    "Variable speed drives"
+   ]
+  }
+ ],
+ "whyHead": "Why Port Lincoln calls Adam",
+ "whyText": "Well known in the region for prompt, reliable service for all kinds of electrical jobs.",
+ "why": [
+  "In business since 1987",
+  "Locally owned",
+  "Domestic & commercial",
+  "Rotary Pride of Workmanship Award"
+ ],
+ "galleryHead": "Electrical work",
+ "gallerySub": "Wiring, lighting, switchboards and solar.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Port Lincoln, and Adam also travels to Coffin Bay, Cummins and Tumby Bay."
+  ],
+  [
+   "Do you do commercial work?",
+   "Yes. Adam Wilkins Electrical works for domestic and commercial clients."
+  ],
+  [
+   "Can you look after solar?",
+   "Yes. Solar system installation, maintenance and repair."
+  ]
+ ],
+ "aboutHead": "About Adam Wilkins Electrical",
+ "aboutSub": "Locally owned in Port Lincoln since 1987.",
+ "aboutParas": [
+  "Adam Wilkins Electrical is a locally owned electrical contractor serving domestic and commercial clients in Port Lincoln and nearby areas.",
+  "The business is well known in the region for prompt, reliable service for all kinds of electrical jobs, and has received a Rotary Pride of Workmanship Award.",
+  "Call Adam on 0428 260 570 to book a job."
+ ],
+ "valuesHead": "How Adam works",
+ "values": [
+  [
+   "Prompt",
+   "Gets the job done."
+  ],
+  [
+   "Reliable",
+   "Since 1987."
+  ],
+  [
+   "Local",
+   "Port Lincoln owned."
+  ]
+ ],
+ "contactHead": "Book an electrician",
+ "contactSub": "Send Adam the job details and he'll get back to you. Or call 0428 260 570.",
+ "bandText": "Need a sparky on the Lower Eyre?",
+ "footerBlurb": "Electrical contractor in Port Lincoln SA since 1987.",
+ "hours": [
+  [
+   "Mon – Fri",
+   "8:00am – 6:00pm"
+  ],
+  [
+   "Weekends",
+   "By appointment"
+  ]
+ ],
+ "reviews": [],
+ "reviewsSub": "",
+ "formExtra": [
+  [
+   "What needs doing?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "6px",
+  "btnRadius": "6px",
+  "h1max": "80px",
+  "logoRadius": 6,
+  "headTrack": "-.02em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "onAccent": "#16181D",
+  "icon": "bolt",
+  "fontsQuery": "family=Chakra+Petch:wght@600;700&family=Barlow:wght@400;500;600",
+  "headFont": "\"Chakra Petch\",system-ui,sans-serif",
+  "bodyFont": "\"Barlow\",system-ui,sans-serif",
+  "headerBg": "#0A2342",
+  "bg": "#F4F7FA",
+  "surface": "#E6EDF3",
+  "ink": "#0A2342",
+  "muted": "#4F6074",
+  "line": "#D2DCE6",
+  "brand": "#0A2342",
+  "brand2": "#061629",
+  "accent": "#3BCEAC",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(6,22,41,.8)",
+  "footBg": "#061629",
+  "footInk": "#9FB2C6",
+  "footHead": "#3BCEAC",
+  "logoBg": "#3BCEAC",
+  "logoFg": "#0A2342",
+  "layout": {
+   "nav": "stripe",
+   "hero": "diagonal",
+   "stats": "none",
+   "services": "cards",
+   "why": "dark",
+   "gallery": "bento",
+   "reviews": "light",
+   "hours": "mapbg",
+   "cta": "band",
+   "footer": "grid",
+   "pagehead": "image",
+   "decor": "grid",
+   "btn": "arrow",
+   "order": "D",
+   "eyebrow": false
+  },
+  "hero": "diagonal"
+ }
+}

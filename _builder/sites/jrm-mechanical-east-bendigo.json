@@ -1,0 +1,210 @@
+{
+ "schemaType": "AutoRepair",
+ "formButton": "Send car details",
+ "formHead": "Book your car in",
+ "reviewsHead": "Reviews",
+ "ctaLabel": "Book your car in",
+ "slug": "jrm-mechanical-east-bendigo",
+ "name": "JRM Mechanical Services",
+ "short": "JRM Mechanical",
+ "tag": "Mechanic · East Bendigo VIC",
+ "street": "22 McDowalls Road",
+ "suburb": "East Bendigo",
+ "state": "VIC",
+ "postcode": "3550",
+ "phone": "0467 534 070",
+ "phoneIntl": "+61467534070",
+ "topline": "Mechanic on McDowalls Road, East Bendigo · Call 0467 534 070",
+ "addressLine": "22 McDowalls Road, East Bendigo VIC 3550",
+ "area": "Bendigo",
+ "areaShort": "Bendigo",
+ "areaText": "JRM Mechanical Services is at 22 McDowalls Road, East Bendigo. Call 0467 534 070.",
+ "mapQuery": "22 McDowalls Road, East Bendigo VIC 3550",
+ "seoTitle": "Mechanic in East Bendigo VIC",
+ "metaDesc": "JRM Mechanical Services, 22 McDowalls Road, East Bendigo VIC: local mechanic. Call 0467 534 070 to book your car in.",
+ "ownerOrUs": "us",
+ "badge": [
+  "East Bendigo",
+  "Local mechanic"
+ ],
+ "rating": 5.0,
+ "reviewCount": 2,
+ "ratingSource": "Yellow Pages",
+ "hero": {
+  "title": "Your East Bendigo mechanic.",
+  "titleHtml": "Your East Bendigo<br>mechanic.",
+  "lede": "Mechanical repairs from a local workshop on McDowalls Road. Call to book your car in, or send the details and we'll get back to you.",
+  "trust": [
+   "East Bendigo workshop",
+   "Local mechanic",
+   "Call to book"
+  ]
+ },
+ "images": {
+  "hero": "1771340012319-0b4fca008b54",
+  "heroAlt": "Mechanic working on a car engine in a workshop",
+  "about": "1625047509248-ec889cbff17f",
+  "about2": "1619642751034-765dfdf7c58e",
+  "aboutAlt": "Mechanic inspecting an engine",
+  "gallery": [
+   "1727893119356-1702fe921cf9",
+   "1486262715619-67b85e0b08d3",
+   "1771340742493-52fbd5476ccb",
+   "1645445522156-9ac06bc7a767",
+   "1637640125496-31852f042a60",
+   "1767681092416-bccf9410bda4"
+  ]
+ },
+ "servicesHead": "Mechanical work",
+ "servicesSub": "Bring it to the workshop at 22 McDowalls Road, East Bendigo.",
+ "services": [
+  {
+   "id": "repairs",
+   "title": "Mechanical repairs",
+   "img": "1775590766345-c117265f0c1b",
+   "short": "Back on the road.",
+   "long": "Mechanical repairs at our East Bendigo workshop. Call to talk through what your car is doing.",
+   "points": [
+    "Repairs",
+    "Workshop",
+    "Local"
+   ]
+  },
+  {
+   "id": "booking",
+   "title": "Easy booking",
+   "img": "1615906655593-ad0386982a0f",
+   "short": "One call to book in.",
+   "long": "Call 0467 534 070 or send your car details with the form and we'll get back to you.",
+   "points": [
+    "Call",
+    "Form",
+    "Quick reply"
+   ]
+  },
+  {
+   "id": "local",
+   "title": "Local workshop",
+   "img": "1727893119356-1702fe921cf9",
+   "short": "Right here in East Bendigo.",
+   "long": "Find us at 22 McDowalls Road, East Bendigo VIC 3550.",
+   "points": [
+    "McDowalls Road",
+    "East Bendigo",
+    "Bendigo"
+   ]
+  }
+ ],
+ "whyHead": "Why Bendigo calls JRM",
+ "whyText": "A local East Bendigo workshop, rated 5.0 on Yellow Pages.",
+ "why": [
+  "Local East Bendigo workshop",
+  "Rated 5.0 on Yellow Pages",
+  "Easy to find on McDowalls Road",
+  "Call or send details to book"
+ ],
+ "galleryHead": "In the workshop",
+ "gallerySub": "Engines, tyres and repairs.",
+ "faq": [
+  [
+   "Where are you?",
+   "22 McDowalls Road, East Bendigo VIC 3550."
+  ],
+  [
+   "How do I book?",
+   "Call 0467 534 070 or send your car details with the form."
+  ]
+ ],
+ "aboutHead": "About JRM Mechanical",
+ "aboutSub": "A local mechanic in East Bendigo.",
+ "aboutParas": [
+  "JRM Mechanical Services is a mechanic based at 22 McDowalls Road, East Bendigo.",
+  "Call 0467 534 070 to book your car in."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Local",
+   "East Bendigo based."
+  ],
+  [
+   "Easy",
+   "One call to book."
+  ],
+  [
+   "Rated 5.0",
+   "On Yellow Pages."
+  ]
+ ],
+ "contactHead": "Book your car in",
+ "contactSub": "Send your car details and we'll get back to you. Or call 0467 534 070.",
+ "bandText": "Car making a funny noise?",
+ "footerBlurb": "Mechanic at 22 McDowalls Road, East Bendigo VIC.",
+ "hours": [
+  [
+   "Bookings",
+   "Call 0467 534 070"
+  ]
+ ],
+ "reviews": [],
+ "reviewsSub": "",
+ "formExtra": [
+  [
+   "Car make & model",
+   "car"
+  ],
+  [
+   "What's it doing?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "8px",
+  "btnRadius": "8px",
+  "h1max": "88px",
+  "logoRadius": 8,
+  "headTrack": "-.02em",
+  "headExtra": "",
+  "headWeight": "800",
+  "onBrand": "#FFFFFF",
+  "onAccent": "#FFFFFF",
+  "icon": "piston",
+  "fontsQuery": "family=Exo+2:wght@600;800&family=Nunito:wght@400;600;700",
+  "headFont": "\"Exo 2\",system-ui,sans-serif",
+  "bodyFont": "\"Nunito\",system-ui,sans-serif",
+  "headerBg": "#1B1B1E",
+  "bg": "#F5F5F4",
+  "surface": "#E9E8E6",
+  "ink": "#1B1B1E",
+  "muted": "#5C5C61",
+  "line": "#D9D8D5",
+  "brand": "#1B1B1E",
+  "brand2": "#0F0F11",
+  "accent": "#E63946",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(15,15,17,.78)",
+  "footBg": "#0F0F11",
+  "footInk": "#A8A8AE",
+  "footHead": "#E63946",
+  "logoBg": "#E63946",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "split",
+   "hero": "card",
+   "stats": "pills",
+   "services": "bento",
+   "why": "stackimg",
+   "gallery": "tilt",
+   "reviews": "cards",
+   "hours": "cards",
+   "cta": "dark",
+   "footer": "bold",
+   "pagehead": "solid",
+   "decor": "none",
+   "btn": "shadow",
+   "order": "E",
+   "eyebrow": true
+  },
+  "hero": "card"
+ }
+}
