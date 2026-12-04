@@ -1,0 +1,282 @@
+{
+ "ctaLabel": "Get a free estimate",
+ "schemaType": "Electrician",
+ "formButton": "Send enquiry",
+ "formHead": "Electrical enquiry",
+ "reviewsHead": "Latrobe Valley reviews",
+ "slug": "tkd-electrics-morwell",
+ "name": "TKD Electrics",
+ "short": "TKD Electrics",
+ "tag": "Electricians · Morwell",
+ "street": "",
+ "suburb": "Morwell",
+ "state": "VIC",
+ "postcode": "3840",
+ "phone": "0434 121 324",
+ "phoneIntl": "+61434121324",
+ "facebook": "https://www.facebook.com/people/TKD-Electrics-Pty-Ltd/100063569743937/",
+ "topline": "Latrobe Valley electricians · Residential, rural, commercial & industrial · 0434 121 324",
+ "addressLine": "Morwell VIC 3840",
+ "area": "the Latrobe Valley",
+ "areaShort": "Morwell, Moe, Traralgon & Churchill",
+ "areaText": "TKD Electrics is based in Morwell and works across Churchill, Moe, Traralgon and rural areas of the Latrobe Valley. Call 0434 121 324.",
+ "mapQuery": "TKD Electrics, Morwell VIC 3840",
+ "seoTitle": "Electrician in Morwell & the Latrobe Valley",
+ "metaDesc": "TKD Electrics, Morwell VIC: residential, rural, commercial and industrial electrical work since 2009. Switchboards, lighting, solar, test and tag. 5.0★ on Google. Call 0434 121 324.",
+ "ownerOrUs": "us",
+ "badge": [
+  "Since 2009",
+  "Locally owned"
+ ],
+ "rating": 5.0,
+ "reviewCount": 25,
+ "ratingSource": "Google",
+ "hero": {
+  "title": "The solution for all your electrical needs.",
+  "titleHtml": "The solution for all<br>your electrical needs.",
+  "lede": "Residential, rural, commercial and industrial electrical work across Morwell and the Latrobe Valley. Punctual, polite and reasonably priced, with free estimates.",
+  "trust": [
+   "Established 2009",
+   "Free estimates",
+   "Locally owned"
+  ]
+ },
+ "images": {
+  "hero": "1621905251189-08b45d6a269e",
+  "heroAlt": "Electrician installing wiring",
+  "about": "1660330589693-99889d60181e",
+  "about2": "1758101755915-462eddc23f57",
+  "aboutAlt": "Electrician working on a switchboard",
+  "gallery": [
+   "1544724569-5f546fd6f2b5",
+   "1646640381839-02748ae8ddf0",
+   "1780034766312-73825064806c",
+   "1682345262055-8f95f3c513ea",
+   "1597502310092-31cdaa35b46d",
+   "1635335874521-7987db781153"
+  ]
+ },
+ "servicesHead": "Electrical services",
+ "servicesSub": "Homes, farms, shops and industry.",
+ "services": [
+  {
+   "id": "res",
+   "title": "Residential electrical",
+   "img": "1660330589693-99889d60181e",
+   "short": "Lights, power points and fans.",
+   "long": "Lighting, smoke alarms, switches and outlets, ceiling fans, appliance connections, repairs and rewiring.",
+   "points": [
+    "Lighting",
+    "Smoke alarms",
+    "Rewiring"
+   ]
+  },
+  {
+   "id": "switch",
+   "title": "Switchboards",
+   "img": "1544724569-5f546fd6f2b5",
+   "short": "Upgrades and new boards.",
+   "long": "Switchboard upgrades plus testing and safety inspections.",
+   "points": [
+    "Switchboard upgrades",
+    "Testing",
+    "Safety inspections"
+   ]
+  },
+  {
+   "id": "comm",
+   "title": "Commercial & industrial",
+   "img": "1780034766312-73825064806c",
+   "short": "Keeping sites compliant.",
+   "long": "Test and tag, RCD testing, emergency lighting, LED lighting, fire alarms and three-phase supply.",
+   "points": [
+    "Test & tag",
+    "Emergency lighting",
+    "Three-phase"
+   ]
+  },
+  {
+   "id": "rural",
+   "title": "Rural",
+   "img": "1597502310092-31cdaa35b46d",
+   "short": "Power out on the property.",
+   "long": "Rural power lines and three-phase supply for farms and rural properties.",
+   "points": [
+    "Power lines",
+    "Three-phase",
+    "Sheds"
+   ]
+  },
+  {
+   "id": "solar",
+   "title": "Solar & air-con",
+   "img": "1682345262055-8f95f3c513ea",
+   "short": "Solar and air conditioning.",
+   "long": "Solar systems and air conditioning installs and connections.",
+   "points": [
+    "Solar",
+    "Air conditioning",
+    "Appliances"
+   ]
+  },
+  {
+   "id": "data",
+   "title": "Data, security & AV",
+   "img": "1635335874521-7987db781153",
+   "short": "CCTV, data and audio.",
+   "long": "Security alarms, CCTV, access control, data and networking, AV and multi-room audio.",
+   "points": [
+    "CCTV & alarms",
+    "Data",
+    "Multi-room audio"
+   ]
+  }
+ ],
+ "whyHead": "Why the Valley calls TKD",
+ "whyText": "Fast to respond, tidy on site and fairly priced. One customer called at 8:30am and had an electrician there by 9:45.",
+ "why": [
+  "Established 2009",
+  "Free estimates",
+  "Same-day and next-day call-outs",
+  "Residential, rural, commercial & industrial"
+ ],
+ "galleryHead": "On the job",
+ "gallerySub": "Switchboards, wiring and lighting.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Morwell, Churchill, Moe, Traralgon and rural areas of the Latrobe Valley."
+  ],
+  [
+   "Do you give free estimates?",
+   "Yes."
+  ],
+  [
+   "What sort of work do you do?",
+   "Residential, rural, commercial and industrial electrical work."
+  ],
+  [
+   "How long have you been around?",
+   "TKD Electrics was established in 2009."
+  ]
+ ],
+ "aboutHead": "About TKD Electrics",
+ "aboutSub": "Locally owned in Morwell since 2009.",
+ "aboutParas": [
+  "TKD Electrics is a locally owned electrical business in Morwell, established in 2009.",
+  "The team handles everything from lighting, smoke alarms and switchboards in homes to test and tag, emergency lighting and three-phase power for commercial, industrial and rural clients.",
+  "Call 0434 121 324 for a free estimate."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Punctual",
+   "We turn up when we say we will."
+  ],
+  [
+   "Respectful",
+   "Polite on site, shoes off at the door."
+  ],
+  [
+   "Fair",
+   "Great work at an affordable rate."
+  ]
+ ],
+ "contactHead": "Get a free estimate",
+ "contactSub": "Tell us about the job and we'll be in touch. Or call 0434 121 324.",
+ "bandText": "Need a sparky?",
+ "footerBlurb": "Electrical work for homes, farms and businesses across the Latrobe Valley.",
+ "hours": [
+  [
+   "Mon – Fri",
+   "9:00am – 3:00pm"
+  ],
+  [
+   "After hours",
+   "Call 0434 121 324"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Excellent service. I called at 8:30am and had an electrician at my house at 9:45am same day.",
+   "who": "Amanda N. · Google",
+   "src": "Google"
+  },
+  {
+   "text": "Best service ever, punctual, reliable and very good at their job, as well as full of knowledge and advice",
+   "who": "Vitali M.",
+   "src": "Google"
+  },
+  {
+   "text": "10/10. Had the house rewired and the guys that came out did an incredible job and reasonably priced to.",
+   "who": "Jess B.",
+   "src": "Google"
+  },
+  {
+   "text": "They were punctual and polite - even offered to take shoes off at the door.",
+   "who": "Ella G.",
+   "src": "Google"
+  },
+  {
+   "text": "Done a great job at a fantastic price, reliable and easy to work with.",
+   "who": "William M.",
+   "src": "Google"
+  }
+ ],
+ "reviewsSub": "From Google reviews.",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ]
+ ],
+ "theme": {
+  "radius": "4px",
+  "btnRadius": "4px",
+  "h1max": "92px",
+  "logoRadius": 4,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "bg": "#FFFFFF",
+  "icon": "bulb",
+  "fontsQuery": "family=Rajdhani:wght@600;700&family=Mulish:wght@400;600;700",
+  "headFont": "Rajdhani,system-ui,sans-serif",
+  "bodyFont": "Mulish,system-ui,sans-serif",
+  "surface": "#F3F2FA",
+  "ink": "#15132E",
+  "muted": "#55536E",
+  "line": "#DEDCEC",
+  "brand": "#23206B",
+  "brand2": "#16144A",
+  "accent": "#FFD23F",
+  "onAccent": "#16144A",
+  "headerInk": "#23206B",
+  "overlay": "rgba(22,20,74,.85)",
+  "footBg": "#16144A",
+  "footInk": "#BDBAE0",
+  "footHead": "#FFD23F",
+  "logoBg": "#FFD23F",
+  "logoFg": "#23206B",
+  "layout": {
+   "nav": "split",
+   "hero": "stack",
+   "stats": "strip",
+   "services": "alt",
+   "why": "dark",
+   "gallery": "tilt",
+   "reviews": "slider",
+   "hours": "mapbg",
+   "cta": "band",
+   "footer": "bold",
+   "pagehead": "solid",
+   "decor": "lines",
+   "btn": "shadow",
+   "order": "C",
+   "eyebrow": false
+  },
+  "hero": "stack"
+ }
+}

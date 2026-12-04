@@ -1,0 +1,235 @@
+{
+ "ctaLabel": "Get a moving quote",
+ "schemaType": "MovingCompany",
+ "formButton": "Send request",
+ "formHead": "Moving quote",
+ "reviewsHead": "What customers say",
+ "slug": "kandos-removalist-transport",
+ "name": "Kandos Removalist and Transport",
+ "short": "Kandos Removals",
+ "tag": "Removals · Kandos & Mudgee region",
+ "street": "9-11 Oxley Street",
+ "suburb": "Kandos",
+ "state": "NSW",
+ "postcode": "2848",
+ "phone": "0447 805 321",
+ "phoneIntl": "+61447805321",
+ "facebook": "https://www.facebook.com/KandosRemovalistAndTransport/",
+ "topline": "Local & interstate removals from Kandos · Fully insured · 0447 805 321",
+ "addressLine": "9-11 Oxley Street, Kandos NSW 2848",
+ "area": "Kandos",
+ "areaShort": "Kandos, Mudgee region & interstate",
+ "areaText": "Kandos Removalist and Transport is based at 9-11 Oxley Street, Kandos, and does local, long-distance and interstate moves. Call 0447 805 321.",
+ "mapQuery": "9-11 Oxley Street, Kandos NSW 2848",
+ "seoTitle": "Removalist in Kandos & the Mudgee region",
+ "metaDesc": "Kandos Removalist and Transport: local, interstate and furniture removals plus transport from Kandos NSW. Fully insured, mobile service. Call 0447 805 321.",
+ "ownerOrUs": "us",
+ "badge": [
+  "Fully insured",
+  "Local & interstate"
+ ],
+ "hero": {
+  "title": "Moved with no fuss.",
+  "titleHtml": "Moved with<br>no fuss.",
+  "lede": "Local, long-distance and interstate removals and transport from Kandos. Loaded, moved and delivered by a fully insured local team.",
+  "trust": [
+   "Fully insured",
+   "Local & interstate",
+   "Furniture removals"
+  ]
+ },
+ "images": {
+  "hero": "1776885008664-68b2988373e6",
+  "heroAlt": "Movers unloading furniture from a truck",
+  "about": "1757837593538-b4a8654132f1",
+  "about2": "1663625318264-695d2d04f11a",
+  "aboutAlt": "Stacked moving boxes",
+  "gallery": [
+   "1616432043562-3671ea2e5242",
+   "1730154838368-c37b1fdebcf6",
+   "1773125929765-99d4d67e831d",
+   "1586781383963-8e66f88077ec",
+   "1695222833131-54ee679ae8e5",
+   "1600725935160-f67ee4f6084a"
+  ]
+ },
+ "servicesHead": "Removals & transport",
+ "servicesSub": "Across town or across the state line.",
+ "services": [
+  {
+   "id": "local",
+   "title": "Local removals",
+   "img": "1776885008664-68b2988373e6",
+   "short": "Moves around Kandos and the region.",
+   "long": "Local house moves around Kandos and the Mudgee region.",
+   "points": [
+    "House moves",
+    "Units",
+    "Mobile service"
+   ]
+  },
+  {
+   "id": "interstate",
+   "title": "Interstate & long distance",
+   "img": "1616432043562-3671ea2e5242",
+   "short": "Further afield.",
+   "long": "Long-distance and interstate removals, like loading in Kandos and delivering to the Newcastle area the next day.",
+   "points": [
+    "Interstate",
+    "Long distance",
+    "Next-day delivery"
+   ]
+  },
+  {
+   "id": "furniture",
+   "title": "Furniture removals",
+   "img": "1757837593538-b4a8654132f1",
+   "short": "Furniture moved with care.",
+   "long": "Furniture loaded, transported and delivered, fully insured.",
+   "points": [
+    "Furniture",
+    "Loading",
+    "Fully insured"
+   ]
+  },
+  {
+   "id": "transport",
+   "title": "Transport services",
+   "img": "1695222833131-54ee679ae8e5",
+   "short": "Goods moved from A to B.",
+   "long": "General transportation and moving services from Kandos.",
+   "points": [
+    "Transport",
+    "Moving",
+    "Goods"
+   ]
+  }
+ ],
+ "whyHead": "Why move with Kandos Removalist",
+ "whyText": "A local team that gets the truck loaded and your furniture delivered without the fuss.",
+ "why": [
+  "Fully insured",
+  "Local and interstate moves",
+  "Mobile service",
+  "Based right here in Kandos"
+ ],
+ "galleryHead": "On the road",
+ "gallerySub": "Boxes, trucks and fresh starts.",
+ "faq": [
+  [
+   "Where are you based?",
+   "9-11 Oxley Street, Kandos NSW 2848."
+  ],
+  [
+   "Do you do interstate moves?",
+   "Yes, local, long-distance and interstate removals."
+  ],
+  [
+   "Are you insured?",
+   "Yes, fully insured."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text 0447 805 321, or send the form."
+  ]
+ ],
+ "aboutHead": "About Kandos Removalist and Transport",
+ "aboutSub": "Local removals from Kandos.",
+ "aboutParas": [
+  "Kandos Removalist and Transport is a local removals and transport business based on Oxley Street in Kandos, NSW.",
+  "The team handles local moves, furniture removals and interstate moves, and is fully insured.",
+  "Call 0447 805 321 for a moving quote."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "No fuss",
+   "Loaded, moved and delivered."
+  ],
+  [
+   "Insured",
+   "Fully insured moves."
+  ],
+  [
+   "Local",
+   "Based in Kandos."
+  ]
+ ],
+ "contactHead": "Get a moving quote",
+ "contactSub": "Tell us where you're moving from and to and we'll be in touch. Or call 0447 805 321.",
+ "bandText": "Moving soon?",
+ "footerBlurb": "Local and interstate removals from Kandos NSW.",
+ "hours": [
+  [
+   "Monday",
+   "From 9:00am"
+  ],
+  [
+   "Quotes",
+   "Call or text 0447 805 321"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Scott & his son were brilliant ,loaded truck on a Sunday & moved our furniture the next day to Newcastle area no fuss.",
+   "who": "Chris H. · Localsearch",
+   "src": "Localsearch"
+  }
+ ],
+ "reviewsSub": "From Localsearch reviews.",
+ "formExtra": [
+  [
+   "Moving from / to",
+   "route"
+  ]
+ ],
+ "theme": {
+  "radius": "2px",
+  "btnRadius": "2px",
+  "h1max": "104px",
+  "logoRadius": 2,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "900",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "bg": "#FFFFFF",
+  "icon": "keyhouse",
+  "fontsQuery": "family=Big+Shoulders+Display:wght@700;900&family=Work+Sans:wght@400;500;700",
+  "headFont": "\"Big Shoulders Display\",Impact,sans-serif",
+  "bodyFont": "\"Work Sans\",system-ui,sans-serif",
+  "surface": "#F1F4EF",
+  "ink": "#16221B",
+  "muted": "#4D5A52",
+  "line": "#D9E0DA",
+  "brand": "#1F3A2E",
+  "brand2": "#13261D",
+  "accent": "#E07A2E",
+  "onAccent": "#FFFFFF",
+  "headerInk": "#1F3A2E",
+  "overlay": "rgba(19,38,29,.84)",
+  "footBg": "#13261D",
+  "footInk": "#B8C7BD",
+  "footHead": "#E07A2E",
+  "logoBg": "#E07A2E",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "bar",
+   "hero": "card",
+   "stats": "pills",
+   "services": "side",
+   "why": "split",
+   "gallery": "bento",
+   "reviews": "featured",
+   "hours": "grid",
+   "cta": "card",
+   "footer": "simple",
+   "pagehead": "light",
+   "decor": "grid",
+   "btn": "arrow",
+   "order": "A",
+   "eyebrow": false
+  },
+  "hero": "card"
+ }
+}

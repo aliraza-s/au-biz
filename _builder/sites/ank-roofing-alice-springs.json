@@ -1,0 +1,247 @@
+{
+ "ctaLabel": "Get a roofing quote",
+ "schemaType": "RoofingContractor",
+ "formButton": "Send request",
+ "formHead": "Roofing quote",
+ "reviewsHead": "What Alice says",
+ "slug": "ank-roofing-alice-springs",
+ "name": "A 'n' K Roofing and Construction",
+ "short": "A 'n' K Roofing",
+ "tag": "Roofing & Construction · Alice Springs",
+ "street": "",
+ "suburb": "Alice Springs",
+ "state": "NT",
+ "postcode": "0870",
+ "phone": "0458 816 656",
+ "phoneIntl": "+61458816656",
+ "topline": "Alice Springs roofing & guttering · 20 years trading · Call Adam 0458 816 656",
+ "addressLine": "Alice Springs NT 0870",
+ "area": "Alice Springs",
+ "areaShort": "Alice Springs & surrounds",
+ "areaText": "A 'n' K Roofing and Construction does residential, commercial and industrial roofing in and around Alice Springs. Call Adam on 0458 816 656.",
+ "mapQuery": "Alice Springs NT 0870",
+ "seoTitle": "Roofing in Alice Springs",
+ "metaDesc": "A 'n' K Roofing and Construction, Alice Springs: Colorbond re-roofing, roof restorations, gutters, carports, verandahs and sheds. 20 years trading. Call Adam on 0458 816 656.",
+ "ownerOrUs": "Adam",
+ "badge": [
+  "20 years trading",
+  "Qualified roofers & plumbers"
+ ],
+ "rating": 5.0,
+ "reviewCount": 3,
+ "ratingSource": "Localsearch",
+ "hero": {
+  "title": "Roofs that hold up when the big rain comes.",
+  "titleHtml": "Roofs that hold up<br>when the big rain comes.",
+  "lede": "Residential, commercial and industrial roofing in Alice Springs. Colorbond re-roofs, restorations, gutters, verandahs and sheds from qualified roofers and plumbers.",
+  "trust": [
+   "20 years trading",
+   "Colorbond roofing",
+   "Residential & commercial"
+  ]
+ },
+ "images": {
+  "hero": "1632759145351-1d592919f522",
+  "heroAlt": "Roofer standing on a house roof",
+  "about": "1635424709961-f3a150459ad4",
+  "about2": "1780445392484-5fb7d5610708",
+  "aboutAlt": "Roofers working on a house",
+  "gallery": [
+   "1673645652350-6a4c31c1c78f",
+   "1635424824849-1b09bdcc55b1",
+   "1518736346281-76873166a64a",
+   "1763665814538-8ba04597286c",
+   "1605450099279-533bd3ce379a",
+   "1763665814485-a0a1b6f51ed7"
+  ]
+ },
+ "servicesHead": "Roofing & construction",
+ "servicesSub": "From a leaking gutter to a whole new roof.",
+ "services": [
+  {
+   "id": "reroof",
+   "title": "Re-roofing",
+   "img": "1780445392484-5fb7d5610708",
+   "short": "New Colorbond roofs.",
+   "long": "Re-roofing in Colorbond for homes, commercial and industrial buildings, including roof framing.",
+   "points": [
+    "Colorbond",
+    "Roof framing",
+    "Commercial"
+   ]
+  },
+  {
+   "id": "restore",
+   "title": "Roof restorations & repairs",
+   "img": "1635424824849-1b09bdcc55b1",
+   "short": "Stop the leaks.",
+   "long": "Roof restorations and roof repairs, so the roof holds up in the next big rain.",
+   "points": [
+    "Restorations",
+    "Leak repairs",
+    "Inspections"
+   ]
+  },
+  {
+   "id": "gutters",
+   "title": "Guttering",
+   "img": "1673645652350-6a4c31c1c78f",
+   "short": "Gutters that work.",
+   "long": "Gutter installation and gutter repairs.",
+   "points": [
+    "New gutters",
+    "Repairs",
+    "Downpipes"
+   ]
+  },
+  {
+   "id": "build",
+   "title": "Verandahs, carports & sheds",
+   "img": "1763665814485-a0a1b6f51ed7",
+   "short": "More shade, more storage.",
+   "long": "Verandahs, carports, sheds and building renovations, with scaffolding where needed.",
+   "points": [
+    "Verandahs",
+    "Carports",
+    "Sheds"
+   ]
+  }
+ ],
+ "whyHead": "Why Alice calls Adam",
+ "whyText": "Two decades of roofing in Central Australia and roofs that don't leak when the rain finally comes.",
+ "why": [
+  "20 years trading",
+  "Qualified roofers & plumbers",
+  "Residential, commercial & industrial",
+  "Apprentices trained on the job"
+ ],
+ "galleryHead": "Up on the roof",
+ "gallerySub": "Colorbond, tiles and gutters.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Alice Springs and surrounding suburbs, including Larapinta."
+  ],
+  [
+   "What do you work on?",
+   "Residential, commercial and industrial roofing."
+  ],
+  [
+   "Do you work with Colorbond?",
+   "Yes, Colorbond re-roofing is a core service."
+  ],
+  [
+   "How do I pay?",
+   "Account, cash, cheque or EFT."
+  ]
+ ],
+ "aboutHead": "About A 'n' K Roofing",
+ "aboutSub": "Roofing in Alice Springs for 20 years.",
+ "aboutParas": [
+  "A 'n' K Roofing and Construction has been trading in Alice Springs for 20 years.",
+  "The team of qualified roofers and plumbers handles re-roofing, restorations, guttering, roof framing, verandahs, carports and sheds for homes and businesses.",
+  "Call Adam on 0458 816 656 for a quote."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Qualified",
+   "Qualified roofers and plumbers."
+  ],
+  [
+   "Quality",
+   "Roofs that look good and don't leak."
+  ],
+  [
+   "Local",
+   "20 years in Alice Springs."
+  ]
+ ],
+ "contactHead": "Get a roofing quote",
+ "contactSub": "Tell Adam about your roof and he'll get back to you. Or call 0458 816 656.",
+ "bandText": "Roof leaking?",
+ "footerBlurb": "Roofing, guttering and construction in Alice Springs.",
+ "hours": [
+  [
+   "Quotes",
+   "Call or text Adam"
+  ],
+  [
+   "Phone",
+   "0458 816 656"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Thank you Adam . Your best!! This big rain no leak !!",
+   "who": "Jack · Localsearch",
+   "src": "Localsearch"
+  },
+  {
+   "text": "my roof looks really good and doesn't leak at all, and the quality of the service is amazing I couldn't recommend this company more.",
+   "who": "James · Localsearch",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Great team, very professional work and fantastic service. Strongly recommended.",
+   "who": "Will · Localsearch",
+   "src": "Localsearch"
+  }
+ ],
+ "reviewsSub": "From Localsearch reviews.",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ]
+ ],
+ "theme": {
+  "radius": "8px",
+  "btnRadius": "8px",
+  "h1max": "110px",
+  "logoRadius": 8,
+  "headTrack": ".01em",
+  "headExtra": "",
+  "headWeight": "400",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFBF5",
+  "bg": "#FFFBF5",
+  "icon": "ladder",
+  "fontsQuery": "family=Bebas+Neue&family=Source+Sans+3:wght@400;600;700",
+  "headFont": "\"Bebas Neue\",Impact,sans-serif",
+  "bodyFont": "\"Source Sans 3\",system-ui,sans-serif",
+  "surface": "#F7EDE1",
+  "ink": "#1F2424",
+  "muted": "#565C5A",
+  "line": "#E8DCCC",
+  "brand": "#1E3A3A",
+  "brand2": "#132828",
+  "accent": "#D9822B",
+  "onAccent": "#FFFFFF",
+  "headerInk": "#1E3A3A",
+  "overlay": "rgba(19,40,40,.82)",
+  "footBg": "#132828",
+  "footInk": "#B9C9C6",
+  "footHead": "#D9822B",
+  "logoBg": "#D9822B",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "pill",
+   "hero": "mosaic",
+   "stats": "ticker",
+   "services": "bento",
+   "why": "stackimg",
+   "gallery": "grid",
+   "reviews": "light",
+   "hours": "cards",
+   "cta": "band",
+   "footer": "bold",
+   "pagehead": "image",
+   "decor": "none",
+   "btn": "shadow",
+   "order": "F",
+   "eyebrow": true
+  },
+  "hero": "mosaic"
+ }
+}

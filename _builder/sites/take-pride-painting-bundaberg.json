@@ -1,0 +1,257 @@
+{
+ "ctaLabel": "Get a free quote",
+ "schemaType": "HousePainter",
+ "formButton": "Request quote",
+ "formHead": "Painting quote",
+ "reviewsHead": "What clients say about Frank",
+ "slug": "take-pride-painting-bundaberg",
+ "name": "Take Pride Painting & Decorating",
+ "short": "Take Pride",
+ "tag": "Painting & Decorating · Bundaberg",
+ "street": "",
+ "suburb": "Bundaberg South",
+ "state": "QLD",
+ "postcode": "4670",
+ "phone": "0412 343 122",
+ "phoneIntl": "+61412343122",
+ "topline": "Bundaberg painting & decorating · Free quotes · 0412 343 122",
+ "addressLine": "Bundaberg South QLD 4670",
+ "area": "Bundaberg",
+ "areaShort": "Bundaberg & surrounds",
+ "areaText": "Take Pride Painting & Decorating is a mobile, family-owned business in Bundaberg South, servicing Bundaberg. Call 0412 343 122.",
+ "mapQuery": "Bundaberg South QLD 4670",
+ "seoTitle": "Painter & Decorator in Bundaberg",
+ "metaDesc": "Take Pride Painting & Decorating, Bundaberg: interior and exterior painting, wallpaper, plaster repairs, timber and fence painting. Family owned, free quotes. Call 0412 343 122.",
+ "ownerOrUs": "Frank",
+ "badge": [
+  "Family owned",
+  "Free quotes"
+ ],
+ "rating": 5.0,
+ "reviewCount": 6,
+ "ratingSource": "Localsearch",
+ "hero": {
+  "title": "Painting done with pride.",
+  "titleHtml": "Painting done<br><em>with pride.</em>",
+  "lede": "Interior and exterior painting, wallpaper, plaster repairs and timber work around Bundaberg. Honest, reliable and tidy, with no mess left behind.",
+  "trust": [
+   "Family owned",
+   "Free quotes",
+   "Mobile service"
+  ]
+ },
+ "images": {
+  "hero": "1717281234297-3def5ae3eee1",
+  "heroAlt": "Painter rolling paint onto a wall",
+  "about": "1742900280861-32bed068938b",
+  "about2": "1599619585752-c3edb42a414c",
+  "aboutAlt": "Painter on a ladder",
+  "gallery": [
+   "1562259949-e8e7689d7828",
+   "1693985120993-e9b203ce7631",
+   "1574359411659-15573a27fd0c",
+   "1525909002-1b05e0c869d8",
+   "1734475318787-b2b737296469",
+   "1585676737728-432f58d5fdba"
+  ]
+ },
+ "servicesHead": "Painting & decorating",
+ "servicesSub": "Inside, outside and the repairs in between.",
+ "services": [
+  {
+   "id": "interior",
+   "title": "Interior painting",
+   "img": "1693985120993-e9b203ce7631",
+   "short": "Walls, ceilings and trims.",
+   "long": "Interior painting with careful sanding, priming and topcoats, and a clean job without mess.",
+   "points": [
+    "Walls & ceilings",
+    "Trims",
+    "Colour consulting"
+   ]
+  },
+  {
+   "id": "exterior",
+   "title": "Exterior painting",
+   "img": "1574359411659-15573a27fd0c",
+   "short": "Homes, fences and timber.",
+   "long": "Exterior painting, fence painting, exterior timber maintenance and high pressure cleaning.",
+   "points": [
+    "Exterior walls",
+    "Fences",
+    "Pressure cleaning"
+   ]
+  },
+  {
+   "id": "wallpaper",
+   "title": "Wallpaper & special finishes",
+   "img": "1525909002-1b05e0c869d8",
+   "short": "Feature walls and finishes.",
+   "long": "Wallpaper installation, special finishes, spray painting and cabinet refinishing.",
+   "points": [
+    "Wallpaper",
+    "Special finishes",
+    "Cabinets"
+   ]
+  },
+  {
+   "id": "repairs",
+   "title": "Plaster & timber repairs",
+   "img": "1734475318787-b2b737296469",
+   "short": "Fix it before it's painted.",
+   "long": "Plaster and drywall repairs, rotten timber replacement on balustrades and handrails, plus handyman work.",
+   "points": [
+    "Plaster repairs",
+    "Timber repairs",
+    "Handyman"
+   ]
+  }
+ ],
+ "whyHead": "Why Bundaberg calls Frank",
+ "whyText": "Reviewers say it again and again: honest, reliable, on time and a real professional.",
+ "why": [
+  "Family owned & budget friendly",
+  "Free quotes and prompt response",
+  "Arrives on time, starts straight away",
+  "Clean job without any mess"
+ ],
+ "galleryHead": "Fresh coats",
+ "gallerySub": "Rollers, brushes and clean lines.",
+ "faq": [
+  [
+   "Where are you based?",
+   "Bundaberg South, QLD 4670. It's a mobile service, so Frank comes to you."
+  ],
+  [
+   "Do you give free quotes?",
+   "Yes."
+  ],
+  [
+   "Do you do more than painting?",
+   "Yes, plaster repairs, timber repairs, wallpaper, cabinet refinishing and handyman work."
+  ],
+  [
+   "How can I pay?",
+   "Cash, EFT, EFTPOS, Mastercard or Visa."
+  ]
+ ],
+ "aboutHead": "About Take Pride",
+ "aboutSub": "A family-owned Bundaberg painting business.",
+ "aboutParas": [
+  "Take Pride Painting & Decorating is a family-owned, mobile painting business in Bundaberg South.",
+  "Frank takes on interior and exterior painting, wallpaper, plaster and timber repairs, and customers say he is honest, reliable and reasonably priced.",
+  "Call 0412 343 122 for a free quote."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Honest",
+   "Straight answers and fair prices."
+  ],
+  [
+   "On time",
+   "Arrive on time, start straight away."
+  ],
+  [
+   "Tidy",
+   "A clean job without any mess."
+  ]
+ ],
+ "contactHead": "Get a free quote",
+ "contactSub": "Tell Frank about the job and he'll get back to you. Or call 0412 343 122.",
+ "bandText": "Ready for a fresh coat?",
+ "footerBlurb": "Painting, decorating and repairs around Bundaberg.",
+ "hours": [
+  [
+   "Monday",
+   "From 8:00am"
+  ],
+  [
+   "Quotes",
+   "Call or text Frank"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Frank is an awesome tradesman, his work is brilliant, he is honest and reliable.",
+   "who": "Lisa · Localsearch",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Arrived on time and commenced job straight away. Did a good clean painting job without any mess. Frank is a real professional",
+   "who": "Mal · Localsearch",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Very reliable, honest and professional. Loved his work and reasonably priced.",
+   "who": "Russell · Localsearch",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Frank is a work horse his timing to link sanding priming and topcoats is truly remarkable. shows the experience he's got.",
+   "who": "Dave · Localsearch",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Frank did a fantastic job to build and fit my new breakfast bar. A complete professional and a joy to deal with.",
+   "who": "Ingrid · Localsearch",
+   "src": "Localsearch"
+  }
+ ],
+ "reviewsSub": "From Localsearch reviews.",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ]
+ ],
+ "theme": {
+  "radius": "16px",
+  "btnRadius": "999px",
+  "h1max": "84px",
+  "logoRadius": 16,
+  "headTrack": "-.01em",
+  "headExtra": "",
+  "headWeight": "400",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFDF8",
+  "bg": "#FFFDF8",
+  "icon": "swatch",
+  "fontsQuery": "family=Young+Serif&family=Figtree:wght@400;500;700",
+  "headFont": "\"Young Serif\",Georgia,serif",
+  "bodyFont": "Figtree,system-ui,sans-serif",
+  "surface": "#F6EEE6",
+  "ink": "#2A1A26",
+  "muted": "#5F4F5A",
+  "line": "#E9DCD2",
+  "brand": "#6B2D5C",
+  "brand2": "#4A1E40",
+  "accent": "#E9B44C",
+  "onAccent": "#2A1A26",
+  "headerInk": "#6B2D5C",
+  "overlay": "rgba(74,30,64,.82)",
+  "footBg": "#4A1E40",
+  "footInk": "#D9C4D2",
+  "footHead": "#E9B44C",
+  "logoBg": "#6B2D5C",
+  "logoFg": "#E9B44C",
+  "layout": {
+   "nav": "stripe",
+   "hero": "split",
+   "stats": "none",
+   "services": "cards",
+   "why": "splitR",
+   "gallery": "strip",
+   "reviews": "cards",
+   "hours": "cards",
+   "cta": "dark",
+   "footer": "grid",
+   "pagehead": "image",
+   "decor": "blob",
+   "btn": "flat",
+   "order": "E",
+   "eyebrow": true
+  },
+  "hero": "split"
+ }
+}
