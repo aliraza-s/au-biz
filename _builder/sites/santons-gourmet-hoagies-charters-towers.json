@@ -1,0 +1,245 @@
+{
+ "slug": "santons-gourmet-hoagies-charters-towers",
+ "name": "Santons Gourmet Hoagies",
+ "short": "Santons",
+ "tag": "Gourmet Hoagies · Charters Towers",
+ "schemaType": "FastFoodRestaurant",
+ "ctaLabel": "Call to order",
+ "formHead": "Order or catering request",
+ "formButton": "Send request",
+ "reviewsHead": "What locals say",
+ "street": "Shop 3, 21-31 Gill Street",
+ "suburb": "Charters Towers",
+ "state": "QLD",
+ "postcode": "4820",
+ "phone": "0475 744 541",
+ "phoneIntl": "+61475744541",
+ "facebook": "https://www.facebook.com/Santonsgourmethoagies/",
+ "topline": "Fresh hoagies on Gill Street · Mon–Fri 9am–5pm · santonsct@outlook.com",
+ "addressLine": "Shop 3, 21-31 Gill Street, Charters Towers QLD 4820",
+ "area": "Charters Towers",
+ "areaShort": "Gill Street, Charters Towers",
+ "areaText": "Santons Gourmet Hoagies is on Gill Street in the heart of Charters Towers. Open Monday to Friday, 9am to 5pm. Call 0475 744 541.",
+ "mapQuery": "Santons Gourmet Hoagies, 21 Gill St, Charters Towers City QLD 4820",
+ "seoTitle": "Gourmet hoagies & sandwiches in Charters Towers",
+ "metaDesc": "Santons Gourmet Hoagies, 21 Gill St Charters Towers: hoagies on bread baked fresh daily, breakfast wraps, quesadillas, salads and coffee. 4.6★ on Google. Call 0475 744 541.",
+ "ownerOrUs": "us",
+ "rating": 4.6,
+ "reviewCount": 21,
+ "ratingSource": "Google",
+ "badge": [
+  "4.6★ on Google",
+  "Gill Street"
+ ],
+ "hero": {
+  "title": "Fresh-baked hoagies, served with love.",
+  "titleHtml": "Fresh-baked hoagies,<br>served with love.",
+  "lede": "Hoagies on bread baked fresh every day, loaded with tasty fillings. Plus breakfast wraps, quesadillas, salads and good coffee on Gill Street.",
+  "trust": [
+   "4.6★ from 21 Google reviews",
+   "Bread baked fresh daily",
+   "Dine in or takeaway"
+  ]
+ },
+ "images": {
+  "hero": "1700937314577-898450cafe35",
+  "heroAlt": "Sandwich with meat, cheese and lettuce",
+  "about": "1564435408878-c4a4f2a3d0ed",
+  "about2": "1509042239860-f550ce710b93",
+  "aboutAlt": "Glass food display cabinet",
+  "gallery": [
+   "1700937244987-92488ab2ada5",
+   "1716535233357-822bcc293573",
+   "1715925717150-2a6d181d8846",
+   "1711488735431-ea32225d9790",
+   "1542372147193-a7aca54189cd",
+   "1700937213169-fcd02a0aed7b"
+  ]
+ },
+ "servicesHead": "On the menu",
+ "servicesSub": "Made fresh, every day.",
+ "services": [
+  {
+   "id": "hoagies",
+   "title": "Gourmet hoagies",
+   "img": "1700937314577-898450cafe35",
+   "short": "Daily fresh-baked hoagie rolls.",
+   "long": "Our hoagies start with our own bread, baked fresh every day, then get loaded with tasty fillings. Ask us to surprise you with our own style.",
+   "points": [
+    "Baked fresh daily",
+    "Big fillings",
+    "Ask for a surprise"
+   ]
+  },
+  {
+   "id": "breakfast",
+   "title": "Breakfast wraps & quesadillas",
+   "img": "1716535232833-a58b93c9b134",
+   "short": "Fuel up for the day.",
+   "long": "Fresh breakfast wraps and quesadillas to kick-start the morning.",
+   "points": [
+    "Breakfast wraps",
+    "Quesadillas",
+    "Quick & fresh"
+   ]
+  },
+  {
+   "id": "salads",
+   "title": "Custom salads",
+   "img": "1715925717159-92e29c32ad06",
+   "short": "Build your own.",
+   "long": "Pick what goes in your salad. Even the small size comes well filled.",
+   "points": [
+    "Your choice",
+    "Small or large",
+    "Great value"
+   ]
+  },
+  {
+   "id": "coffee",
+   "title": "Coffee & pastries",
+   "img": "1509042239860-f550ce710b93",
+   "short": "A hot coffee to go with it.",
+   "long": "Good coffee and a range of breads and pastries alongside the sandwiches.",
+   "points": [
+    "Coffee",
+    "Pastries",
+    "Takeaway"
+   ]
+  }
+ ],
+ "whyHead": "Why Charters Towers keeps coming back",
+ "whyText": "Big fresh sandwiches at a price that's hard to beat, served with a smile.",
+ "why": [
+  "4.6 stars from 21 Google reviews",
+  "Bread baked fresh every day",
+  "Huge value for the price",
+  "Friendly, fast service"
+ ],
+ "galleryHead": "Fresh from the counter",
+ "gallerySub": "Hoagies, wraps and more.",
+ "faq": [
+  [
+   "Where are you?",
+   "Shop 3, 21-31 Gill Street, Charters Towers QLD 4820."
+  ],
+  [
+   "When are you open?",
+   "Monday to Friday, 9am to 5pm. Closed on weekends."
+  ],
+  [
+   "Can I dine in?",
+   "Yes, dine in or takeaway."
+  ],
+  [
+   "How do I order ahead?",
+   "Call 0475 744 541 or email santonsct@outlook.com."
+  ]
+ ],
+ "aboutHead": "About Santons",
+ "aboutSub": "Gourmet hoagies, Gill Street.",
+ "aboutParas": [
+  "Santons Gourmet Hoagies is a local sandwich shop on Gill Street in Charters Towers.",
+  "Our product is freshly made with our own hoagie bread, baked fresh every day, and tasty fillings — served with love.",
+  "Call 0475 744 541 or email santonsct@outlook.com."
+ ],
+ "valuesHead": "How we do it",
+ "values": [
+  [
+   "Fresh",
+   "Bread baked every single day."
+  ],
+  [
+   "Generous",
+   "Big fillings, fair prices."
+  ],
+  [
+   "Friendly",
+   "Everyone welcomed with a smile."
+  ]
+ ],
+ "contactHead": "Order ahead or ask us anything",
+ "contactSub": "Send your order or question and we'll get back to you. Or call 0475 744 541.",
+ "bandText": "Hungry? We're on Gill Street.",
+ "footerBlurb": "Gourmet hoagies on bread baked fresh daily. Gill Street, Charters Towers.",
+ "hours": [
+  [
+   "Mon – Fri",
+   "9am – 5pm"
+  ],
+  [
+   "Sat – Sun",
+   "Closed"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Be one of the best sandwich shops I've been to in a long time. Price for size of feed is unbeatable and the service and hospitality of the two lovely ladies behind the counter deserve a round of applause."
+  },
+  {
+   "text": "We had the most delicious sandwich, fresh and massive value for money. Friendly and fast service."
+  },
+  {
+   "text": "Excellent quesadilla. A wide range of sandwiches, breads, some nice pastries, coffee is good too. Recommended."
+  },
+  {
+   "text": "Pretty decent for a cheap lunch. Chose a custom salad (small) and it was still very filled up. Staff were so friendly it was refreshing."
+  }
+ ],
+ "reviewsSub": "From Google reviews (4.6★, 21 reviews).",
+ "formExtra": [
+  [
+   "Pick-up time (if ordering)",
+   "pickup"
+  ]
+ ],
+ "theme": {
+  "radius": "16px",
+  "btnRadius": "999px",
+  "h1max": "92px",
+  "logoRadius": 14,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "400",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFF9F0",
+  "bg": "#FFF9F0",
+  "icon": "sandwich",
+  "fontsQuery": "family=Shrikhand&family=Rubik:wght@400;500;700",
+  "headFont": "Shrikhand,Georgia,serif",
+  "bodyFont": "Rubik,system-ui,sans-serif",
+  "surface": "#FCEFD9",
+  "ink": "#2B1A12",
+  "muted": "#6B5446",
+  "line": "#F0DEC4",
+  "brand": "#B23A26",
+  "brand2": "#7E2716",
+  "accent": "#F4B33C",
+  "onAccent": "#2B1A12",
+  "headerInk": "#B23A26",
+  "overlay": "rgba(126,39,22,.85)",
+  "footBg": "#2B1A12",
+  "footInk": "#E5D3C2",
+  "footHead": "#F4B33C",
+  "logoBg": "#B23A26",
+  "logoFg": "#F4B33C",
+  "layout": {
+   "nav": "center",
+   "hero": "mosaic",
+   "stats": "ticker",
+   "services": "tiles",
+   "why": "stackimg",
+   "gallery": "bento",
+   "reviews": "cards",
+   "hours": "cards",
+   "cta": "band",
+   "footer": "bold",
+   "pagehead": "image",
+   "decor": "dots",
+   "btn": "shadow",
+   "order": "F",
+   "eyebrow": true
+  },
+  "hero": "mosaic"
+ }
+}

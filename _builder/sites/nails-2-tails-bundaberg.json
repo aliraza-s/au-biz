@@ -1,0 +1,249 @@
+{
+ "slug": "nails-2-tails-bundaberg",
+ "name": "Nails 2 Tails Dog Grooming Salon",
+ "short": "Nails 2 Tails",
+ "tag": "Dog Grooming · Bundaberg",
+ "schemaType": "LocalBusiness",
+ "ctaLabel": "Book a groom",
+ "formHead": "Grooming request",
+ "formButton": "Send request",
+ "reviewsHead": "Happy dogs, happy owners",
+ "street": "6 Quinn Street",
+ "suburb": "Kepnock",
+ "state": "QLD",
+ "postcode": "4670",
+ "phone": "0498 283 000",
+ "phoneIntl": "+61498283000",
+ "facebook": "https://www.facebook.com/p/Nails-2-Tails-Dog-Grooming-Salon-Bundaberg-100063635807883/",
+ "topline": "Gentle dog grooming in Kepnock, Bundaberg · Tue–Fri 8am–4pm",
+ "addressLine": "6 Quinn Street, Kepnock (Bundaberg) QLD 4670",
+ "area": "Bundaberg",
+ "areaShort": "Kepnock, Bundaberg",
+ "areaText": "Nails 2 Tails Dog Grooming Salon is at 6 Quinn Street, Kepnock in Bundaberg. Open Tuesday to Friday, 8am to 4pm. Call Kylie on 0498 283 000.",
+ "mapQuery": "Nails 2 Tails Dog Grooming Salon, 6 Quinn St, Kepnock QLD 4670",
+ "seoTitle": "Dog grooming in Bundaberg",
+ "metaDesc": "Nails 2 Tails Dog Grooming Salon, Kepnock Bundaberg: professional, gentle grooming in a cage-free home environment, 10 years' experience. 5.0★ on Google. Call 0498 283 000.",
+ "ownerOrUs": "Kylie",
+ "rating": 5.0,
+ "reviewCount": 7,
+ "ratingSource": "Google",
+ "badge": [
+  "5.0★ on Google",
+  "Cage-free salon"
+ ],
+ "hero": {
+  "title": "Gentle grooming for your beloved pooch.",
+  "titleHtml": "Gentle grooming for<br>your beloved pooch.",
+  "lede": "Professional washes, grooms and nail trims in a calm, cage-free home environment in Kepnock. Ten years of experience and plenty of patience.",
+  "trust": [
+   "5.0★ on Google",
+   "Cage-free environment",
+   "10 years' experience"
+  ]
+ },
+ "images": {
+  "hero": "1772437883387-8076cf660c65",
+  "heroAlt": "Fluffy white dog in a blue bandana",
+  "about": "1719464454959-9cf304ef4774",
+  "about2": "1534361960057-19889db9621e",
+  "aboutAlt": "Small white dog being trimmed with scissors",
+  "gallery": [
+   "1560807707-8cc77767d783",
+   "1537151608828-ea2b11777ee8",
+   "1588943211346-0908a1fb0b01",
+   "1760596687383-887f0eeae71b",
+   "1776880952098-1cc6dbbda513",
+   "1534361960057-19889db9621e"
+  ]
+ },
+ "servicesHead": "Grooming services",
+ "servicesSub": "Every groom suited to your dog's breed and coat.",
+ "services": [
+  {
+   "id": "wash-groom",
+   "title": "Wash & groom",
+   "img": "1772437883387-8076cf660c65",
+   "short": "Fresh, fluffy and looking great.",
+   "long": "A full wash and groom styled to suit your dog's breed type.",
+   "points": [
+    "Wash",
+    "Breed-style groom",
+    "Finish & fluff"
+   ]
+  },
+  {
+   "id": "teddy",
+   "title": "Teddy face & styling",
+   "img": "1719464454959-9cf304ef4774",
+   "short": "That cute teddy face.",
+   "long": "Teddy-face trims and styling for Maltese, Shih Tzu, Spoodles and more.",
+   "points": [
+    "Teddy face",
+    "Scissor work",
+    "Small breeds"
+   ]
+  },
+  {
+   "id": "nails",
+   "title": "Nail trims",
+   "img": "1560807707-8cc77767d783",
+   "short": "Even on black nails.",
+   "long": "Careful nail clipping, including tricky black nails.",
+   "points": [
+    "Nail clipping",
+    "Careful handling",
+    "Quick visit"
+   ]
+  },
+  {
+   "id": "small-dogs",
+   "title": "Small dog care",
+   "img": "1537151608828-ea2b11777ee8",
+   "short": "Extra care for little ones.",
+   "long": "Extra care, patience and attention for small dogs, with no cage afterwards.",
+   "points": [
+    "Patient handling",
+    "Cage-free",
+    "Calm salon"
+   ]
+  }
+ ],
+ "whyHead": "Why Bundaberg trusts Kylie",
+ "whyText": "A calm, patient groomer who treats every dog like her own.",
+ "why": [
+  "5.0 stars on Google",
+  "Cage-free home environment",
+  "10 years' grooming experience",
+  "Calm, gentle and patient"
+ ],
+ "galleryHead": "Freshly groomed",
+ "gallerySub": "Good dogs, great grooms.",
+ "faq": [
+  [
+   "Where are you?",
+   "6 Quinn Street, Kepnock QLD 4670, in Bundaberg."
+  ],
+  [
+   "When are you open?",
+   "Tuesday to Friday, 8am to 4pm."
+  ],
+  [
+   "Are dogs kept in cages?",
+   "No, it's a cage-free home environment."
+  ],
+  [
+   "How do I book?",
+   "Call or text 0498 283 000, or send a request with the form."
+  ]
+ ],
+ "aboutHead": "About Nails 2 Tails",
+ "aboutSub": "Kylie, Kepnock.",
+ "aboutParas": [
+  "Nails 2 Tails Dog Grooming Salon is Kylie's grooming salon in Kepnock, Bundaberg.",
+  "With 10 years of experience, Kylie offers professional and gentle grooming in a cage-free home environment, with extra care for small dogs.",
+  "Call or text 0498 283 000 to book."
+ ],
+ "valuesHead": "How we groom",
+ "values": [
+  [
+   "Gentle",
+   "Calm and patient, every time."
+  ],
+  [
+   "Cage-free",
+   "No cages after the groom."
+  ],
+  [
+   "Breed-smart",
+   "Styled to suit your dog."
+  ]
+ ],
+ "contactHead": "Book a groom",
+ "contactSub": "Tell us about your dog and we'll get back to you. Or call 0498 283 000.",
+ "bandText": "Time for a pamper?",
+ "footerBlurb": "Gentle, cage-free dog grooming in Kepnock, Bundaberg.",
+ "hours": [
+  [
+   "Monday",
+   "Closed"
+  ],
+  [
+   "Tue – Fri",
+   "8am – 4pm"
+  ],
+  [
+   "Sat – Sun",
+   "Closed"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Louis & Gigi love going to Nails 2 Tails. Kylie does an amazing job at grooming them to suit their breed type and gives the extra care & attention needed for small dogs."
+  },
+  {
+   "text": "She does a great job even on black nails. Couldn't be happier. From what I have seen they are not locked up in a cage afterwards either. A big plus on my side."
+  },
+  {
+   "text": "Wash and groom with teddy face on our little maltese shih tzu, great job, looks really good. Friendly and professional, will happily book again!"
+  },
+  {
+   "text": "Kylie always does a great job on my 2 dogs, very professional, highly recommend."
+  }
+ ],
+ "reviewsSub": "From Google reviews (5.0★).",
+ "formExtra": [
+  [
+   "Dog's breed & name",
+   "dog"
+  ]
+ ],
+ "theme": {
+  "radius": "24px",
+  "btnRadius": "999px",
+  "h1max": "84px",
+  "logoRadius": 16,
+  "headTrack": "-.01em",
+  "headExtra": "",
+  "headWeight": "800",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "bg": "#FFFBFA",
+  "icon": "paw",
+  "fontsQuery": "family=Baloo+2:wght@600;800&family=Nunito+Sans:wght@400;600;700",
+  "headFont": "\"Baloo 2\",system-ui,sans-serif",
+  "bodyFont": "\"Nunito Sans\",system-ui,sans-serif",
+  "surface": "#E9F6F4",
+  "ink": "#173235",
+  "muted": "#506A6C",
+  "line": "#D7EAE7",
+  "brand": "#1F8A84",
+  "brand2": "#156560",
+  "accent": "#F48FB1",
+  "onAccent": "#173235",
+  "headerInk": "#1F8A84",
+  "overlay": "rgba(21,101,96,.85)",
+  "footBg": "#123E3C",
+  "footInk": "#C4DEDB",
+  "footHead": "#F7B3CB",
+  "logoBg": "#1F8A84",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "pill",
+   "hero": "arch",
+   "stats": "pills",
+   "services": "cards",
+   "why": "splitR",
+   "gallery": "tilt",
+   "reviews": "slider",
+   "hours": "grid",
+   "cta": "card",
+   "footer": "simple",
+   "pagehead": "light",
+   "decor": "blob",
+   "btn": "arrow",
+   "order": "B",
+   "eyebrow": true
+  },
+  "hero": "arch"
+ }
+}

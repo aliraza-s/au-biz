@@ -1,0 +1,241 @@
+{
+ "slug": "links-auto-fixit-emerald",
+ "name": "Links Auto Fixit",
+ "short": "Links Auto Fixit",
+ "tag": "Mechanic · Emerald",
+ "schemaType": "AutoRepair",
+ "ctaLabel": "Book a repair",
+ "formHead": "Repair request",
+ "formButton": "Send request",
+ "reviewsHead": "Back on the road",
+ "street": "163 Talafa Road",
+ "suburb": "Emerald",
+ "state": "QLD",
+ "postcode": "4720",
+ "phone": "0498 146 478",
+ "phoneIntl": "+61498146478",
+ "topline": "Emerald mechanic · Mon–Fri 7am–5pm · Call Link 0498 146 478",
+ "addressLine": "163 Talafa Road, Emerald QLD 4720",
+ "area": "Emerald",
+ "areaShort": "Talafa Road, Emerald",
+ "areaText": "Links Auto Fixit is at 163 Talafa Road, Emerald. Open Monday to Friday, 7am to 5pm. Call Link on 0498 146 478.",
+ "mapQuery": "Links Auto Fixit, 163 Talafa Rd, Emerald QLD 4720",
+ "seoTitle": "Mechanic & car repairs in Emerald QLD",
+ "metaDesc": "Links Auto Fixit, 163 Talafa Rd Emerald: dependable car repairs, servicing and oil changes, and help for travellers stuck in Emerald. 5.0★ on Google. Call 0498 146 478.",
+ "ownerOrUs": "Link",
+ "rating": 5.0,
+ "reviewCount": 3,
+ "ratingSource": "Google",
+ "badge": [
+  "5.0★ on Google",
+  "Travellers welcome"
+ ],
+ "hero": {
+  "title": "Stuck in Emerald? Link will get you going.",
+  "titleHtml": "Stuck in Emerald?<br>Link will get you going.",
+  "lede": "Dependable car repairs, servicing and oil changes in Emerald, plus emergency repairs for travellers passing through.",
+  "trust": [
+   "5.0★ on Google",
+   "LandCruiser know-how",
+   "Emergency repairs"
+  ]
+ },
+ "images": {
+  "hero": "1771340012378-3c86cb649193",
+  "heroAlt": "Mechanic inspecting a car engine with the hood open",
+  "about": "1767681092416-bccf9410bda4",
+  "about2": "1487754180451-c456f719a1fc",
+  "aboutAlt": "Cars being repaired in a workshop",
+  "gallery": [
+   "1486262715619-67b85e0b08d3",
+   "1498887960847-2a5e46312788",
+   "1517026575980-3e1e2dedeab4",
+   "1504222490345-c075b6008014",
+   "1767681092416-bccf9410bda4",
+   "1487754180451-c456f719a1fc"
+  ]
+ },
+ "servicesHead": "Workshop services",
+ "servicesSub": "Repairs, servicing and a hand when you're stranded.",
+ "services": [
+  {
+   "id": "repairs",
+   "title": "Car repairs",
+   "img": "1771340012378-3c86cb649193",
+   "short": "Dependable repairs.",
+   "long": "Dependable car repairs, with the issue explained clearly and patiently before work starts.",
+   "points": [
+    "Diagnosis",
+    "Repairs",
+    "Clear explanations"
+   ]
+  },
+  {
+   "id": "servicing",
+   "title": "Servicing & oil changes",
+   "img": "1487754180451-c456f719a1fc",
+   "short": "Keep it running right.",
+   "long": "Oil changes and comprehensive servicing to keep your vehicle on the road.",
+   "points": [
+    "Oil changes",
+    "Servicing",
+    "Checks"
+   ]
+  },
+  {
+   "id": "travellers",
+   "title": "Emergency repairs for travellers",
+   "img": "1767681092416-bccf9410bda4",
+   "short": "Broken down passing through?",
+   "long": "Travellers have been fitted in at short notice — like a cracked radiator replaced six hours from home.",
+   "points": [
+    "Short notice",
+    "Radiators",
+    "Back on the road"
+   ]
+  },
+  {
+   "id": "4wd",
+   "title": "4WD & LandCruisers",
+   "img": "1486262715619-67b85e0b08d3",
+   "short": "Know-how that counts.",
+   "long": "Customers rate Link's knowledge of LandCruisers, and he checks everything before you head off again.",
+   "points": [
+    "LandCruisers",
+    "4WDs",
+    "Pre-trip checks"
+   ]
+  }
+ ],
+ "whyHead": "Why travellers and locals call Link",
+ "whyText": "A genuine, experienced mechanic who goes above and beyond.",
+ "why": [
+  "5.0 stars on Google",
+  "Fits in urgent jobs when he can",
+  "Explains the issue patiently",
+  "Checks everything before you leave"
+ ],
+ "galleryHead": "In the workshop",
+ "gallerySub": "Engines, servicing and repairs.",
+ "faq": [
+  [
+   "Where are you?",
+   "163 Talafa Road, Emerald QLD 4720."
+  ],
+  [
+   "What are your hours?",
+   "Monday to Friday, 7am to 5pm."
+  ],
+  [
+   "I've broken down passing through. Can you help?",
+   "Call Link on 0498 146 478 — travellers have been fitted in at short notice."
+  ],
+  [
+   "Do you work on LandCruisers?",
+   "Yes, customers rate his LandCruiser knowledge."
+  ]
+ ],
+ "aboutHead": "About Links Auto Fixit",
+ "aboutSub": "Link, Emerald.",
+ "aboutParas": [
+  "Links Auto Fixit is Link's mechanical workshop on Talafa Road in Emerald.",
+  "Locals and travellers alike rate him as a genuine, experienced mechanic who goes above and beyond to get people back on the road.",
+  "Call Link on 0498 146 478."
+ ],
+ "valuesHead": "How Link works",
+ "values": [
+  [
+   "Genuine",
+   "Honest about what's wrong."
+  ],
+  [
+   "Patient",
+   "Explains every issue."
+  ],
+  [
+   "Thorough",
+   "Checks before you go."
+  ]
+ ],
+ "contactHead": "Book a repair",
+ "contactSub": "Tell Link what's going on and he'll get back to you. Urgent? Call 0498 146 478.",
+ "bandText": "Car trouble in Emerald?",
+ "footerBlurb": "Car repairs, servicing and help for travellers in Emerald QLD.",
+ "hours": [
+  [
+   "Mon – Fri",
+   "7am – 5pm"
+  ],
+  [
+   "Sat – Sun",
+   "Closed"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Link was an absolute lifesaver. Rescued us replacing our cracked radiator, we were 6 hours from home. Such a genuine and experienced mechanic that checked everything before we went on our journey again."
+  },
+  {
+   "text": "Passing through Emerald needing emergency repairs and were recommended Links Auto. Although busy, he was able to fit us in. His knowledge of LandCruisers is impressive and his patience when explaining the issues was appreciated."
+  },
+  {
+   "text": "Massive shoutout to the amazing mechanic who saved our day when we ran into trouble coming from Toowoomba heading home to Townsville. Went above and beyond to get us back on the road."
+  }
+ ],
+ "reviewsSub": "From Google reviews (5.0★).",
+ "formExtra": [
+  [
+   "Vehicle make & model",
+   "vehicle"
+  ]
+ ],
+ "theme": {
+  "radius": "8px",
+  "btnRadius": "8px",
+  "h1max": "86px",
+  "logoRadius": 10,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "bg": "#FFFFFF",
+  "icon": "wrench",
+  "fontsQuery": "family=Oswald:wght@500;700&family=Lato:wght@400;700",
+  "headFont": "Oswald,Impact,sans-serif",
+  "bodyFont": "Lato,system-ui,sans-serif",
+  "surface": "#EEF2F6",
+  "ink": "#0F1C2B",
+  "muted": "#4F5D6D",
+  "line": "#D9E0E8",
+  "brand": "#123A63",
+  "brand2": "#0B2744",
+  "accent": "#FF7A1A",
+  "onAccent": "#0F1C2B",
+  "headerInk": "#123A63",
+  "overlay": "rgba(11,39,68,.85)",
+  "footBg": "#0B2744",
+  "footInk": "#B3C2D3",
+  "footHead": "#FF9A4D",
+  "logoBg": "#FF7A1A",
+  "logoFg": "#0F1C2B",
+  "layout": {
+   "nav": "bar",
+   "hero": "split",
+   "stats": "pills",
+   "services": "side",
+   "why": "band",
+   "gallery": "grid",
+   "reviews": "cards",
+   "hours": "grid",
+   "cta": "dark",
+   "footer": "grid",
+   "pagehead": "light",
+   "decor": "grid",
+   "btn": "shadow",
+   "order": "D",
+   "eyebrow": true
+  },
+  "hero": "split"
+ }
+}

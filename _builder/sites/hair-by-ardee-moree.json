@@ -1,0 +1,245 @@
+{
+ "slug": "hair-by-ardee-moree",
+ "name": "Hair by Ardee",
+ "short": "Hair by Ardee",
+ "tag": "Hair Salon · Moree",
+ "schemaType": "HairSalon",
+ "ctaLabel": "Book an appointment",
+ "formHead": "Appointment request",
+ "formButton": "Send request",
+ "reviewsHead": "What clients say",
+ "street": "27 Heber Street",
+ "suburb": "Moree",
+ "state": "NSW",
+ "postcode": "2400",
+ "phone": "0408 911 382",
+ "phoneIntl": "+61408911382",
+ "facebook": "https://www.facebook.com/hairbyardee/",
+ "topline": "27 Heber Street, Moree · Tue–Fri by appointment",
+ "addressLine": "27 Heber Street, Moree NSW 2400",
+ "area": "Moree",
+ "areaShort": "Heber Street, Moree",
+ "areaText": "Hair by Ardee is at 27 Heber Street, Moree. Open Tuesday to Friday. Call Ardee on 0408 911 382.",
+ "mapQuery": "Hair by Ardee, 27 Heber St, Moree NSW 2400",
+ "seoTitle": "Hairdresser in Moree",
+ "metaDesc": "Hair by Ardee, 27 Heber St Moree: a friendly local hair salon where Ardee listens and gives honest advice. 5.0★ on Google. Call 0408 911 382.",
+ "ownerOrUs": "Ardee",
+ "rating": 5.0,
+ "reviewCount": 7,
+ "ratingSource": "Google",
+ "badge": [
+  "5.0★ on Google",
+  "Heber Street"
+ ],
+ "hero": {
+  "title": "Leave feeling amazing.",
+  "titleHtml": "Leave feeling<br><em style=\"font-style:italic;color:var(--accent)\">amazing.</em>",
+  "lede": "A friendly little salon on Heber Street where Ardee listens to what you want, and gives her honest opinion when you need it.",
+  "trust": [
+   "5.0★ on Google",
+   "Treated like a friend",
+   "Honest advice"
+  ]
+ },
+ "images": {
+  "hero": "1634449571010-02389ed0f9b0",
+  "heroAlt": "Woman getting her hair cut by a stylist",
+  "about": "1781450090585-1a511b7066d9",
+  "about2": "1595475884562-073c30d45670",
+  "aboutAlt": "Modern hair salon interior",
+  "gallery": [
+   "1580618672591-eb180b1a973f",
+   "1761839256791-6a93f89fb8b0",
+   "1774660810725-fb04e002003d",
+   "1633681926022-84c23e8cb2d6",
+   "1600948836101-f9ffda59d250",
+   "1560869713-7d0a29430803"
+  ]
+ },
+ "servicesHead": "At the salon",
+ "servicesSub": "Personal hairdressing in a welcoming space.",
+ "services": [
+  {
+   "id": "cuts",
+   "title": "Haircuts & styling",
+   "img": "1634449571010-02389ed0f9b0",
+   "short": "Cut and styled the way you asked.",
+   "long": "Ardee listens to what you ask for and makes sure you leave feeling amazing.",
+   "points": [
+    "Listens first",
+    "Your style",
+    "Friendly service"
+   ]
+  },
+  {
+   "id": "advice",
+   "title": "Honest hair advice",
+   "img": "1595475884562-073c30d45670",
+   "short": "An opinion when you need one.",
+   "long": "Not sure what to do with your hair? Ardee will give you her honest opinion.",
+   "points": [
+    "Consultation",
+    "Honest opinion",
+    "No pressure"
+   ]
+  },
+  {
+   "id": "salon",
+   "title": "A welcoming local salon",
+   "img": "1781450090585-1a511b7066d9",
+   "short": "Every client treated like a friend.",
+   "long": "A lovely little business with a welcoming, friendly atmosphere on Heber Street.",
+   "points": [
+    "Relaxed",
+    "Friendly",
+    "Local"
+   ]
+  }
+ ],
+ "whyHead": "Why Moree books with Ardee",
+ "whyText": "Clients say she treats every client like a friend.",
+ "why": [
+  "5.0 stars on Google",
+  "Listens to what you want",
+  "Honest opinion when needed",
+  "Welcoming, friendly salon"
+ ],
+ "galleryHead": "In the chair",
+ "gallerySub": "Cuts, styling and good company.",
+ "faq": [
+  [
+   "Where is the salon?",
+   "27 Heber Street, Moree NSW 2400."
+  ],
+  [
+   "When are you open?",
+   "Tuesday 9–5, Wednesday 9–6, Thursday 9–5, Friday 9–3. Closed Saturday to Monday."
+  ],
+  [
+   "How do I book?",
+   "Call or text Ardee on 0408 911 382, or send a request with the form."
+  ],
+  [
+   "Can I get advice on a new look?",
+   "Yes, Ardee is happy to give her honest opinion."
+  ]
+ ],
+ "aboutHead": "About Ardee",
+ "aboutSub": "Hair by Ardee, Moree.",
+ "aboutParas": [
+  "Hair by Ardee is Ardee's hair salon at 27 Heber Street in Moree.",
+  "Clients love the welcoming, friendly atmosphere and that Ardee listens to what you ask, while giving her opinion when it's needed.",
+  "Call or text 0408 911 382 to book."
+ ],
+ "valuesHead": "How Ardee works",
+ "values": [
+  [
+   "Listens",
+   "Your hair, your way."
+  ],
+  [
+   "Honest",
+   "Advice when you need it."
+  ],
+  [
+   "Friendly",
+   "Like visiting a friend."
+  ]
+ ],
+ "contactHead": "Book an appointment",
+ "contactSub": "Tell Ardee what you'd like and she'll get back to you. Or call 0408 911 382.",
+ "bandText": "Ready for a fresh look?",
+ "footerBlurb": "A friendly local hair salon on Heber Street, Moree.",
+ "hours": [
+  [
+   "Tuesday",
+   "9am – 5pm"
+  ],
+  [
+   "Wednesday",
+   "9am – 6pm"
+  ],
+  [
+   "Thursday",
+   "9am – 5pm"
+  ],
+  [
+   "Friday",
+   "9am – 3pm"
+  ],
+  [
+   "Sat – Mon",
+   "Closed"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Ardee always gives great service and you leave there feeling amazing. She treats every client like they are a friend and that's just fantastic. I recommend her to anyone."
+  },
+  {
+   "text": "Ardee is a great hairdresser. Listens to what you ask and also gives you her opinion when needed which is much appreciated. Lovely little business, very welcoming and friendly atmosphere."
+  },
+  {
+   "text": "Highly recommend, excellent service."
+  },
+  {
+   "text": "Tremendous service."
+  }
+ ],
+ "reviewsSub": "From Google reviews (5.0★).",
+ "formExtra": [
+  [
+   "Preferred day",
+   "day"
+  ]
+ ],
+ "theme": {
+  "radius": "4px",
+  "btnRadius": "4px",
+  "h1max": "104px",
+  "logoRadius": 50,
+  "headTrack": "-.01em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#F7F6F1",
+  "bg": "#F7F6F1",
+  "icon": "scissors",
+  "fontsQuery": "family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Jost:wght@400;500;600",
+  "headFont": "\"Cormorant Garamond\",Georgia,serif",
+  "bodyFont": "Jost,system-ui,sans-serif",
+  "surface": "#ECEDE3",
+  "ink": "#22261F",
+  "muted": "#5E6458",
+  "line": "#DCDED1",
+  "brand": "#4E6B4F",
+  "brand2": "#364C37",
+  "accent": "#C8755A",
+  "onAccent": "#FFFFFF",
+  "headerInk": "#22261F",
+  "overlay": "rgba(34,38,31,.82)",
+  "footBg": "#22261F",
+  "footInk": "#C9CCBE",
+  "footHead": "#E2A48D",
+  "logoBg": "#4E6B4F",
+  "logoFg": "#F7F6F1",
+  "layout": {
+   "nav": "split",
+   "hero": "editorial",
+   "stats": "none",
+   "services": "list",
+   "why": "split",
+   "gallery": "grid",
+   "reviews": "light",
+   "hours": "mapbg",
+   "cta": "card",
+   "footer": "grid",
+   "pagehead": "solid",
+   "decor": "none",
+   "btn": "flat",
+   "order": "E",
+   "eyebrow": true
+  },
+  "hero": "editorial"
+ }
+}
