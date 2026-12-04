@@ -9,8 +9,8 @@
  "formButton": "Send",
  "reviewsHead": "What people say",
  "noForm": true,
- "noFormText": "We don't take online bookings or orders here. Give the cafe a call, or send us a message on Facebook — that's also where we post today's hours.",
- "phoneNote": "Call the cafe — check Facebook for today's hours",
+ "noFormText": "We don't take online bookings here. Call the cafe, order pickup or delivery through Uber Eats, or send us a message on Facebook.",
+ "phoneNote": "Call the cafe during opening hours",
  "street": "33 Logan Road",
  "suburb": "Woolloongabba",
  "state": "QLD",
@@ -18,130 +18,132 @@
  "phone": "(07) 3162 4394",
  "phoneIntl": "+61731624394",
  "facebook": "https://www.facebook.com/profile.php?id=100057822542768",
- "topline": "33 Logan Road, Woolloongabba · by the Gabba · Check Facebook for today's hours",
+ "topline": "33 Logan Road, Woolloongabba · Mon–Fri 7am–3pm · Sat–Sun 7:30am–2:30pm",
  "addressLine": "33 Logan Road, Woolloongabba QLD 4102",
  "area": "Woolloongabba",
  "areaShort": "Logan Road, Woolloongabba",
- "areaText": "Cafe 33 Brisbane is at 33 Logan Road, Woolloongabba, a short walk from the Gabba. Opening hours change, so check our Facebook page for today's hours, or call (07) 3162 4394.",
+ "areaText": "Cafe 33 Brisbane is at 33 Logan Road, Woolloongabba, a short walk from the Gabba. Open Monday to Friday 7am–3pm and Saturday–Sunday 7:30am–2:30pm. Call (07) 3162 4394.",
  "mapQuery": "Cafe 33, 33 Logan Rd, Woolloongabba QLD 4102",
- "seoTitle": "Coffee, burgers & cupcakes in Woolloongabba",
- "metaDesc": "Cafe 33 Brisbane, 33 Logan Rd Woolloongabba: West End Blend coffee, coffee beans to take home, juicy beef burgers, Joe's Classics juices and cupcakes, by the Gabba. Call (07) 3162 4394.",
+ "seoTitle": "Breakfast, coffee & cakes in Woolloongabba",
+ "metaDesc": "Cafe 33 Brisbane, 33 Logan Rd Woolloongabba: Big Brekkie, shakshuka, Bulgogi Slab, Deluxe Burger, West End Blend coffee, the Orangecano and cakes, by the Gabba. 4.6★ from 133 Google reviews. Call (07) 3162 4394.",
  "ownerOrUs": "us",
  "badge": [
-  "By the Gabba",
-  "Woolloongabba cafe"
+  "4.6★ on Google",
+  "By the Gabba"
  ],
  "hero": {
   "title": "Your neighbourhood cafe by the Gabba.",
   "titleHtml": "Your neighbourhood cafe<br>by the <span style=\"color:var(--accent)\">Gabba.</span>",
-  "lede": "West End Blend coffee, juicy beef burgers, Joe's Classics juices and cupcakes on Logan Road, Woolloongabba.",
+  "lede": "Big Brekkies, shakshuka, Bulgogi Slab, burgers, West End Blend coffee and a counter full of cakes on Logan Road, Woolloongabba.",
   "trust": [
-   "West End Blend coffee",
-   "Juicy beef burgers",
-   "Cakes & cupcakes"
+   "4.6★ from 133 Google reviews",
+   "Breakfast & lunch, 7 days",
+   "Pickup & delivery on Uber Eats"
   ]
  },
  "images": {
-  "hero": "1778904912387-f9d856a8526a",
-  "heroAlt": "Cupcakes with pastel frosting and colourful sprinkles",
-  "about": "1609050471053-8636409f9f5b",
-  "about2": "1521017432531-fbd92d768814",
-  "aboutAlt": "Espresso pouring into a white cup",
+  "hero": "1773578212047-f8f2051f0ff8",
+  "heroAlt": "Cakes and pastries in a cafe display case",
+  "about": "1525797559391-d6c6fd668582",
+  "about2": "1647544301437-36acef1eff9d",
+  "aboutAlt": "Cup of coffee with heart latte art",
   "gallery": [
-   "1599785209707-a456fc1337bb",
+   "1776669234305-ee38904fb49c",
+   "1676037150606-ce6df635189e",
+   "1575943669179-ca46975a41f4",
    "1568901346375-23c9450c58cd",
-   "1524350876685-274059332603",
-   "1650547001322-145ff2c0bed7",
-   "1608584811031-a164257a0d62",
-   "1603532648955-039310d9ed75"
+   "1525473233136-080cdd8b7cb2",
+   "1599785209707-a456fc1337bb"
   ]
  },
- "servicesHead": "On the counter",
- "servicesSub": "Coffee, food and treats from Logan Road.",
+ "servicesHead": "On the menu",
+ "servicesSub": "Customer favourites from the kitchen and the counter.",
  "services": [
   {
+   "id": "breakfast",
+   "title": "Breakfast",
+   "img": "1712746785320-39b26539c1e2",
+   "short": "Big Brekkie, shakshuka and more.",
+   "long": "Customers rave about the generous Big Brekkie, Mushroom on Toast with Chilli Scrambled Eggs, Shakshuka, omelettes and French toast with berries.",
+   "points": [
+    "Big Brekkie",
+    "Shakshuka",
+    "Mushroom on toast with chilli scrambled eggs",
+    "Omelette",
+    "French toast with berries"
+   ]
+  },
+  {
+   "id": "lunch",
+   "title": "Lunch",
+   "img": "1767065703793-7012f5fced19",
+   "short": "Bulgogi Slab, burgers and steak sandwiches.",
+   "long": "Lunch favourites include the Bulgogi Slab, the Deluxe Burger, juicy beef burgers and steak sandwiches.",
+   "points": [
+    "Bulgogi Slab",
+    "Deluxe Burger",
+    "Steak sandwiches"
+   ]
+  },
+  {
    "id": "coffee",
-   "title": "West End Blend coffee",
+   "title": "Coffee & the Orangecano",
    "img": "1565283979403-0ee7c27b117f",
-   "short": "Dine in or takeaway.",
-   "long": "We pour West End Blend coffee — have it in, or grab a takeaway on your way past the Gabba.",
+   "short": "West End Blend, in or takeaway.",
+   "long": "West End Blend coffee, plus our house special the Orangecano (orange juice + Americano) and Joe's Classics bottled juices — 100% Australian juice, no added sugar.",
    "points": [
     "West End Blend",
-    "Takeaway coffee",
-    "Dine in"
-   ]
-  },
-  {
-   "id": "beans",
-   "title": "Coffee beans to take home",
-   "img": "1690983326555-8b8e27843a32",
-   "short": "Our coffee, for your kitchen.",
-   "long": "Coffee beans are for sale at the counter, so you can brew our coffee at home. Ask in store or call for what's available.",
-   "points": [
-    "Coffee beans",
-    "Ask in store",
-    "Brew at home"
-   ]
-  },
-  {
-   "id": "burgers",
-   "title": "Juicy beef burgers",
-   "img": "1767065703793-7012f5fced19",
-   "short": "A proper burger.",
-   "long": "Juicy beef burgers from the kitchen. Check Facebook or call for today's kitchen hours.",
-   "points": [
-    "Beef burgers",
-    "From the kitchen",
-    "Dine in or takeaway"
-   ]
-  },
-  {
-   "id": "juices",
-   "title": "Joe's Classics juices",
-   "img": "1640213505284-21352ee0d76b",
-   "short": "100% Australian juice.",
-   "long": "Joe's Classics bottled juices — 100% Australian juice with no added sugar.",
-   "points": [
-    "100% Australian",
-    "No added sugar",
-    "Grab & go"
-   ]
-  },
-  {
-   "id": "milk",
-   "title": "The Alternative Dairy Co",
-   "img": "1576881695465-454371f19336",
-   "short": "Used in our coffee, sold here too.",
-   "long": "We use The Alternative Dairy Co milk in our coffee, and we're a stockist, so you can pick some up too.",
-   "points": [
-    "Used in our coffee",
-    "Stockist",
-    "Take some home"
+    "Orangecano",
+    "Joe's Classics juices"
    ]
   },
   {
    "id": "cakes",
-   "title": "Cakes & cupcakes",
-   "img": "1771016833998-358dc4cab681",
-   "short": "Something sweet.",
-   "long": "Cakes and cupcakes with pink and chocolate frosting and plenty of sprinkles.",
+   "title": "Cakes & baking",
+   "img": "1774978238358-4b69e549ce0b",
+   "short": "A counter full of treats.",
+   "long": "The display cabinet is full of cakes and pastries — banana bread, cheesecake, scones, muffins and cupcakes.",
    "points": [
-    "Cupcakes",
-    "Cakes",
-    "Sweet treats"
+    "Banana bread",
+    "Cheesecake",
+    "Scones, muffins & cupcakes"
+   ]
+  },
+  {
+   "id": "take-home",
+   "title": "Beans & milk to take home",
+   "img": "1690983326555-8b8e27843a32",
+   "short": "Our coffee, for your kitchen.",
+   "long": "Coffee beans are for sale at the counter, and we use and stock The Alternative Dairy Co milk.",
+   "points": [
+    "Coffee beans",
+    "The Alternative Dairy Co",
+    "Ask in store"
+   ]
+  },
+  {
+   "id": "delivery",
+   "title": "Pickup & delivery",
+   "img": "1608584811031-a164257a0d62",
+   "short": "Order on Uber Eats.",
+   "long": "Order pickup or delivery through Uber Eats, or call the cafe.",
+   "points": [
+    "Uber Eats pickup",
+    "Uber Eats delivery",
+    "Takeaway coffee"
    ]
   }
  ],
  "whyHead": "Why the Gabba drops in",
- "whyText": "A warm, playful neighbourhood cafe on Logan Road.",
+ "whyText": "Delicious food, terrific coffee and staff who are genuinely happy to see you.",
  "why": [
-  "West End Blend coffee, in or takeaway",
-  "Juicy beef burgers",
-  "Joe's Classics juices, no added sugar",
-  "Stockist of The Alternative Dairy Co"
+  "4.6 stars from 133 Google reviews",
+  "Generous breakfasts and lunches",
+  "Friendly, easy-going staff",
+  "Wheelchair accessible entrance, parking, restroom and seating"
  ],
  "galleryHead": "From the cafe",
- "gallerySub": "Coffee, burgers and something sweet.",
+ "gallerySub": "Brekkie, coffee and something sweet.",
  "faq": [
   [
    "Where are you?",
@@ -149,54 +151,72 @@
   ],
   [
    "What are your opening hours?",
-   "Hours can change, so please check our Facebook page for today's hours or call (07) 3162 4394. On public holidays we usually trade 8am – 1:30pm, with the kitchen closing at 1pm."
+   "Monday to Friday 7am–3pm, Saturday and Sunday 7:30am–2:30pm. On public holidays we usually trade 8am–1:30pm, with the kitchen closing at 1pm."
+  ],
+  [
+   "Do you do delivery?",
+   "Yes — pickup and delivery are available through Uber Eats."
+  ],
+  [
+   "Is the cafe wheelchair accessible?",
+   "Yes, with a wheelchair accessible entrance, parking, restroom and seating."
   ],
   [
    "Do you sell coffee beans?",
-   "Yes, coffee beans are for sale in store."
-  ],
-  [
-   "What milk do you use?",
-   "The Alternative Dairy Co — and we stock it, so you can buy some to take home."
+   "Yes, coffee beans are for sale in store, and we stock The Alternative Dairy Co milk."
   ]
  ],
  "aboutHead": "About Cafe 33",
  "aboutSub": "A neighbourhood cafe in Woolloongabba.",
  "aboutParas": [
   "Cafe 33 Brisbane is a neighbourhood cafe at 33 Logan Road, Woolloongabba, close to the Gabba.",
-  "We serve West End Blend coffee, juicy beef burgers, Joe's Classics juices and cakes and cupcakes, and we sell coffee beans and The Alternative Dairy Co milk to take home.",
-  "Call (07) 3162 4394 or find us on Facebook for today's hours."
+  "We're known for generous breakfasts like the Big Brekkie and shakshuka, lunches like the Bulgogi Slab and Deluxe Burger, West End Blend coffee, our house Orangecano, and a display cabinet full of cakes and pastries.",
+  "Open 7 days. Call (07) 3162 4394, order on Uber Eats, or find us on Facebook."
  ],
  "valuesHead": "What we're about",
  "values": [
   [
-   "Good coffee",
-   "West End Blend, in or takeaway."
+   "Good food",
+   "Generous breakfasts and lunches."
   ],
   [
-   "Real food",
-   "Juicy beef burgers from the kitchen."
+   "Great coffee",
+   "West End Blend and the Orangecano."
   ],
   [
-   "Sweet treats",
-   "Cakes and cupcakes with sprinkles."
+   "Good vibes",
+   "Friendly staff, cute interior."
   ]
  ],
  "contactHead": "Get in touch",
- "contactSub": "Call the cafe or message us on Facebook.",
+ "contactSub": "Call the cafe, order on Uber Eats, or message us on Facebook.",
  "bandText": "Coffee by the Gabba?",
- "footerBlurb": "Neighbourhood cafe at 33 Logan Road, Woolloongabba. #gabbacoffee #woolloongabbacafe",
+ "footerBlurb": "Neighbourhood cafe at 33 Logan Road, Woolloongabba. Open 7 days. #gabbacoffee #woolloongabbacafe #breakfastatgabba",
  "hours": [
   [
-   "Today's hours",
-   "Check our Facebook page"
+   "Mon – Fri",
+   "7am – 3pm"
+  ],
+  [
+   "Sat – Sun",
+   "7:30am – 2:30pm"
   ],
   [
    "Public holidays",
    "Usually 8am – 1:30pm (kitchen closes 1pm)"
   ]
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "text": "Delicious food, terrific coffee, and fantastic vibes. Their Big Brekkie is generous and satisfying."
+  },
+  {
+   "text": "My absolute favorite spot in the Gabba, extremely nice and easy going staff, very cute interior."
+  },
+  {
+   "text": "The staff are absolute sweethearts — super friendly, chatty, and genuinely happy to see you."
+  }
+ ],
  "theme": {
   "radius": "20px",
   "btnRadius": "999px",
@@ -232,7 +252,7 @@
    "nav": "bar",
    "hero": "center",
    "stats": "pills",
-   "services": "cards",
+   "services": "tiles",
    "why": "split",
    "gallery": "bento",
    "reviews": "cards",
@@ -246,5 +266,9 @@
    "eyebrow": true
   }
  },
- "landline": true
+ "landline": true,
+ "rating": 4.6,
+ "reviewCount": 133,
+ "ratingSource": "Google",
+ "reviewsSub": "From Google reviews (4.6★, 133 reviews)."
 }
