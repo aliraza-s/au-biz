@@ -1,0 +1,250 @@
+{
+ "slug": "cafe-33-brisbane-woolloongabba",
+ "name": "Cafe 33 Brisbane",
+ "short": "Cafe 33",
+ "tag": "Neighbourhood cafe · Woolloongabba",
+ "schemaType": "CafeOrCoffeeShop",
+ "ctaLabel": "Get in touch",
+ "formHead": "Call or message us",
+ "formButton": "Send",
+ "reviewsHead": "What people say",
+ "noForm": true,
+ "noFormText": "We don't take online bookings or orders here. Give the cafe a call, or send us a message on Facebook — that's also where we post today's hours.",
+ "phoneNote": "Call the cafe — check Facebook for today's hours",
+ "street": "33 Logan Road",
+ "suburb": "Woolloongabba",
+ "state": "QLD",
+ "postcode": "4102",
+ "phone": "(07) 3162 4394",
+ "phoneIntl": "+61731624394",
+ "facebook": "https://www.facebook.com/profile.php?id=100057822542768",
+ "topline": "33 Logan Road, Woolloongabba · by the Gabba · Check Facebook for today's hours",
+ "addressLine": "33 Logan Road, Woolloongabba QLD 4102",
+ "area": "Woolloongabba",
+ "areaShort": "Logan Road, Woolloongabba",
+ "areaText": "Cafe 33 Brisbane is at 33 Logan Road, Woolloongabba, a short walk from the Gabba. Opening hours change, so check our Facebook page for today's hours, or call (07) 3162 4394.",
+ "mapQuery": "Cafe 33, 33 Logan Rd, Woolloongabba QLD 4102",
+ "seoTitle": "Coffee, burgers & cupcakes in Woolloongabba",
+ "metaDesc": "Cafe 33 Brisbane, 33 Logan Rd Woolloongabba: West End Blend coffee, coffee beans to take home, juicy beef burgers, Joe's Classics juices and cupcakes, by the Gabba. Call (07) 3162 4394.",
+ "ownerOrUs": "us",
+ "badge": [
+  "By the Gabba",
+  "Woolloongabba cafe"
+ ],
+ "hero": {
+  "title": "Your neighbourhood cafe by the Gabba.",
+  "titleHtml": "Your neighbourhood cafe<br>by the <span style=\"color:var(--accent)\">Gabba.</span>",
+  "lede": "West End Blend coffee, juicy beef burgers, Joe's Classics juices and cupcakes on Logan Road, Woolloongabba.",
+  "trust": [
+   "West End Blend coffee",
+   "Juicy beef burgers",
+   "Cakes & cupcakes"
+  ]
+ },
+ "images": {
+  "hero": "1778904912387-f9d856a8526a",
+  "heroAlt": "Cupcakes with pastel frosting and colourful sprinkles",
+  "about": "1609050471053-8636409f9f5b",
+  "about2": "1521017432531-fbd92d768814",
+  "aboutAlt": "Espresso pouring into a white cup",
+  "gallery": [
+   "1599785209707-a456fc1337bb",
+   "1568901346375-23c9450c58cd",
+   "1524350876685-274059332603",
+   "1650547001322-145ff2c0bed7",
+   "1608584811031-a164257a0d62",
+   "1603532648955-039310d9ed75"
+  ]
+ },
+ "servicesHead": "On the counter",
+ "servicesSub": "Coffee, food and treats from Logan Road.",
+ "services": [
+  {
+   "id": "coffee",
+   "title": "West End Blend coffee",
+   "img": "1565283979403-0ee7c27b117f",
+   "short": "Dine in or takeaway.",
+   "long": "We pour West End Blend coffee — have it in, or grab a takeaway on your way past the Gabba.",
+   "points": [
+    "West End Blend",
+    "Takeaway coffee",
+    "Dine in"
+   ]
+  },
+  {
+   "id": "beans",
+   "title": "Coffee beans to take home",
+   "img": "1690983326555-8b8e27843a32",
+   "short": "Our coffee, for your kitchen.",
+   "long": "Coffee beans are for sale at the counter, so you can brew our coffee at home. Ask in store or call for what's available.",
+   "points": [
+    "Coffee beans",
+    "Ask in store",
+    "Brew at home"
+   ]
+  },
+  {
+   "id": "burgers",
+   "title": "Juicy beef burgers",
+   "img": "1767065703793-7012f5fced19",
+   "short": "A proper burger.",
+   "long": "Juicy beef burgers from the kitchen. Check Facebook or call for today's kitchen hours.",
+   "points": [
+    "Beef burgers",
+    "From the kitchen",
+    "Dine in or takeaway"
+   ]
+  },
+  {
+   "id": "juices",
+   "title": "Joe's Classics juices",
+   "img": "1640213505284-21352ee0d76b",
+   "short": "100% Australian juice.",
+   "long": "Joe's Classics bottled juices — 100% Australian juice with no added sugar.",
+   "points": [
+    "100% Australian",
+    "No added sugar",
+    "Grab & go"
+   ]
+  },
+  {
+   "id": "milk",
+   "title": "The Alternative Dairy Co",
+   "img": "1576881695465-454371f19336",
+   "short": "Used in our coffee, sold here too.",
+   "long": "We use The Alternative Dairy Co milk in our coffee, and we're a stockist, so you can pick some up too.",
+   "points": [
+    "Used in our coffee",
+    "Stockist",
+    "Take some home"
+   ]
+  },
+  {
+   "id": "cakes",
+   "title": "Cakes & cupcakes",
+   "img": "1771016833998-358dc4cab681",
+   "short": "Something sweet.",
+   "long": "Cakes and cupcakes with pink and chocolate frosting and plenty of sprinkles.",
+   "points": [
+    "Cupcakes",
+    "Cakes",
+    "Sweet treats"
+   ]
+  }
+ ],
+ "whyHead": "Why the Gabba drops in",
+ "whyText": "A warm, playful neighbourhood cafe on Logan Road.",
+ "why": [
+  "West End Blend coffee, in or takeaway",
+  "Juicy beef burgers",
+  "Joe's Classics juices, no added sugar",
+  "Stockist of The Alternative Dairy Co"
+ ],
+ "galleryHead": "From the cafe",
+ "gallerySub": "Coffee, burgers and something sweet.",
+ "faq": [
+  [
+   "Where are you?",
+   "33 Logan Road, Woolloongabba QLD 4102 — near the Gabba."
+  ],
+  [
+   "What are your opening hours?",
+   "Hours can change, so please check our Facebook page for today's hours or call (07) 3162 4394. On public holidays we usually trade 8am – 1:30pm, with the kitchen closing at 1pm."
+  ],
+  [
+   "Do you sell coffee beans?",
+   "Yes, coffee beans are for sale in store."
+  ],
+  [
+   "What milk do you use?",
+   "The Alternative Dairy Co — and we stock it, so you can buy some to take home."
+  ]
+ ],
+ "aboutHead": "About Cafe 33",
+ "aboutSub": "A neighbourhood cafe in Woolloongabba.",
+ "aboutParas": [
+  "Cafe 33 Brisbane is a neighbourhood cafe at 33 Logan Road, Woolloongabba, close to the Gabba.",
+  "We serve West End Blend coffee, juicy beef burgers, Joe's Classics juices and cakes and cupcakes, and we sell coffee beans and The Alternative Dairy Co milk to take home.",
+  "Call (07) 3162 4394 or find us on Facebook for today's hours."
+ ],
+ "valuesHead": "What we're about",
+ "values": [
+  [
+   "Good coffee",
+   "West End Blend, in or takeaway."
+  ],
+  [
+   "Real food",
+   "Juicy beef burgers from the kitchen."
+  ],
+  [
+   "Sweet treats",
+   "Cakes and cupcakes with sprinkles."
+  ]
+ ],
+ "contactHead": "Get in touch",
+ "contactSub": "Call the cafe or message us on Facebook.",
+ "bandText": "Coffee by the Gabba?",
+ "footerBlurb": "Neighbourhood cafe at 33 Logan Road, Woolloongabba. #gabbacoffee #woolloongabbacafe",
+ "hours": [
+  [
+   "Today's hours",
+   "Check our Facebook page"
+  ],
+  [
+   "Public holidays",
+   "Usually 8am – 1:30pm (kitchen closes 1pm)"
+  ]
+ ],
+ "reviews": [],
+ "theme": {
+  "radius": "20px",
+  "btnRadius": "999px",
+  "h1max": "88px",
+  "logoRadius": 16,
+  "headTrack": "-.01em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FBF6EE",
+  "headerBg": "#FBF6EE",
+  "bg": "#FBF6EE",
+  "icon": "n33",
+  "fontsQuery": "family=Fredoka:wght@500;600;700&family=DM+Sans:wght@400;500;700",
+  "headFont": "Fredoka,system-ui,sans-serif",
+  "bodyFont": "\"DM Sans\",system-ui,sans-serif",
+  "surface": "#F3E9D7",
+  "ink": "#1B1714",
+  "muted": "#62574D",
+  "line": "#E7DAC3",
+  "brand": "#1B1714",
+  "brand2": "#2A221C",
+  "accent": "#E8789C",
+  "onAccent": "#1B1714",
+  "headerInk": "#1B1714",
+  "overlay": "rgba(27,23,20,.82)",
+  "footBg": "#1B1714",
+  "footInk": "#D9CDBB",
+  "footHead": "#F2A5BF",
+  "logoBg": "#EFE3CC",
+  "logoFg": "#111111",
+  "hero": "center",
+  "layout": {
+   "nav": "bar",
+   "hero": "center",
+   "stats": "pills",
+   "services": "cards",
+   "why": "split",
+   "gallery": "bento",
+   "reviews": "cards",
+   "hours": "cards",
+   "cta": "card",
+   "footer": "simple",
+   "pagehead": "image",
+   "decor": "dots",
+   "btn": "shadow",
+   "order": "C",
+   "eyebrow": true
+  }
+ },
+ "landline": true
+}

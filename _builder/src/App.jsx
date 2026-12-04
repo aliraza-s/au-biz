@@ -469,7 +469,7 @@ function HoursBlock({ s, tone, sx }) {
       <section className={tone} style={sx}><div className="wrap">
         <div className="head"><Eyebrow s={s} text="Find us" /><h2>Hours &amp; location</h2></div>
         <div className="icards">
-          <div className="icard rv-up"><span className="ic"><Phone /></span><h3>Call or text</h3><a href={`tel:${s.phoneIntl}`} style={{ textDecoration: "none", fontWeight: 700, fontSize: 20 }}>{s.phone}</a><small style={{ color: "var(--muted)" }}>{s.topline}</small></div>
+          <div className="icard rv-up"><span className="ic"><Phone /></span><h3>{s.landline ? "Call" : "Call or text"}</h3><a href={`tel:${s.phoneIntl}`} style={{ textDecoration: "none", fontWeight: 700, fontSize: 20 }}>{s.phone}</a><small style={{ color: "var(--muted)" }}>{s.topline}</small></div>
           <div className="icard rv-up"><span className="ic"><Pin /></span><h3>Where we work</h3><p>{s.addressLine}</p><small style={{ color: "var(--muted)" }}>{s.areaText}</small></div>
           <div className="icard rv-up"><span className="ic"><Clock /></span><h3>Hours</h3><Hours s={s} /></div>
         </div>
@@ -647,29 +647,38 @@ function ContactPage({ s }) {
     <main>
       <PageHead s={s} title={s.contactHead} sub={s.contactSub} crumb="Contact" />
       <section><div className="wrap contact-grid">
-        <form className="book" name={`booking-${s.slug}`} onSubmit={(e) => sendRequest(e, s)}>
-          <h2 style={{ fontSize: 30 }}>{s.formHead}</h2>
-          <div className="two">
-            <label>Your name<input name="name" required autoComplete="name" /></label>
-            <label>Phone<input name="phone" type="tel" required autoComplete="tel" /></label>
+        {s.noForm ? (
+          <div className="book">
+            <h2 style={{ fontSize: 30 }}>{s.formHead}</h2>
+            <p style={{ color: "var(--muted)" }}>{s.noFormText}</p>
+            <a className="btn btn-main" href={`tel:${s.phoneIntl}`}><Phone />Call {s.phone}</a>
+            {s.facebook && <a className="btn btn-ghost" href={s.facebook} rel="noopener"><Fb />Message us on Facebook</a>}
           </div>
-          <div className="two">
-            <label>Email<input name="email" type="email" autoComplete="email" /></label>
-            <label>Suburb<input name="suburb" autoComplete="address-level2" /></label>
-          </div>
-          {(s.formExtra ?? []).map(([lbl, n]) => <label key={n}>{lbl}<input name={n} /></label>)}
-          <label>What do you need?<select name="service">
-            {s.services.map((sv) => <option key={sv.id}>{sv.title}</option>)}
-            <option>Not sure yet</option>
-          </select></label>
-          <label>Anything we should know?<textarea name="message" rows={4} /></label>
-          <button type="submit">{s.formButton}</button>
-          <p className="note-sms" style={{ fontSize: 14, color: "var(--muted)" }}>
-            Your {s.formEmail ? "email" : "messages"} app will open with your request ready to send. Prefer to talk? Call {s.phone}.
-          </p>
-        </form>
+        ) : (
+          <form className="book" name={`booking-${s.slug}`} onSubmit={(e) => sendRequest(e, s)}>
+            <h2 style={{ fontSize: 30 }}>{s.formHead}</h2>
+            <div className="two">
+              <label>Your name<input name="name" required autoComplete="name" /></label>
+              <label>Phone<input name="phone" type="tel" required autoComplete="tel" /></label>
+            </div>
+            <div className="two">
+              <label>Email<input name="email" type="email" autoComplete="email" /></label>
+              <label>Suburb<input name="suburb" autoComplete="address-level2" /></label>
+            </div>
+            {(s.formExtra ?? []).map(([lbl, n]) => <label key={n}>{lbl}<input name={n} /></label>)}
+            <label>What do you need?<select name="service">
+              {s.services.map((sv) => <option key={sv.id}>{sv.title}</option>)}
+              <option>Not sure yet</option>
+            </select></label>
+            <label>Anything we should know?<textarea name="message" rows={4} /></label>
+            <button type="submit">{s.formButton}</button>
+            <p className="note-sms" style={{ fontSize: 14, color: "var(--muted)" }}>
+              Your {s.formEmail ? "email" : "messages"} app will open with your request ready to send. Prefer to talk? Call {s.phone}.
+            </p>
+          </form>
+        )}
         <div className="contact-card">
-          <a className="line" href={`tel:${s.phoneIntl}`}><span className="ic"><Phone /></span><span><b>{s.phone}</b><small>Call or text any time during business hours</small></span></a>
+          <a className="line" href={`tel:${s.phoneIntl}`}><span className="ic"><Phone /></span><span><b>{s.phone}</b><small>{s.phoneNote ?? "Call or text any time during business hours"}</small></span></a>
           {s.bookingUrl && <a className="line" href={s.bookingUrl} rel="noopener"><span className="ic"><Cal /></span><span><b>Book online</b><small>Pick a time that suits you</small></span></a>}
           <a className="line" href={`https://www.google.com/maps/search/?api=1&query=${mapq}`} rel="noopener"><span className="ic"><Pin /></span><span><b>{s.addressLine}</b><small>{s.areaShort}</small></span></a>
           <div className="line" style={{ display: "block" }}>

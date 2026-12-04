@@ -19,4 +19,7 @@ at `https://aliraza-s.github.io/au-biz/<slug>/`. `node_modules/` and `.build/` a
 - Layout options (`theme.layout`) are listed at the top of `build.mjs`.
 - Real photos and logo: put them in `../<slug>/img/` (`logo.png`, `hero.jpg`, `about.jpg`, `about2.jpg`,
   `gallery-1.jpg` … `gallery-6.jpg`, `svc-<service id>.jpg`) and rebuild that site.
+- Optional config flags: `noForm: true` + `noFormText` (contact page shows Call / Facebook buttons instead of the
+  SMS quote form — use for landline-only businesses), `landline: true` (says "Call" instead of "Call or text"),
+  `phoneNote` (text under the phone number on the contact page), `reviews: []` (no reviews section).
 - The daily routine is described in `DAILY.md`.
