@@ -1,0 +1,257 @@
+{
+ "ctaLabel": "Call a plumber",
+ "schemaType": "Plumber",
+ "formButton": "Send job details",
+ "formHead": "Plumbing & gas enquiry",
+ "reviewsHead": "Northern suburbs reviews",
+ "slug": "energy-plumbing-gas-quinns-rocks",
+ "name": "Energy Plumbing & Gas",
+ "short": "Energy Plumbing & Gas",
+ "tag": "Plumber & gasfitter · Quinns Rocks",
+ "street": "",
+ "suburb": "Quinns Rocks",
+ "state": "WA",
+ "postcode": "6030",
+ "phone": "0434 164 381",
+ "phoneIntl": "+61434164381",
+ "topline": "Plumbing & gas · Quinns Rocks & Perth's northern suburbs · Open 7 days · 0434 164 381",
+ "addressLine": "Quinns Rocks WA 6030",
+ "area": "Quinns Rocks and Perth's northern suburbs",
+ "areaShort": "Quinns Rocks & northern suburbs",
+ "areaText": "Energy Plumbing & Gas is based in Quinns Rocks WA and looks after homes and businesses around Perth's northern suburbs. Call 0434 164 381, 7 days.",
+ "mapQuery": "Quinns Rocks WA 6030",
+ "seoTitle": "Plumber & Gasfitter in Quinns Rocks WA",
+ "metaDesc": "Energy Plumbing & Gas, Quinns Rocks WA: licensed plumber and gasfitter since 2013 (PL 8449, GF 016232). Repairs, gas, sinks, stovetops and emergency call-outs, 7 days. 5.0★ on Yellow Pages. Call 0434 164 381.",
+ "ownerOrUs": "us",
+ "badge": [
+  "Since 2013",
+  "Open 7 days"
+ ],
+ "rating": 5.0,
+ "reviewCount": 7,
+ "ratingSource": "Yellow Pages",
+ "hero": {
+  "title": "Plumbing and gas, sorted fast.",
+  "titleHtml": "Plumbing and gas,<br>sorted fast.",
+  "lede": "Licensed plumber and gasfitter in Quinns Rocks. Repairs, gas work, kitchen sinks and stovetops, and emergency call-outs, 7 days a week.",
+  "trust": [
+   "PL 8449 · GF 016232",
+   "Open 7 days",
+   "Since 2013"
+  ]
+ },
+ "images": {
+  "hero": "1676210134188-4c05dd172f89",
+  "heroAlt": "Plumber fixing a pipe",
+  "about": "1620653713380-7a34b773fef8",
+  "about2": "1749532125405-70950966b0e5",
+  "aboutAlt": "Plumber at work",
+  "gallery": [
+   "1607472586893-edb57bdc0e39",
+   "1650551182991-b07558247564",
+   "1542013936693-884638332954",
+   "1775359924006-557dba8c862b",
+   "1768321918210-a775e4c88f08",
+   "1676210133055-eab6ef033ce3"
+  ]
+ },
+ "servicesHead": "Plumbing & gas services",
+ "servicesSub": "Homes and businesses across the northern suburbs.",
+ "services": [
+  {
+   "id": "plumb",
+   "title": "Plumbing repairs",
+   "img": "1676210133055-eab6ef033ce3",
+   "short": "Leaks, taps and pipes.",
+   "long": "General plumbing repairs and maintenance for homes and businesses.",
+   "points": [
+    "Repairs",
+    "Maintenance",
+    "Residential & commercial"
+   ]
+  },
+  {
+   "id": "gas",
+   "title": "Gas fitting",
+   "img": "1761758674188-2b8e4c89c5e2",
+   "short": "Licensed gasfitter.",
+   "long": "Gas fitting work by a licensed gasfitter (GF 016232), including stovetops.",
+   "points": [
+    "Gas fitting",
+    "Stovetops",
+    "Gas appliances"
+   ]
+  },
+  {
+   "id": "kitchen",
+   "title": "Kitchen sinks & stovetops",
+   "img": "1775359924006-557dba8c862b",
+   "short": "New sink, new stovetop.",
+   "long": "Kitchen sink and stovetop replacements, done quickly and at a fair price.",
+   "points": [
+    "Sinks",
+    "Stovetops",
+    "Kitchens"
+   ]
+  },
+  {
+   "id": "emerg",
+   "title": "Emergency call-outs",
+   "img": "1768321913920-d3ac011e0683",
+   "short": "Open 7 days.",
+   "long": "Emergency plumbing call-outs, with customers reporting a plumber on site within the hour.",
+   "points": [
+    "7 days",
+    "Fast response",
+    "Call 0434 164 381"
+   ]
+  }
+ ],
+ "whyHead": "Why locals keep calling",
+ "whyText": "Reliable, polite and affordable. One customer rang in an emergency and had a plumber out within the hour.",
+ "why": [
+  "Licensed plumber & gasfitter",
+  "In business since 2013",
+  "Open 7 days",
+  "Residential & commercial"
+ ],
+ "galleryHead": "Plumbing & gas work",
+ "gallerySub": "Pipes, gas and kitchens.",
+ "faq": [
+  [
+   "Are you licensed?",
+   "Yes. Plumbing licence PL 8449 and gasfitting licence GF 016232."
+  ],
+  [
+   "Do you do emergencies?",
+   "Yes, we're open 7 days. Call 0434 164 381."
+  ],
+  [
+   "Do you do commercial work?",
+   "Yes, residential and commercial."
+  ],
+  [
+   "Where are you based?",
+   "Quinns Rocks, in Perth's northern suburbs."
+  ]
+ ],
+ "aboutHead": "About Energy Plumbing & Gas",
+ "aboutSub": "Quinns Rocks plumbing and gas since 2013.",
+ "aboutParas": [
+  "Energy Plumbing & Gas is a licensed plumbing and gasfitting business based in Quinns Rocks WA, established in 2013.",
+  "We look after plumbing repairs, gas fitting, kitchen sinks and stovetops and emergency call-outs for homes and businesses, 7 days a week.",
+  "Call 0434 164 381 to book a job."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Fast",
+   "Out quickly when it's urgent."
+  ],
+  [
+   "Fair",
+   "Great work at a reasonable price."
+  ],
+  [
+   "Tidy",
+   "Polite, efficient and tidy on site."
+  ]
+ ],
+ "contactHead": "Book a plumber",
+ "contactSub": "Send us the job details and we'll get back to you. Or call 0434 164 381.",
+ "bandText": "Leak, blockage or gas job?",
+ "footerBlurb": "Licensed plumber and gasfitter in Quinns Rocks WA. PL 8449 · GF 016232.",
+ "hours": [
+  [
+   "Mon – Sun",
+   "Open 24 hours"
+  ],
+  [
+   "Emergencies",
+   "Call 0434 164 381"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "I had excellent professional service from Energy Plumbing with a very reasonable price to boot.",
+   "who": "Kevin T.",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Came out right away. Re-did my stove top and new sink in the kitchen for a great price.",
+   "who": "Sam P.",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Rang in an emergency and was out within the hour, very polite, efficient and tidy work.",
+   "who": "Flick H.",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Very good service and affordable, highly recommended, will use for all future plumbing & gas services.",
+   "who": "Melissa G.",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Thank you EP&G - always reliable and excellent work.",
+   "who": "Shirley H.",
+   "src": "Yellow Pages"
+  }
+ ],
+ "reviewsSub": "From Yellow Pages reviews.",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ]
+ ],
+ "theme": {
+  "radius": "14px",
+  "btnRadius": "999px",
+  "h1max": "86px",
+  "logoRadius": 14,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "800",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "bg": "#FFFFFF",
+  "icon": "tap",
+  "fontsQuery": "family=Lexend:wght@600;800&family=Source+Sans+3:wght@400;600;700",
+  "headFont": "Lexend,system-ui,sans-serif",
+  "bodyFont": "'Source Sans 3',system-ui,sans-serif",
+  "surface": "#EEF6F7",
+  "ink": "#0E2A30",
+  "muted": "#4E6A70",
+  "line": "#D3E4E7",
+  "brand": "#0B6E78",
+  "brand2": "#074B53",
+  "accent": "#FF7A3D",
+  "onAccent": "#FFFFFF",
+  "headerInk": "#074B53",
+  "overlay": "rgba(7,75,83,.82)",
+  "footBg": "#062F35",
+  "footInk": "#A9C9CD",
+  "footHead": "#FF9A66",
+  "logoBg": "#0B6E78",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "bar",
+   "hero": "card",
+   "stats": "ticker",
+   "services": "bento",
+   "why": "band",
+   "gallery": "grid",
+   "reviews": "slider",
+   "hours": "grid",
+   "cta": "card",
+   "footer": "simple",
+   "pagehead": "solid",
+   "decor": "blob",
+   "btn": "shadow",
+   "order": "F",
+   "eyebrow": false
+  },
+  "hero": "card"
+ }
+}

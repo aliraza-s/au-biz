@@ -1,0 +1,279 @@
+{
+ "ctaLabel": "Get a free quote",
+ "schemaType": "GeneralContractor",
+ "formButton": "Send my project",
+ "formHead": "Tell Darren about your project",
+ "reviewsHead": "What Fraser Coast clients say",
+ "slug": "darren-layt-builder-maryborough",
+ "name": "Darren Layt Builder",
+ "short": "Darren Layt Builder",
+ "tag": "Builder & carpenter · Maryborough",
+ "street": "",
+ "suburb": "Maryborough",
+ "state": "QLD",
+ "postcode": "4650",
+ "phone": "0411 425 397",
+ "phoneIntl": "+61411425397",
+ "facebook": "https://www.facebook.com/people/Darren-Layt-Builder/100057436541469/",
+ "topline": "Licensed builder & carpenter in Maryborough · QBCC 705387 · Call Darren 0411 425 397",
+ "addressLine": "Maryborough QLD 4650",
+ "area": "Maryborough and the Fraser Coast",
+ "areaShort": "Maryborough & Fraser Coast",
+ "areaText": "Darren Layt Builder is based in Maryborough QLD and takes on renovations, extensions, decks and repairs around the area. Call Darren on 0411 425 397.",
+ "mapQuery": "Maryborough QLD 4650",
+ "seoTitle": "Builder & Carpenter in Maryborough QLD",
+ "metaDesc": "Darren Layt Builder, Maryborough QLD: licensed builder and carpenter (QBCC 705387). Renovations, extensions, bathrooms, decks, carports and re-stumping. 4.9★ on Localsearch. Call 0411 425 397.",
+ "ownerOrUs": "Darren",
+ "badge": [
+  "QBCC licensed",
+  "26 years trading"
+ ],
+ "rating": 4.9,
+ "reviewCount": 15,
+ "ratingSource": "Localsearch",
+ "hero": {
+  "title": "Renovations, decks and extensions, built properly.",
+  "titleHtml": "Renovations, decks<br>and extensions,<br>built properly.",
+  "lede": "Licensed Maryborough builder and carpenter. Bathrooms, extensions, decks, carports, re-stumping and repairs, with honest advice and free quotes.",
+  "trust": [
+   "QBCC Lic 705387",
+   "Free quotes",
+   "26 years trading"
+  ]
+ },
+ "images": {
+  "hero": "1773430272653-375174373c4f",
+  "heroAlt": "Builders constructing a timber deck",
+  "about": "1595844730298-b960ff98fee0",
+  "about2": "1659930087003-2d64e33181f7",
+  "aboutAlt": "Carpenter with a tool belt",
+  "gallery": [
+   "1656646549633-80ad4bd2ab40",
+   "1574120583586-de8847ae992c",
+   "1779031242515-205111711b23",
+   "1656646549569-e3ad3ff8f9f9",
+   "1561297331-a9c00b9c2c44",
+   "1772442198624-4fc4d7281e89"
+  ]
+ },
+ "servicesHead": "Building & carpentry",
+ "servicesSub": "From a new deck to a full renovation.",
+ "services": [
+  {
+   "id": "reno",
+   "title": "Home renovations",
+   "img": "1587582423116-ec07293f0395",
+   "short": "Alterations and extensions.",
+   "long": "House extensions, building alterations and home renovations, with the trades arranged for you.",
+   "points": [
+    "Extensions",
+    "Alterations",
+    "Renovations"
+   ]
+  },
+  {
+   "id": "bath",
+   "title": "Bathroom renovations",
+   "img": "1775359924006-557dba8c862b",
+   "short": "New bathrooms and en-suites.",
+   "long": "Full bathroom renovations, including after water damage, plus en-suites, pantries and robes.",
+   "points": [
+    "Bathrooms",
+    "En-suites",
+    "Robes & pantries"
+   ]
+  },
+  {
+   "id": "decks",
+   "title": "Decks & carports",
+   "img": "1656646549607-8fda5837a4ca",
+   "short": "Outdoor living, built to last.",
+   "long": "Decks, deck extensions, walk ramps and carports for indoor-outdoor living.",
+   "points": [
+    "Decks",
+    "Carports",
+    "Ramps"
+   ]
+  },
+  {
+   "id": "restump",
+   "title": "Re-stumping",
+   "img": "1608613304899-ea8098577e38",
+   "short": "Solid footings for older homes.",
+   "long": "House re-stumping and restoration work on older homes.",
+   "points": [
+    "Re-stumping",
+    "Older homes",
+    "Restorations"
+   ]
+  },
+  {
+   "id": "repairs",
+   "title": "Carpentry & repairs",
+   "img": "1769353086138-19ee65291a04",
+   "short": "Stairs, doors, windows, eaves.",
+   "long": "General carpentry plus stair, window, door, eave and roofing repairs.",
+   "points": [
+    "Stairs & balustrades",
+    "Doors & windows",
+    "Roof repairs"
+   ]
+  }
+ ],
+ "whyHead": "Why Maryborough calls Darren",
+ "whyText": "Fair quotes, jobs finished on time and neat, tidy work. Clients say the finished result adds value to their homes.",
+ "why": [
+  "QBCC licensed builder",
+  "26 years trading",
+  "Free quotes and honest advice",
+  "Arranges the other trades for you"
+ ],
+ "galleryHead": "Decks, renos and carpentry",
+ "gallerySub": "The kind of work Darren takes on.",
+ "faq": [
+  [
+   "Are you licensed?",
+   "Yes. QBCC Lic No 705387, with Builder – Low Rise and Carpentry licences."
+  ],
+  [
+   "Do you give free quotes?",
+   "Yes."
+  ],
+  [
+   "What jobs do you take on?",
+   "Renovations, extensions, bathrooms, decks, carports, re-stumping, carpentry and repairs."
+  ],
+  [
+   "Where do you work?",
+   "Maryborough and surrounds on the Fraser Coast."
+  ]
+ ],
+ "aboutHead": "About Darren Layt Builder",
+ "aboutSub": "A licensed builder and carpenter in Maryborough.",
+ "aboutParas": [
+  "Darren Layt is a licensed builder and carpenter in Maryborough QLD (QBCC Lic No 705387) with 26 years of trading.",
+  "He handles house extensions, alterations, bathroom renovations, decks, carports, re-stumping and all kinds of carpentry and repairs, and can arrange the other trades on a renovation.",
+  "Call Darren on 0411 425 397 for a free quote."
+ ],
+ "valuesHead": "How Darren works",
+ "values": [
+  [
+   "Honest",
+   "Straight advice and fair quotes."
+  ],
+  [
+   "On time",
+   "Shows up when he says he will."
+  ],
+  [
+   "Neat",
+   "Tidy work and attention to detail."
+  ]
+ ],
+ "contactHead": "Get a free quote",
+ "contactSub": "Tell Darren about the job and he'll be in touch. Or call 0411 425 397.",
+ "bandText": "Planning a reno or a new deck?",
+ "footerBlurb": "Licensed builder and carpenter in Maryborough QLD. QBCC Lic No 705387.",
+ "hours": [
+  [
+   "Mon – Fri",
+   "From 7:00am"
+  ],
+  [
+   "Quotes",
+   "Call 0411 425 397"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "The work is first class and the finished result has definitely added to the value of our property.",
+   "who": "Kathleen S.",
+   "src": "Localsearch"
+  },
+  {
+   "text": "He and his offsider Andrew has done a fantastic job and met all of our expectations.",
+   "who": "Brett & Marilyn M.",
+   "src": "Localsearch"
+  },
+  {
+   "text": "His work is neat and tidy, He works quickly, shows up when he says he will.",
+   "who": "Rachel",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Your professionalism and expertise made the renovation a pleasant experience.",
+   "who": "Gary W.",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Darren did a marvelous job on replacing all our eaves.",
+   "who": "Ann R.",
+   "src": "Localsearch"
+  },
+  {
+   "text": "He has always been both professional and honest in all dealings with me.",
+   "who": "Peter S.",
+   "src": "Localsearch"
+  }
+ ],
+ "reviewsSub": "From Localsearch reviews.",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "Type of job",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "2px",
+  "btnRadius": "2px",
+  "h1max": "88px",
+  "logoRadius": 2,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "600",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFDF8",
+  "bg": "#FFFDF8",
+  "icon": "saw",
+  "fontsQuery": "family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Work+Sans:wght@400;500;600",
+  "headFont": "Fraunces,Georgia,serif",
+  "bodyFont": "'Work Sans',system-ui,sans-serif",
+  "surface": "#F5EEE3",
+  "ink": "#2A1E14",
+  "muted": "#6B5B4C",
+  "line": "#E6DACB",
+  "brand": "#6B3F1F",
+  "brand2": "#4A2A13",
+  "accent": "#D9902F",
+  "onAccent": "#2A1E14",
+  "headerInk": "#4A2A13",
+  "overlay": "rgba(42,30,20,.78)",
+  "footBg": "#2A1E14",
+  "footInk": "#CDBFAE",
+  "footHead": "#E9B464",
+  "logoBg": "#6B3F1F",
+  "logoFg": "#F5EEE3",
+  "layout": {
+   "nav": "pill",
+   "hero": "editorial",
+   "stats": "pills",
+   "services": "list",
+   "why": "splitR",
+   "gallery": "bento",
+   "reviews": "featured",
+   "hours": "cards",
+   "cta": "dark",
+   "footer": "grid",
+   "pagehead": "image",
+   "decor": "lines",
+   "btn": "flat",
+   "order": "A",
+   "eyebrow": true
+  },
+  "hero": "editorial"
+ }
+}

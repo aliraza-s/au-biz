@@ -1,0 +1,267 @@
+{
+ "ctaLabel": "Book a clean",
+ "schemaType": "HomeAndConstructionBusiness",
+ "formButton": "Request a quote",
+ "formHead": "Carpet cleaning enquiry",
+ "reviewsHead": "Happy customers",
+ "slug": "absolute-carpet-cleaning-tamworth",
+ "name": "Absolute Carpet Dry Cleaning & Steam Cleaning",
+ "short": "Absolute Carpet Cleaning",
+ "tag": "Carpet & upholstery cleaning · Tamworth",
+ "street": "",
+ "suburb": "South Tamworth",
+ "state": "NSW",
+ "postcode": "2340",
+ "phone": "0409 668 830",
+ "phoneIntl": "+61409668830",
+ "topline": "Carpet dry cleaning & steam cleaning · Tamworth, Gunnedah, Narrabri, Quirindi & Walcha · 0409 668 830",
+ "addressLine": "South Tamworth NSW 2340",
+ "area": "Tamworth, Gunnedah, Narrabri, Quirindi and Walcha",
+ "areaShort": "Tamworth & New England North West",
+ "areaText": "Absolute Carpet Dry Cleaning & Steam Cleaning is based in South Tamworth and services Tamworth, Gunnedah, Narrabri, Quirindi and Walcha, for homes and businesses. Call 0409 668 830.",
+ "mapQuery": "South Tamworth NSW 2340",
+ "seoTitle": "Carpet Cleaning in Tamworth NSW",
+ "metaDesc": "Absolute Carpet Dry Cleaning & Steam Cleaning, Tamworth NSW: over 28 years cleaning carpets and upholstery. Carpets dry in about an hour. Bond cleans, stain removal, flood restoration. Call 0409 668 830.",
+ "ownerOrUs": "us",
+ "badge": [
+  "28+ years",
+  "Dry in about an hour"
+ ],
+ "hero": {
+  "title": "Fresh carpets, dry in about an hour.",
+  "titleHtml": "Fresh carpets,<br>dry in about<br>an hour.",
+  "lede": "Carpet dry cleaning and steam cleaning in Tamworth for more than 28 years. Carpets, lounges, bond cleans, stains and flood restoration, for homes and businesses.",
+  "trust": [
+   "28+ years in Tamworth",
+   "Free deodorising",
+   "After-hours emergencies"
+  ]
+ },
+ "images": {
+  "hero": "1527515637462-cff94eecc1ac",
+  "heroAlt": "Cleaning a carpet",
+  "about": "1742483359033-13315b247c74",
+  "about2": "1686178827149-6d55c72d81df",
+  "aboutAlt": "Carpet being cleaned",
+  "gallery": [
+   "1781637590564-01c65dbf2039",
+   "1600166898405-da9535204843",
+   "1534889156217-d643df14f14a",
+   "1580256081112-e49377338b7f",
+   "1774578342476-64792463751d",
+   "1549637642-90187f64f420"
+  ]
+ },
+ "servicesHead": "Cleaning services",
+ "servicesSub": "Houses, motels, hotels and offices.",
+ "services": [
+  {
+   "id": "carpet",
+   "title": "Carpet cleaning",
+   "img": "1527515637462-cff94eecc1ac",
+   "short": "Dry cleaning and steam cleaning.",
+   "long": "Carpet dry cleaning and steam cleaning that removes more stains, with carpets dry in about an hour.",
+   "points": [
+    "Dry cleaning",
+    "Steam cleaning",
+    "Free deodorising"
+   ]
+  },
+  {
+   "id": "uphol",
+   "title": "Upholstery cleaning",
+   "img": "1686178827149-6d55c72d81df",
+   "short": "Lounges and chairs.",
+   "long": "Lounge, dining chair and interior upholstery cleaning.",
+   "points": [
+    "Lounges",
+    "Dining chairs",
+    "Interiors"
+   ]
+  },
+  {
+   "id": "bond",
+   "title": "Bond & end-of-lease cleans",
+   "img": "1774578342476-64792463751d",
+   "short": "Get the bond back.",
+   "long": "Bond cleans and end-of-lease carpet cleaning for tenants and property managers.",
+   "points": [
+    "Bond cleans",
+    "End of lease",
+    "Spot cleaning"
+   ]
+  },
+  {
+   "id": "comm",
+   "title": "Commercial cleaning",
+   "img": "1781637590564-01c65dbf2039",
+   "short": "Offices, motels, hotels.",
+   "long": "Commercial carpet cleaning for offices, motels and hotels, plus office cleaning.",
+   "points": [
+    "Offices",
+    "Motels & hotels",
+    "Commercial"
+   ]
+  },
+  {
+   "id": "flood",
+   "title": "Flood & fire restoration",
+   "img": "1742483359033-13315b247c74",
+   "short": "Insurance work, emergencies.",
+   "long": "Flood and fire restoration and insurance work, with after-hours emergency call-outs.",
+   "points": [
+    "Flood & fire",
+    "Insurance work",
+    "Emergencies"
+   ]
+  },
+  {
+   "id": "pest",
+   "title": "Stains, mites & fleas",
+   "img": "1600166898405-da9535204843",
+   "short": "Sterilisation and stain removal.",
+   "long": "Stain removal, sterilisation, and mite, flea and silverfish removal.",
+   "points": [
+    "Stain removal",
+    "Sterilisation",
+    "Fleas & mites"
+   ]
+  }
+ ],
+ "whyHead": "Why Tamworth books Absolute",
+ "whyText": "More than 28 years cleaning carpets around Tamworth. Customers say their carpets come up looking like brand new.",
+ "why": [
+  "Over 28 years experience",
+  "Carpets dry in about an hour",
+  "Free deodorising",
+  "After-hours emergency service"
+ ],
+ "galleryHead": "Carpets, rugs and lounges",
+ "gallerySub": "Homes, offices and motels.",
+ "faq": [
+  [
+   "How long do carpets take to dry?",
+   "About an hour."
+  ],
+  [
+   "Do you clean lounges?",
+   "Yes, lounges, dining chairs and other upholstery."
+  ],
+  [
+   "Which areas do you cover?",
+   "Tamworth, Gunnedah, Narrabri, Quirindi and Walcha."
+  ],
+  [
+   "Do you do insurance or flood work?",
+   "Yes, flood and fire restoration and insurance work, with after-hours emergencies."
+  ]
+ ],
+ "aboutHead": "About Absolute Carpet Cleaning",
+ "aboutSub": "Tamworth carpet cleaning for over 28 years.",
+ "aboutParas": [
+  "Absolute Carpet Dry Cleaning & Steam Cleaning has been looking after carpets in Tamworth for more than 28 years.",
+  "We clean carpets, rugs and upholstery for houses, motels, hotels and offices, along with bond cleans, stain removal, sterilisation and flood and fire restoration.",
+  "We service Tamworth, Gunnedah, Narrabri, Quirindi and Walcha. Call 0409 668 830 to book."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Fast drying",
+   "Carpets dry in about an hour."
+  ],
+  [
+   "Thorough",
+   "Removes more stains."
+  ],
+  [
+   "Local",
+   "Tamworth based for 28+ years."
+  ]
+ ],
+ "contactHead": "Book a carpet clean",
+ "contactSub": "Tell us what needs cleaning and we'll get back to you. Or call 0409 668 830.",
+ "bandText": "Carpets looking tired?",
+ "footerBlurb": "Carpet dry cleaning and steam cleaning in Tamworth for over 28 years.",
+ "hours": [
+  [
+   "Mon – Fri",
+   "From 6:00am"
+  ],
+  [
+   "Emergencies",
+   "After hours, call 0409 668 830"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "My carpet looks great!! I will 100% use them next time I need carpet cleaned! thanks",
+   "who": "Lisa",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Had our carpets done a few weeks ago, did an amazing job, had the carpets coming up looking like brand new.",
+   "who": "Mandy",
+   "src": "Localsearch"
+  }
+ ],
+ "reviewsSub": "From Localsearch reviews.",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "Rooms / items",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "22px",
+  "btnRadius": "999px",
+  "h1max": "80px",
+  "logoRadius": 999,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "bg": "#FCFAFF",
+  "icon": "carpetsteam",
+  "fontsQuery": "family=Quicksand:wght@600;700&family=Karla:wght@400;500;700",
+  "headFont": "Quicksand,system-ui,sans-serif",
+  "bodyFont": "Karla,system-ui,sans-serif",
+  "surface": "#F2ECFA",
+  "ink": "#241433",
+  "muted": "#5F5070",
+  "line": "#E2D8EF",
+  "brand": "#5B2A86",
+  "brand2": "#3E1A5E",
+  "accent": "#2EC4B6",
+  "onAccent": "#0F2E2B",
+  "headerInk": "#3E1A5E",
+  "overlay": "rgba(62,26,94,.8)",
+  "footBg": "#2B1342",
+  "footInk": "#C9B8DD",
+  "footHead": "#5EE0D3",
+  "logoBg": "#2EC4B6",
+  "logoFg": "#2B1342",
+  "layout": {
+   "nav": "center",
+   "hero": "center",
+   "stats": "strip",
+   "services": "cards",
+   "why": "stackimg",
+   "gallery": "strip",
+   "reviews": "light",
+   "hours": "cards",
+   "cta": "band",
+   "footer": "bold",
+   "pagehead": "light",
+   "decor": "dots",
+   "btn": "arrow",
+   "order": "D",
+   "eyebrow": true
+  },
+  "hero": "center"
+ }
+}

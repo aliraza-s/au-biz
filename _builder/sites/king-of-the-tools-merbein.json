@@ -1,0 +1,273 @@
+{
+ "ctaLabel": "Get a free quote",
+ "schemaType": "HomeAndConstructionBusiness",
+ "formButton": "Send the job",
+ "formHead": "What needs doing?",
+ "reviewsHead": "Sunraysia reviews",
+ "slug": "king-of-the-tools-merbein",
+ "name": "King Of The Tools",
+ "short": "King Of The Tools",
+ "tag": "Painting & handyman · Merbein & Mildura",
+ "street": "",
+ "suburb": "Merbein",
+ "state": "VIC",
+ "postcode": "3505",
+ "phone": "0474 290 452",
+ "phoneIntl": "+61474290452",
+ "facebook": "https://www.facebook.com/profile.php?id=100089868165716",
+ "topline": "Painting, carpentry & handyman · Merbein & Mildura · Mobile service · 0474 290 452",
+ "addressLine": "Merbein VIC 3505",
+ "area": "Merbein, Mildura and Sunraysia",
+ "areaShort": "Merbein & Mildura",
+ "areaText": "King Of The Tools is a mobile painting and handyman service based in Merbein, working across Mildura and Sunraysia. Call 0474 290 452 for a free quote.",
+ "mapQuery": "Merbein VIC 3505",
+ "seoTitle": "Painter & Handyman in Mildura & Merbein",
+ "metaDesc": "King Of The Tools, Merbein VIC: mobile painter and handyman for Mildura and Sunraysia. Interior and exterior painting, carpentry, plastering, flooring, sheds, gutters and garden work. Free quotes. Call 0474 290 452.",
+ "ownerOrUs": "us",
+ "badge": [
+  "Mobile service",
+  "Free quotes"
+ ],
+ "hero": {
+  "title": "One call for painting, carpentry and odd jobs.",
+  "titleHtml": "One call for painting,<br>carpentry and<br>odd jobs.",
+  "lede": "Mobile painter and handyman in Merbein and Mildura. Interior and exterior painting, carpentry, plastering, flooring, sheds, gutters and garden work, with free quotes.",
+  "trust": [
+   "Free quotes",
+   "Mobile service",
+   "Cash, EFTPOS & card"
+  ]
+ },
+ "images": {
+  "hero": "1742900280861-32bed068938b",
+  "heroAlt": "Painter on a ladder painting a wall",
+  "about": "1606676539940-12768ce0e762",
+  "about2": "1595844730289-b248c919d6f9",
+  "aboutAlt": "Tools ready for the job",
+  "gallery": [
+   "1717281234297-3def5ae3eee1",
+   "1567361808960-dec9cb578182",
+   "1518709414768-a88981a4515d",
+   "1611288875785-f62fb9b044a7",
+   "1779031242515-205111711b23",
+   "1599619585752-c3edb42a414c"
+  ]
+ },
+ "servicesHead": "What we do",
+ "servicesSub": "Homes and businesses around Mildura.",
+ "services": [
+  {
+   "id": "paint",
+   "title": "Interior & exterior painting",
+   "img": "1717281234297-3def5ae3eee1",
+   "short": "Homes and commercial.",
+   "long": "Interior, exterior and commercial painting, plus graffiti removal.",
+   "points": [
+    "Interior",
+    "Exterior",
+    "Commercial"
+   ]
+  },
+  {
+   "id": "carp",
+   "title": "Carpentry & joinery",
+   "img": "1567361808960-dec9cb578182",
+   "short": "Cupboards, tables, TV units.",
+   "long": "Carpentry including cupboards, tables, chairs and TV unit installs, plus commercial carpentry.",
+   "points": [
+    "Cupboards",
+    "TV units",
+    "Furniture"
+   ]
+  },
+  {
+   "id": "reno",
+   "title": "Plastering, flooring & renos",
+   "img": "1581166397057-235af2b3c6dd",
+   "short": "Fix it up, freshen it up.",
+   "long": "Plastering, flooring and house renovation work.",
+   "points": [
+    "Plastering",
+    "Flooring",
+    "Renovations"
+   ]
+  },
+  {
+   "id": "handy",
+   "title": "Handyman & repairs",
+   "img": "1606676539940-12768ce0e762",
+   "short": "Doors, locks and odd jobs.",
+   "long": "Home maintenance and handyman jobs, including fixing locks and doors.",
+   "points": [
+    "Locks & doors",
+    "Maintenance",
+    "Odd jobs"
+   ]
+  },
+  {
+   "id": "outdoor",
+   "title": "Gardens, lawns & gutters",
+   "img": "1518709414768-a88981a4515d",
+   "short": "Outside sorted too.",
+   "long": "Garden maintenance, lawn mowing and gutter cleaning.",
+   "points": [
+    "Lawn mowing",
+    "Gardens",
+    "Gutter cleaning"
+   ]
+  },
+  {
+   "id": "sheds",
+   "title": "Shed construction",
+   "img": "1773430272653-375174373c4f",
+   "short": "Sheds built on site.",
+   "long": "Shed construction for homes and properties around Sunraysia.",
+   "points": [
+    "Sheds",
+    "Outdoor builds",
+    "Free quotes"
+   ]
+  }
+ ],
+ "whyHead": "Why call King Of The Tools",
+ "whyText": "Quality work at a fair price, and turning up on time. One call covers painting, carpentry and the odd jobs around the house.",
+ "why": [
+  "Painting, carpentry & handyman in one",
+  "Mobile, we come to you",
+  "Free quotes",
+  "Cash, EFT, EFTPOS & card"
+ ],
+ "galleryHead": "Painting & handyman work",
+ "gallerySub": "Inside, outside and in the shed.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Merbein, Mildura and around Sunraysia. It's a mobile service."
+  ],
+  [
+   "Do you give free quotes?",
+   "Yes."
+  ],
+  [
+   "What jobs do you take on?",
+   "Painting, carpentry, plastering, flooring, sheds, gutters, lawns, gardens and general handyman work."
+  ],
+  [
+   "How can I pay?",
+   "Cash, EFT, EFTPOS, Mastercard or Visa."
+  ]
+ ],
+ "aboutHead": "About King Of The Tools",
+ "aboutSub": "Mobile painting and handyman service in Merbein.",
+ "aboutParas": [
+  "King Of The Tools is a mobile painting and handyman business based in Merbein, working around Mildura and Sunraysia.",
+  "We handle interior, exterior and commercial painting, carpentry and joinery, plastering, flooring, renovations, sheds, gutters and garden work.",
+  "Call 0474 290 452 for a free quote."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "On time",
+   "We turn up when we say."
+  ],
+  [
+   "Quality",
+   "Work you'll be happy with."
+  ],
+  [
+   "Fair price",
+   "Free quotes, no surprises."
+  ]
+ ],
+ "contactHead": "Get a free quote",
+ "contactSub": "Tell us what needs doing and we'll get back to you. Or call 0474 290 452.",
+ "bandText": "Got a job list?",
+ "footerBlurb": "Mobile painting and handyman service in Merbein, Mildura and Sunraysia.",
+ "hours": [
+  [
+   "Mon – Sun",
+   "Mobile service"
+  ],
+  [
+   "Quotes",
+   "Call 0474 290 452"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Quality work turned up on time will use again",
+   "who": "Julie",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Quality stuff fair price",
+   "who": "Mary",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Great painter top stuff",
+   "who": "Luke",
+   "src": "Localsearch"
+  }
+ ],
+ "reviewsSub": "From Localsearch reviews.",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "What needs doing?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "0px",
+  "btnRadius": "0px",
+  "h1max": "104px",
+  "logoRadius": 0,
+  "headTrack": ".02em",
+  "headExtra": "",
+  "headWeight": "400",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#141414",
+  "bg": "#FFFFFF",
+  "icon": "crown",
+  "fontsQuery": "family=Bebas+Neue&family=Barlow:wght@400;500;600",
+  "headFont": "'Bebas Neue',Impact,sans-serif",
+  "bodyFont": "Barlow,system-ui,sans-serif",
+  "surface": "#F4F1EA",
+  "ink": "#161616",
+  "muted": "#555149",
+  "line": "#E3DED3",
+  "brand": "#161616",
+  "brand2": "#000000",
+  "accent": "#F2B705",
+  "onAccent": "#161616",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(10,10,10,.8)",
+  "footBg": "#0E0E0E",
+  "footInk": "#B9B4A8",
+  "footHead": "#F2B705",
+  "logoBg": "#F2B705",
+  "logoFg": "#161616",
+  "layout": {
+   "nav": "stripe",
+   "hero": "diagonal",
+   "stats": "none",
+   "services": "tiles",
+   "why": "dark",
+   "gallery": "tilt",
+   "reviews": "cards",
+   "hours": "mapbg",
+   "cta": "dark",
+   "footer": "bold",
+   "pagehead": "solid",
+   "decor": "grid",
+   "btn": "shadow",
+   "order": "E",
+   "eyebrow": false
+  },
+  "hero": "diagonal"
+ }
+}

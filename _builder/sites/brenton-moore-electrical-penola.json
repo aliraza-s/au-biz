@@ -1,0 +1,244 @@
+{
+ "ctaLabel": "Book an electrician",
+ "schemaType": "Electrician",
+ "formButton": "Send enquiry",
+ "formHead": "Electrical enquiry",
+ "reviewsHead": "What customers say",
+ "slug": "brenton-moore-electrical-penola",
+ "name": "Brenton Moore Electrical",
+ "short": "Brenton Moore Electrical",
+ "tag": "Electrician & solar · Penola SA",
+ "street": "28 Ellen Street",
+ "suburb": "Penola",
+ "state": "SA",
+ "postcode": "5277",
+ "phone": "0427 839 664",
+ "phoneIntl": "+61427839664",
+ "facebook": "https://www.facebook.com/BrentonMooreElectrical",
+ "topline": "Electrical contractor in Penola · Solar, batteries & EV chargers · Call Brenton 0427 839 664",
+ "addressLine": "28 Ellen Street, Penola SA 5277",
+ "area": "Penola and the Limestone Coast",
+ "areaShort": "Penola & Limestone Coast",
+ "areaText": "Brenton Moore Electrical is based on Ellen Street in Penola and looks after homes, farms and businesses around the Limestone Coast. Call Brenton on 0427 839 664.",
+ "mapQuery": "28 Ellen Street, Penola SA 5277",
+ "seoTitle": "Electrician in Penola SA",
+ "metaDesc": "Brenton Moore Electrical, Penola SA: local electrical contractor. General electrical work, grid-connect and off-grid solar, solar batteries, EV chargers and hot water heat pumps. Call 0427 839 664.",
+ "ownerOrUs": "Brenton",
+ "badge": [
+  "Penola local",
+  "Solar & batteries"
+ ],
+ "hero": {
+  "title": "Your local Penola sparky.",
+  "titleHtml": "Your local<br>Penola sparky.",
+  "lede": "Electrical contractor in Penola. General electrical work plus solar, batteries, EV chargers and hot water heat pumps, from a local who turns up quickly.",
+  "trust": [
+   "Penola based",
+   "Solar & off-grid",
+   "EV chargers"
+  ]
+ },
+ "images": {
+  "hero": "1624397640148-949b1732bb0a",
+  "heroAlt": "Installing solar panels on a roof",
+  "about": "1758101755915-462eddc23f57",
+  "about2": "1660330589693-99889d60181e",
+  "aboutAlt": "Electrician at a switchboard",
+  "gallery": [
+   "1668097613572-40b7c11c8727",
+   "1700529289398-dd313f11c9cc",
+   "1544724569-5f546fd6f2b5",
+   "1555963966-b7ae5404b6ed",
+   "1648135327756-b606e2eb8caa",
+   "1621905251189-08b45d6a269e"
+  ]
+ },
+ "servicesHead": "Electrical & solar",
+ "servicesSub": "Homes, farms and businesses around Penola.",
+ "services": [
+  {
+   "id": "elec",
+   "title": "General electrical",
+   "img": "1660330589693-99889d60181e",
+   "short": "Faults found and fixed.",
+   "long": "Electrical contracting: finding and fixing faults, repairs and installs.",
+   "points": [
+    "Fault finding",
+    "Repairs",
+    "Installs"
+   ]
+  },
+  {
+   "id": "solar",
+   "title": "Grid-connect solar",
+   "img": "1624397640148-949b1732bb0a",
+   "short": "Solar for your roof.",
+   "long": "Grid-connect solar systems, including micro inverters and power optimisers.",
+   "points": [
+    "Solar panels",
+    "Inverters",
+    "Optimisers"
+   ]
+  },
+  {
+   "id": "offgrid",
+   "title": "Off-grid & batteries",
+   "img": "1668097613572-40b7c11c8727",
+   "short": "Store your power.",
+   "long": "Off-grid solar systems and solar batteries.",
+   "points": [
+    "Off-grid",
+    "Batteries",
+    "Rural"
+   ]
+  },
+  {
+   "id": "ev",
+   "title": "EV chargers & heat pumps",
+   "img": "1700529289398-dd313f11c9cc",
+   "short": "Charging and hot water.",
+   "long": "EV charger installs and hot water heat pumps.",
+   "points": [
+    "EV chargers",
+    "Heat pumps",
+    "Hot water"
+   ]
+  }
+ ],
+ "whyHead": "Why Penola calls Brenton",
+ "whyText": "Local and quick to respond. One customer rang and had Brenton on the doorstep within two hours, when a larger Mount Gambier firm quoted weeks.",
+ "why": [
+  "Based in Penola",
+  "Fast call-outs",
+  "Solar, batteries & EV chargers",
+  "Friendly and professional"
+ ],
+ "galleryHead": "Electrical & solar work",
+ "gallerySub": "Switchboards, lighting and solar.",
+ "faq": [
+  [
+   "Where are you based?",
+   "28 Ellen Street, Penola SA."
+  ],
+  [
+   "Do you install solar?",
+   "Yes, grid-connect and off-grid solar, plus solar batteries."
+  ],
+  [
+   "Can you install an EV charger?",
+   "Yes. EV chargers and hot water heat pumps too."
+  ],
+  [
+   "How do I book?",
+   "Call Brenton on 0427 839 664 or send the form."
+  ]
+ ],
+ "aboutHead": "About Brenton Moore Electrical",
+ "aboutSub": "Local electrical contractor in Penola.",
+ "aboutParas": [
+  "Brenton Moore Electrical is an electrical contractor based in Penola, South Australia.",
+  "Brenton handles general electrical work as well as grid-connect and off-grid solar, solar batteries, EV chargers and hot water heat pumps.",
+  "Call Brenton on 0427 839 664 to book a job."
+ ],
+ "valuesHead": "How Brenton works",
+ "values": [
+  [
+   "Quick",
+   "On the doorstep fast."
+  ],
+  [
+   "Professional",
+   "Finds the problem and fixes it."
+  ],
+  [
+   "Friendly",
+   "Service with a smile."
+  ]
+ ],
+ "contactHead": "Book an electrician",
+ "contactSub": "Send Brenton the job details and he'll get back to you. Or call 0427 839 664.",
+ "bandText": "Need a sparky in Penola?",
+ "footerBlurb": "Electrical contractor in Penola SA. Solar, batteries and EV chargers.",
+ "hours": [
+  [
+   "Bookings",
+   "Call 0427 839 664"
+  ],
+  [
+   "Location",
+   "28 Ellen St, Penola"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Rang Brendon yesterday and he was on my doorstep within 2 hours. This man is a professional through and through.",
+   "who": "Migsy",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "The system performed very well.",
+   "who": "David, Penola",
+   "src": "SolarQuotes"
+  }
+ ],
+ "reviewsSub": "From Yellow Pages and SolarQuotes reviews.",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "What needs doing?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "6px",
+  "btnRadius": "6px",
+  "h1max": "96px",
+  "logoRadius": 6,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "bg": "#FFFFFF",
+  "icon": "bolt",
+  "fontsQuery": "family=Space+Grotesk:wght@600;700&family=Manrope:wght@400;600;700",
+  "headFont": "'Space Grotesk',system-ui,sans-serif",
+  "bodyFont": "Manrope,system-ui,sans-serif",
+  "surface": "#F1F5EC",
+  "ink": "#14200F",
+  "muted": "#526048",
+  "line": "#DCE5D3",
+  "brand": "#2F5D1E",
+  "brand2": "#1E3D13",
+  "accent": "#F5D90A",
+  "onAccent": "#14200F",
+  "headerInk": "#1E3D13",
+  "overlay": "rgba(20,32,15,.78)",
+  "footBg": "#14200F",
+  "footInk": "#B7C6AC",
+  "footHead": "#F5D90A",
+  "logoBg": "#F5D90A",
+  "logoFg": "#1E3D13",
+  "layout": {
+   "nav": "split",
+   "hero": "frame",
+   "stats": "pills",
+   "services": "side",
+   "why": "split",
+   "gallery": "grid",
+   "reviews": "cards",
+   "hours": "grid",
+   "cta": "band",
+   "footer": "grid",
+   "pagehead": "image",
+   "decor": "none",
+   "btn": "arrow",
+   "order": "C",
+   "eyebrow": true
+  },
+  "hero": "frame"
+ }
+}
