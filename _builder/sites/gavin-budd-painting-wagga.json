@@ -1,0 +1,261 @@
+{
+ "ctaLabel": "Get a painting quote",
+ "schemaType": "HousePainter",
+ "formButton": "Send quote request",
+ "formHead": "Painting quote",
+ "reviewsHead": "What Wagga customers say",
+ "slug": "gavin-budd-painting-wagga",
+ "name": "Gavin Budd Painting",
+ "short": "Gavin Budd Painting",
+ "tag": "Painter · Wagga Wagga NSW",
+ "street": "1/96 Crampton Street",
+ "suburb": "Wagga Wagga",
+ "state": "NSW",
+ "postcode": "2650",
+ "phone": "0452 180 665",
+ "phoneIntl": "+61452180665",
+ "topline": "Interior & exterior painting in Wagga Wagga · 5.0★ on Google · Call Gavin 0452 180 665",
+ "addressLine": "1/96 Crampton Street, Wagga Wagga NSW 2650",
+ "area": "Wagga Wagga and surrounds",
+ "areaShort": "Wagga Wagga",
+ "areaText": "Gavin Budd Painting is based on Crampton Street in Wagga Wagga and paints homes and businesses around town. Call Gavin on 0452 180 665.",
+ "mapQuery": "1/96 Crampton Street, Wagga Wagga NSW 2650",
+ "seoTitle": "Painter in Wagga Wagga NSW",
+ "metaDesc": "Gavin Budd Painting, Wagga Wagga NSW: interior, exterior, residential and commercial painting. 5.0 stars from 12 Google reviews. Call 0452 180 665.",
+ "ownerOrUs": "Gavin",
+ "badge": [
+  "5.0★ Google",
+  "Wagga local"
+ ],
+ "rating": 5.0,
+ "reviewCount": 12,
+ "ratingSource": "Google",
+ "hero": {
+  "title": "Fresh paint, done properly.",
+  "titleHtml": "Fresh paint,<br>done properly.",
+  "lede": "Interior and exterior painting for Wagga Wagga homes and businesses. Gavin turns up when he says he will and leaves a neat finish at a fair price.",
+  "trust": [
+   "Interior & exterior",
+   "Homes & businesses",
+   "On time, every day"
+  ]
+ },
+ "images": {
+  "hero": "1742900280864-bcc27353ceba",
+  "heroAlt": "Painter working on a building exterior",
+  "about": "1742900280861-32bed068938b",
+  "about2": "1675191863404-e1db618d6655",
+  "aboutAlt": "Painter on a ladder painting a wall",
+  "gallery": [
+   "1734475318787-b2b737296469",
+   "1745665777586-09381ba528d6",
+   "1776269077163-e26abbc6189d",
+   "1679018179962-06922435f6bc",
+   "1574359411659-15573a27fd0c",
+   "1794316174850-4128ddff4fb8"
+  ]
+ },
+ "servicesHead": "Painting services",
+ "servicesSub": "Residential and commercial painting around Wagga Wagga.",
+ "services": [
+  {
+   "id": "interior",
+   "title": "Interior painting",
+   "img": "1745665777586-09381ba528d6",
+   "short": "Walls, ceilings and trims.",
+   "long": "Interior painting for houses: freshen up rooms, walls and ceilings with a clean, neat finish.",
+   "points": [
+    "Walls & ceilings",
+    "Doors & trims",
+    "Neat finish"
+   ]
+  },
+  {
+   "id": "exterior",
+   "title": "Exterior painting",
+   "img": "1776269077163-e26abbc6189d",
+   "short": "Give the outside a refresh.",
+   "long": "Exterior painting to bring the outside of your home back to life.",
+   "points": [
+    "Weatherboards",
+    "Eaves",
+    "Fences"
+   ]
+  },
+  {
+   "id": "homes",
+   "title": "Residential",
+   "img": "1679018179962-06922435f6bc",
+   "short": "Whole homes or one room.",
+   "long": "Painting for homes of every size, worked around your family life.",
+   "points": [
+    "Full repaints",
+    "Single rooms",
+    "Fits your schedule"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Commercial",
+   "img": "1734475318787-b2b737296469",
+   "short": "Offices and shops.",
+   "long": "Commercial painting for offices and business premises around Wagga.",
+   "points": [
+    "Offices",
+    "Shopfronts",
+    "Quick turnaround"
+   ]
+  }
+ ],
+ "whyHead": "Why Wagga picks Gavin",
+ "whyText": "Customers keep saying the same things: Gavin turns up on time, works around family life, leaves a perfect finish and his prices are fair.",
+ "why": [
+  "5.0★ from 12 Google reviews",
+  "Turns up as scheduled",
+  "Reasonable prices",
+  "Interior & exterior"
+ ],
+ "galleryHead": "Painting work",
+ "gallerySub": "Interiors, exteriors and commercial jobs.",
+ "faq": [
+  [
+   "Where are you based?",
+   "Crampton Street, Wagga Wagga NSW."
+  ],
+  [
+   "Do you paint inside and outside?",
+   "Yes. Interior and exterior painting for homes and businesses."
+  ],
+  [
+   "Do you do commercial jobs?",
+   "Yes, offices and business premises too."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text Gavin on 0452 180 665, or send the form."
+  ]
+ ],
+ "aboutHead": "About Gavin Budd Painting",
+ "aboutSub": "Local painter in Wagga Wagga.",
+ "aboutParas": [
+  "Gavin Budd Painting is a painting business based in Wagga Wagga, NSW.",
+  "Gavin paints interiors and exteriors for homes and businesses. Customers mention he arrives on time every day, works around family life and keeps his prices reasonable.",
+  "Call or text Gavin on 0452 180 665 for a quote."
+ ],
+ "valuesHead": "How Gavin works",
+ "values": [
+  [
+   "On time",
+   "Turns up as scheduled."
+  ],
+  [
+   "Tidy",
+   "A neat, perfect finish."
+  ],
+  [
+   "Fair",
+   "Good work at a great price."
+  ]
+ ],
+ "contactHead": "Get a painting quote",
+ "contactSub": "Tell Gavin what you need painted and he'll get back to you. Or call 0452 180 665.",
+ "bandText": "Ready for a fresh coat?",
+ "footerBlurb": "Interior and exterior painter in Wagga Wagga NSW.",
+ "hours": [
+  [
+   "Mon – Fri",
+   "7:00am – 5:00pm"
+  ],
+  [
+   "Quotes",
+   "Call or text 0452 180 665"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Would highly recommend Gavin for any paint job. He did really good quality work and for a great price.",
+   "who": "George Scott",
+   "src": "Google"
+  },
+  {
+   "text": "Gavin did a beautiful job at our place. Perfect, efficient and reasonably priced.",
+   "who": "Kerryn Mccole",
+   "src": "Google"
+  },
+  {
+   "text": "Gavin was an absolute pleasure to work with. He arrived on time every day with a smile on his face.",
+   "who": "Melissa Harris",
+   "src": "Google"
+  },
+  {
+   "text": "Gavin has been great to deal with. Turned up as scheduled.",
+   "who": "June Craig",
+   "src": "Google"
+  },
+  {
+   "text": "Gavin was fantastic and so were his prices.",
+   "who": "Dave S",
+   "src": "Yellow Pages"
+  }
+ ],
+ "reviewsSub": "From Google and Yellow Pages reviews.",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "What needs painting?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "14px",
+  "btnRadius": "999px",
+  "h1max": "92px",
+  "logoRadius": 999,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "400",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "bg": "#FBFDFC",
+  "icon": "brush",
+  "fontsQuery": "family=DM+Serif+Display&family=DM+Sans:wght@400;500;700",
+  "headFont": "'DM Serif Display',Georgia,serif",
+  "bodyFont": "'DM Sans',system-ui,sans-serif",
+  "surface": "#EEF6F5",
+  "ink": "#10292B",
+  "muted": "#4E6668",
+  "line": "#D3E4E2",
+  "brand": "#126B6F",
+  "brand2": "#0B4A4D",
+  "accent": "#F07B5A",
+  "onAccent": "#FFFFFF",
+  "headerInk": "#0B4A4D",
+  "overlay": "rgba(11,41,43,.74)",
+  "footBg": "#0B2E30",
+  "footInk": "#A9C6C4",
+  "footHead": "#F7A58C",
+  "logoBg": "#126B6F",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "center",
+   "hero": "arch",
+   "stats": "ticker",
+   "services": "list",
+   "why": "band",
+   "gallery": "tilt",
+   "reviews": "featured",
+   "hours": "cards",
+   "cta": "card",
+   "footer": "simple",
+   "pagehead": "light",
+   "decor": "blob",
+   "btn": "shadow",
+   "order": "D",
+   "eyebrow": true
+  },
+  "hero": "arch"
+ }
+}

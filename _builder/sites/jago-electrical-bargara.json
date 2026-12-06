@@ -1,0 +1,264 @@
+{
+ "ctaLabel": "Book an electrician",
+ "schemaType": "Electrician",
+ "formButton": "Send enquiry",
+ "formHead": "Electrical enquiry",
+ "reviewsHead": "What customers say",
+ "slug": "jago-electrical-bargara",
+ "name": "Jago Electrical",
+ "short": "Jago Electrical",
+ "tag": "Electrician · Bargara & Bundaberg QLD",
+ "street": "43 Holland Street",
+ "suburb": "Bargara",
+ "state": "QLD",
+ "postcode": "4670",
+ "phone": "0413 098 255",
+ "phoneIntl": "+61413098255",
+ "facebook": "https://www.facebook.com/jagoelectrical",
+ "topline": "Family-owned electricians in Bargara since 1995 · 5.0★ on Google · Call 0413 098 255",
+ "addressLine": "43 Holland Street, Bargara QLD 4670",
+ "area": "Bargara, Bundaberg and surrounds",
+ "areaShort": "Bargara & Bundaberg",
+ "areaText": "Jago Electrical is a local, family-owned business on Holland Street in Bargara, looking after homes and businesses around Bargara and Bundaberg. Call 0413 098 255.",
+ "mapQuery": "43 Holland Street, Bargara QLD 4670",
+ "seoTitle": "Electrician in Bargara & Bundaberg QLD",
+ "metaDesc": "Jago Electrical, Bargara QLD: family-owned electrical contractor since 1995. Domestic, commercial and industrial electrical, solar, air-con, TV antennas and phone points. Call 0413 098 255.",
+ "ownerOrUs": "us",
+ "badge": [
+  "Since 1995",
+  "5.0★ Google"
+ ],
+ "rating": 5.0,
+ "reviewCount": 13,
+ "ratingSource": "Google",
+ "hero": {
+  "title": "Bargara's family electricians.",
+  "titleHtml": "Bargara's family<br>electricians.",
+  "lede": "Local, family-owned electrical contractor serving Bargara and Bundaberg since 1995. Homes, businesses and industrial sites, plus solar, air-con and TV antennas.",
+  "trust": [
+   "Family owned",
+   "Since 1995",
+   "Free estimates"
+  ]
+ },
+ "images": {
+  "hero": "1758101755915-462eddc23f57",
+  "heroAlt": "Electrician testing a switchboard",
+  "about": "1635335874521-7987db781153",
+  "about2": "1576446468729-7674e99608f5",
+  "aboutAlt": "Circuit breakers in a switchboard",
+  "gallery": [
+   "1780034766312-73825064806c",
+   "1624397640148-949b1732bb0a",
+   "1761507320645-b11a00bfcc34",
+   "1576446468729-7674e99608f5",
+   "1783419752280-46a2073ef7dc",
+   "1635335874521-7987db781153"
+  ]
+ },
+ "servicesHead": "Electrical services",
+ "servicesSub": "Domestic, commercial and industrial work around Bargara and Bundaberg.",
+ "services": [
+  {
+   "id": "electrical",
+   "title": "Electrical work",
+   "img": "1758101755915-462eddc23f57",
+   "short": "Install, maintain, repair.",
+   "long": "Electrical installation, maintenance and repairs for domestic, commercial and industrial properties, including switchboards and three-phase supply.",
+   "points": [
+    "Domestic",
+    "Commercial",
+    "Industrial"
+   ]
+  },
+  {
+   "id": "solar",
+   "title": "Grid-connect solar",
+   "img": "1624397640148-949b1732bb0a",
+   "short": "Solar PV supplied & installed.",
+   "long": "Supply and installation of grid-connect solar PV systems.",
+   "points": [
+    "Solar PV",
+    "Grid-connect",
+    "Supply & install"
+   ]
+  },
+  {
+   "id": "aircon",
+   "title": "Air-conditioning",
+   "img": "1780034766312-73825064806c",
+   "short": "Air-con installs.",
+   "long": "Air-conditioner installation.",
+   "points": [
+    "Split systems",
+    "Installs",
+    "Homes & offices"
+   ]
+  },
+  {
+   "id": "tv",
+   "title": "TV antennas & phone points",
+   "img": "1761507320645-b11a00bfcc34",
+   "short": "Better reception.",
+   "long": "TV antenna installation, extra TV cabling and outlets, poor reception diagnosis, and phone outlet installation and repair.",
+   "points": [
+    "TV antennas",
+    "Extra TV points",
+    "Phone outlets"
+   ]
+  },
+  {
+   "id": "maint",
+   "title": "Maintenance contracts",
+   "img": "1576446468729-7674e99608f5",
+   "short": "Ongoing electrical care.",
+   "long": "Maintenance contracts, test and tagging, data cabling and generators.",
+   "points": [
+    "Test & tag",
+    "Data cabling",
+    "Generators"
+   ]
+  }
+ ],
+ "whyHead": "Why locals call Jago",
+ "whyText": "A local, family-owned business serving Bargara and Bundaberg since 1995. Customers mention prompt, same-day service, friendly people on the phone and jobs finished ahead of schedule.",
+ "why": [
+  "Family owned since 1995",
+  "5.0★ from 13 Google reviews",
+  "Free estimates",
+  "Domestic to industrial"
+ ],
+ "galleryHead": "Electrical work",
+ "gallerySub": "Switchboards, solar and installs.",
+ "faq": [
+  [
+   "Where are you based?",
+   "43 Holland Street, Bargara QLD."
+  ],
+  [
+   "Do you do commercial and industrial work?",
+   "Yes, domestic, commercial and industrial electrical work."
+  ],
+  [
+   "Do you install solar?",
+   "Yes, grid-connect solar PV supply and installation."
+  ],
+  [
+   "Do you give free estimates?",
+   "Yes. Call 0413 098 255 or send the form."
+  ]
+ ],
+ "aboutHead": "About Jago Electrical",
+ "aboutSub": "Family-owned electrical contractor in Bargara.",
+ "aboutParas": [
+  "Jago Electrical is a local, family-owned business that has served Bargara and Bundaberg since 1995.",
+  "The team handles electrical installation, maintenance and repairs for homes, businesses and industrial sites, plus grid-connect solar, air-conditioning, TV antennas and phone points.",
+  "Call 0413 098 255 or email jagoelectrical@bigpond.com for a free estimate."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Prompt",
+   "Same-day service where we can."
+  ],
+  [
+   "Professional",
+   "From the first call to the finished job."
+  ],
+  [
+   "Local",
+   "Family owned in Bargara."
+  ]
+ ],
+ "contactHead": "Book an electrician",
+ "contactSub": "Send the job details and we'll get back to you. Or call 0413 098 255.",
+ "bandText": "Need a sparky in Bargara?",
+ "footerBlurb": "Family-owned electrical contractor in Bargara QLD since 1995.",
+ "hours": [
+  [
+   "Mon – Fri",
+   "7:00am – 4:30pm"
+  ],
+  [
+   "Sat – Sun",
+   "Closed"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "The service was prompt & professional. Thank you Jago Electrical.",
+   "who": "Lisa Hamilton",
+   "src": "Google"
+  },
+  {
+   "text": "These guys are very professional and wonderful to work with can highly recommend",
+   "who": "Mellissa Grimison",
+   "src": "Google"
+  },
+  {
+   "text": "They got my house back on line ahead of schedule. Jago for all electrical problems, recommend highly.",
+   "who": "Glen Scott",
+   "src": "Google"
+  }
+ ],
+ "reviewsSub": "From Google reviews.",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "What needs doing?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "4px",
+  "btnRadius": "4px",
+  "h1max": "84px",
+  "logoRadius": 4,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "800",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "bg": "#FFFFFF",
+  "icon": "plug",
+  "fontsQuery": "family=Sora:wght@600;800&family=Inter:wght@400;600;700",
+  "headFont": "Sora,system-ui,sans-serif",
+  "bodyFont": "Inter,system-ui,sans-serif",
+  "surface": "#EEF2F8",
+  "ink": "#0E1A2E",
+  "muted": "#4D5B72",
+  "line": "#D6DEEA",
+  "brand": "#1A3D7C",
+  "brand2": "#0F2752",
+  "accent": "#FF8A1F",
+  "onAccent": "#0E1A2E",
+  "headerInk": "#0F2752",
+  "overlay": "rgba(14,26,46,.78)",
+  "footBg": "#0B1730",
+  "footInk": "#AAB8D0",
+  "footHead": "#FF8A1F",
+  "logoBg": "#FF8A1F",
+  "logoFg": "#0F2752",
+  "layout": {
+   "nav": "pill",
+   "hero": "overlay",
+   "stats": "strip",
+   "services": "bento",
+   "why": "stackimg",
+   "gallery": "strip",
+   "reviews": "slider",
+   "hours": "grid",
+   "cta": "dark",
+   "footer": "bold",
+   "pagehead": "image",
+   "decor": "grid",
+   "btn": "flat",
+   "order": "B",
+   "eyebrow": true
+  },
+  "hero": "overlay"
+ }
+}

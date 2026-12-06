@@ -1,0 +1,257 @@
+{
+ "ctaLabel": "Get welding done",
+ "schemaType": "HomeAndConstructionBusiness",
+ "formButton": "Send job details",
+ "formHead": "Welding job",
+ "reviewsHead": "What Ulverstone says",
+ "slug": "mccall-welding-ulverstone",
+ "name": "McCall Welding & Maintenance",
+ "short": "McCall Welding",
+ "tag": "Welding & maintenance · Ulverstone TAS",
+ "street": "28 Short Street",
+ "suburb": "Ulverstone",
+ "state": "TAS",
+ "postcode": "7315",
+ "phone": "0428 252 335",
+ "phoneIntl": "+61428252335",
+ "facebook": "https://www.facebook.com/people/McCall-welding-maintenance/100071042148630/",
+ "topline": "Welding & maintenance in Ulverstone · 5.0★ on Google · Call 0428 252 335",
+ "addressLine": "28 Short Street, Ulverstone TAS 7315",
+ "area": "Ulverstone and the North-West Coast",
+ "areaShort": "Ulverstone & NW Coast",
+ "areaText": "McCall Welding & Maintenance works from 28 Short Street, Ulverstone. Bring your job in or call 0428 252 335.",
+ "mapQuery": "28 Short Street, Ulverstone TAS 7315",
+ "seoTitle": "Welding in Ulverstone TAS",
+ "metaDesc": "McCall Welding & Maintenance, Ulverstone TAS: welding repairs and maintenance, from aluminium to small fix-it jobs. 5.0 stars from 6 Google reviews. Call 0428 252 335.",
+ "ownerOrUs": "us",
+ "badge": [
+  "5.0★ Google",
+  "Ulverstone"
+ ],
+ "rating": 5.0,
+ "reviewCount": 6,
+ "ratingSource": "Google",
+ "hero": {
+  "title": "Welding repairs, done right.",
+  "titleHtml": "Welding repairs,<br>done right.",
+  "lede": "Welding and maintenance workshop on Short Street, Ulverstone. Friendly, prompt service for repairs big and small.",
+  "trust": [
+   "Repairs",
+   "Aluminium welding",
+   "Small jobs welcome"
+  ]
+ },
+ "images": {
+  "hero": "1504328345606-18bbc8c9d7d1",
+  "heroAlt": "Welder at work with sparks",
+  "about": "1455165814004-1126a7199f9b",
+  "about2": "1564182998523-6923112e7d6b",
+  "aboutAlt": "Welder in a protective helmet",
+  "gallery": [
+   "1526634140919-468dc3ae3870",
+   "1558611997-dd5b20e08c71",
+   "1598302936625-6075fbd98dd7",
+   "1507497806295-753c4108560c",
+   "1698664683348-f9f35b809821",
+   "1735494033576-9c882e80504c"
+  ]
+ },
+ "servicesHead": "Welding & maintenance",
+ "servicesSub": "Repairs and fabrication jobs from our Ulverstone workshop.",
+ "services": [
+  {
+   "id": "repairs",
+   "title": "Welding repairs",
+   "img": "1526634140919-468dc3ae3870",
+   "short": "Broken? Bring it in.",
+   "long": "Welding repairs on broken metal items, done promptly.",
+   "points": [
+    "Repairs",
+    "Rewelds",
+    "Prompt"
+   ]
+  },
+  {
+   "id": "alloy",
+   "title": "Aluminium welding",
+   "img": "1698664683348-f9f35b809821",
+   "short": "Aluminium fixed too.",
+   "long": "Aluminium welding, such as rewelding a ladder rung back onto the frame.",
+   "points": [
+    "Aluminium",
+    "Ladders",
+    "Frames"
+   ]
+  },
+  {
+   "id": "maint",
+   "title": "Maintenance",
+   "img": "1564182998523-6923112e7d6b",
+   "short": "Keep gear working.",
+   "long": "Maintenance work to keep equipment and gear in good order.",
+   "points": [
+    "Maintenance",
+    "Grinding",
+    "Fixes"
+   ]
+  },
+  {
+   "id": "small",
+   "title": "Small jobs",
+   "img": "1558611997-dd5b20e08c71",
+   "short": "No job too small.",
+   "long": "Small repairs are welcome, and regular customers come back again and again.",
+   "points": [
+    "Small repairs",
+    "Repeat customers",
+    "Friendly"
+   ]
+  }
+ ],
+ "whyHead": "Why locals bring it to McCall",
+ "whyText": "Friendly staff, good communication and prompt work. One customer had a job done at zero notice when the team stayed back after locking-up time.",
+ "why": [
+  "5.0★ from 6 Google reviews",
+  "Friendly & helpful",
+  "Good communication",
+  "Small repairs welcome"
+ ],
+ "galleryHead": "In the workshop",
+ "gallerySub": "Welding, grinding and repairs.",
+ "faq": [
+  [
+   "Where are you?",
+   "28 Short Street, Ulverstone TAS."
+  ],
+  [
+   "What are your hours?",
+   "Monday to Friday, 9:00am to 6:00pm."
+  ],
+  [
+   "Do you do small jobs?",
+   "Yes. Customers bring in small repairs, like an aluminium ladder rung."
+  ],
+  [
+   "How do I book a job?",
+   "Call 0428 252 335 or send the form."
+  ]
+ ],
+ "aboutHead": "About McCall Welding & Maintenance",
+ "aboutSub": "Welding workshop in Ulverstone.",
+ "aboutParas": [
+  "McCall Welding & Maintenance is a welding and maintenance business on Short Street in Ulverstone, on Tasmania's North-West Coast.",
+  "Customers mention prompt work, friendly and helpful staff and good communication, and many come back for repair after repair.",
+  "Call 0428 252 335 to talk about your job."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Prompt",
+   "Jobs done quickly."
+  ],
+  [
+   "Friendly",
+   "Helpful and accommodating."
+  ],
+  [
+   "Clear",
+   "Good communication."
+  ]
+ ],
+ "contactHead": "Get welding done",
+ "contactSub": "Tell us what needs welding or fixing and we'll get back to you. Or call 0428 252 335.",
+ "bandText": "Something need welding?",
+ "footerBlurb": "Welding and maintenance workshop in Ulverstone TAS.",
+ "hours": [
+  [
+   "Mon – Fri",
+   "9:00am – 6:00pm"
+  ],
+  [
+   "Sat – Sun",
+   "Closed"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "It was done promptly, and the staff were friendly and helpful.",
+   "who": "Kym Mahlo",
+   "src": "Google"
+  },
+  {
+   "text": "Great, friendly service with good communication. Highly recommend.",
+   "who": "Stephen Crocker",
+   "src": "Google"
+  },
+  {
+   "text": "Great job done at zero notice (was about to lock up, but stayed back to help me out)",
+   "who": "Ross Kelly",
+   "src": "Google"
+  },
+  {
+   "text": "Friendly, helpful, accommodating",
+   "who": "John Youd",
+   "src": "Google"
+  }
+ ],
+ "reviewsSub": "From Google reviews.",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "What needs welding?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "2px",
+  "btnRadius": "2px",
+  "h1max": "96px",
+  "logoRadius": 2,
+  "headTrack": "0.02em",
+  "headExtra": "text-transform:uppercase;",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#121417",
+  "bg": "#FFFFFF",
+  "icon": "weldmask",
+  "fontsQuery": "family=Chakra+Petch:wght@600;700&family=Barlow:wght@400;500;700",
+  "headFont": "'Chakra Petch',system-ui,sans-serif",
+  "bodyFont": "Barlow,system-ui,sans-serif",
+  "surface": "#F2F3F5",
+  "ink": "#121417",
+  "muted": "#565C66",
+  "line": "#DADDE2",
+  "brand": "#1B1F26",
+  "brand2": "#0E1115",
+  "accent": "#FF6A13",
+  "onAccent": "#121417",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(14,17,21,.8)",
+  "footBg": "#0E1115",
+  "footInk": "#A3AAB5",
+  "footHead": "#3FB6FF",
+  "logoBg": "#FF6A13",
+  "logoFg": "#121417",
+  "layout": {
+   "nav": "split",
+   "hero": "diagonal",
+   "stats": "pills",
+   "services": "tiles",
+   "why": "split",
+   "gallery": "grid",
+   "reviews": "cards",
+   "hours": "grid",
+   "cta": "dark",
+   "footer": "simple",
+   "pagehead": "solid",
+   "decor": "none",
+   "btn": "shadow",
+   "order": "A",
+   "eyebrow": true
+  },
+  "hero": "diagonal"
+ }
+}

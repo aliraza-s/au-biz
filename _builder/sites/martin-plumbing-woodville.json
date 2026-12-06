@@ -1,0 +1,253 @@
+{
+ "ctaLabel": "Call a plumber",
+ "schemaType": "Plumber",
+ "formButton": "Send job details",
+ "formHead": "Plumbing job",
+ "reviewsHead": "What customers say about Greg",
+ "slug": "martin-plumbing-woodville",
+ "name": "Martin Plumbing",
+ "short": "Martin Plumbing",
+ "tag": "Plumber & gasfitter · Woodville SA",
+ "street": "23 Hughes Street South",
+ "suburb": "Woodville",
+ "state": "SA",
+ "postcode": "5011",
+ "phone": "0418 843 943",
+ "phoneIntl": "+61418843943",
+ "topline": "Plumber & gasfitter in Woodville, Adelaide · Call Greg 0418 843 943",
+ "addressLine": "23 Hughes Street South, Woodville SA 5011",
+ "area": "Woodville and Adelaide's western suburbs",
+ "areaShort": "Woodville & western suburbs",
+ "areaText": "Martin Plumbing is based on Hughes Street South in Woodville. Greg looks after homes and rental properties around Woodville and the western suburbs. Call 0418 843 943.",
+ "mapQuery": "23 Hughes Street South, Woodville SA 5011",
+ "seoTitle": "Plumber in Woodville SA",
+ "metaDesc": "Martin Plumbing, Woodville SA: honest local plumber and gasfitter. Blocked drains, leaking taps, hot water repairs and general plumbing. Call Greg on 0418 843 943.",
+ "ownerOrUs": "Greg",
+ "badge": [
+  "Woodville local",
+  "Plumbing & gas"
+ ],
+ "hero": {
+  "title": "Honest plumbing from Greg.",
+  "titleHtml": "Honest plumbing<br>from Greg.",
+  "lede": "Local plumber and gasfitter in Woodville. Blocked drains, leaking taps and hot water repairs, sorted promptly at a fair price.",
+  "trust": [
+   "Prompt call-outs",
+   "Fair, honest pricing",
+   "Plumbing & gas"
+  ]
+ },
+ "images": {
+  "hero": "1676210134188-4c05dd172f89",
+  "heroAlt": "Plumber working on pipes in a wall",
+  "about": "1676210134190-3f2c0d5cf58d",
+  "about2": "1620653713380-7a34b773fef8",
+  "aboutAlt": "Plumber fixing a water heater",
+  "gallery": [
+   "1676210133055-eab6ef033ce3",
+   "1542013936693-884638332954",
+   "1650551182991-b07558247564",
+   "1607472586893-edb57bdc0e39",
+   "1517646287270-a5a9ca602e5c",
+   "1676210134190-3f2c0d5cf58d"
+  ]
+ },
+ "servicesHead": "Plumbing & gas",
+ "servicesSub": "Everyday plumbing for homes and rentals around Woodville.",
+ "services": [
+  {
+   "id": "drains",
+   "title": "Blocked drains",
+   "img": "1650551182991-b07558247564",
+   "short": "Cleared at short notice.",
+   "long": "Blocked drains cleared, including at short notice. Greg can also tell you when a blockage is SA Water's responsibility.",
+   "points": [
+    "Blocked drains",
+    "Short notice",
+    "Units & houses"
+   ]
+  },
+  {
+   "id": "taps",
+   "title": "Leaking taps",
+   "img": "1542013936693-884638332954",
+   "short": "Drips fixed.",
+   "long": "Leaking tap repairs at an honest price.",
+   "points": [
+    "Tap repairs",
+    "Washers",
+    "Fair quotes"
+   ]
+  },
+  {
+   "id": "hotwater",
+   "title": "Hot water repairs",
+   "img": "1676210134190-3f2c0d5cf58d",
+   "short": "Get hot water back.",
+   "long": "Hot water service repairs that can save you the cost of a new unit.",
+   "points": [
+    "Repairs",
+    "Diagnosis",
+    "Advice"
+   ]
+  },
+  {
+   "id": "general",
+   "title": "Plumbing & gasfitting",
+   "img": "1676210133055-eab6ef033ce3",
+   "short": "General plumbing and gas.",
+   "long": "General plumbing and gasfitting for homes and rental properties.",
+   "points": [
+    "Plumbing",
+    "Gasfitting",
+    "Rentals"
+   ]
+  }
+ ],
+ "whyHead": "Why locals keep calling Greg",
+ "whyText": "Customers describe Greg as prompt, honest and friendly. Some have used him for over a decade, and trust him enough to leave a house key.",
+ "why": [
+  "Prompt in urgent situations",
+  "Honest, fair pricing",
+  "Trusted for over a decade",
+  "Friendly service"
+ ],
+ "galleryHead": "Plumbing work",
+ "gallerySub": "Drains, taps, hot water and pipework.",
+ "faq": [
+  [
+   "Where are you based?",
+   "23 Hughes Street South, Woodville SA."
+  ],
+  [
+   "Can you come at short notice?",
+   "Customers say Greg comes out quickly for urgent jobs like blocked drains. Call 0418 843 943."
+  ],
+  [
+   "Do you repair hot water systems?",
+   "Yes, hot water service repairs."
+  ],
+  [
+   "Do you do gas?",
+   "Yes, Martin Plumbing is a plumber and gasfitter."
+  ]
+ ],
+ "aboutHead": "About Martin Plumbing",
+ "aboutSub": "Greg, your local plumber in Woodville.",
+ "aboutParas": [
+  "Martin Plumbing is a plumbing and gasfitting business based in Woodville, in Adelaide's western suburbs.",
+  "Greg handles blocked drains, leaking taps, hot water repairs and general plumbing. Customers say he is prompt, honest and goes the extra step, and some have used him for over ten years.",
+  "Call Greg on 0418 843 943."
+ ],
+ "valuesHead": "How Greg works",
+ "values": [
+  [
+   "Prompt",
+   "Arrives quickly when it's urgent."
+  ],
+  [
+   "Honest",
+   "Fair quotes, no surprises."
+  ],
+  [
+   "Friendly",
+   "Easy to deal with."
+  ]
+ ],
+ "contactHead": "Call a plumber",
+ "contactSub": "Send Greg the job details and he'll get back to you. Or call 0418 843 943.",
+ "bandText": "Plumbing problem in Woodville?",
+ "footerBlurb": "Plumber and gasfitter in Woodville SA.",
+ "hours": [
+  [
+   "Jobs",
+   "Call or text 0418 843 943"
+  ],
+  [
+   "Location",
+   "Hughes St South, Woodville"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Greg goes well out of his way to provide prompt, helpful, honest service.",
+   "who": "Sharon B.",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Can't thank Greg enough for coming out at short notice to fix blocked drains in my unit.",
+   "who": "Andrew R.",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Greg, the plumber was so helpful, and saved us lots of money, in fixing our Hot Water Service",
+   "who": "Robyn B.",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "So glad I found him as a very friendly & helpful honest man, will definitely use Greg again.",
+   "who": "Joanie",
+   "src": "Yellow Pages"
+  }
+ ],
+ "reviewsSub": "From Yellow Pages reviews.",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "What's the problem?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "12px",
+  "btnRadius": "12px",
+  "h1max": "90px",
+  "logoRadius": 12,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#F6FAFD",
+  "bg": "#FFFFFF",
+  "icon": "drain",
+  "fontsQuery": "family=Outfit:wght@600;700&family=Nunito+Sans:wght@400;600;700",
+  "headFont": "Outfit,system-ui,sans-serif",
+  "bodyFont": "'Nunito Sans',system-ui,sans-serif",
+  "surface": "#EAF4FB",
+  "ink": "#0C2236",
+  "muted": "#4A6178",
+  "line": "#D2E3F0",
+  "brand": "#0B6FB8",
+  "brand2": "#08508A",
+  "accent": "#9BD13B",
+  "onAccent": "#0C2236",
+  "headerInk": "#08508A",
+  "overlay": "rgba(8,34,58,.74)",
+  "footBg": "#082238",
+  "footInk": "#A6C0D6",
+  "footHead": "#9BD13B",
+  "logoBg": "#0B6FB8",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "stripe",
+   "hero": "stack",
+   "stats": "pills",
+   "services": "alt",
+   "why": "splitR",
+   "gallery": "grid",
+   "reviews": "cards",
+   "hours": "mapbg",
+   "cta": "band",
+   "footer": "grid",
+   "pagehead": "solid",
+   "decor": "dots",
+   "btn": "arrow",
+   "order": "F",
+   "eyebrow": false
+  },
+  "hero": "stack"
+ }
+}
