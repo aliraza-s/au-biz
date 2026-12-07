@@ -1,0 +1,231 @@
+{
+ "ctaLabel": "Get a moving quote",
+ "schemaType": "MovingCompany",
+ "formButton": "Send moving details",
+ "formHead": "Moving quote",
+ "reviewsHead": "Reviews",
+ "slug": "mervs-removals-kyabram",
+ "name": "Merv's Removal Service",
+ "short": "Merv's Removals",
+ "tag": "Removalist · Kyabram VIC",
+ "street": "3 Station Street",
+ "suburb": "Kyabram",
+ "state": "VIC",
+ "postcode": "3620",
+ "phone": "0418 356 629",
+ "phoneIntl": "+61418356629",
+ "topline": "Furniture removals from Kyabram · 3 Station Street · Call 0418 356 629",
+ "addressLine": "3 Station Street, Kyabram VIC 3620",
+ "area": "Kyabram and the Goulburn Valley",
+ "areaShort": "Kyabram",
+ "areaText": "Merv's Removal Service is based on Station Street in Kyabram. Call 0418 356 629 to talk about your move.",
+ "mapQuery": "3 Station Street, Kyabram VIC 3620",
+ "seoTitle": "Removalist in Kyabram VIC",
+ "metaDesc": "Merv's Removal Service, 3 Station Street Kyabram VIC: furniture removals and moving. Call 0418 356 629 for a quote.",
+ "ownerOrUs": "us",
+ "badge": [
+  "Kyabram local",
+  "Furniture removals"
+ ],
+ "hero": {
+  "title": "Moving house? Call Merv's.",
+  "titleHtml": "Moving house?<br>Call Merv's.",
+  "lede": "Local furniture removals from Kyabram. Tell us what's moving and where, and we'll give you a quote.",
+  "trust": [
+   "Kyabram based",
+   "Furniture removals",
+   "Local moves"
+  ]
+ },
+ "images": {
+  "hero": "1783473007464-1dbf2ff30dec",
+  "heroAlt": "Removal truck and a mover carrying furniture",
+  "about": "1620455800201-7f00aeef12ed",
+  "about2": "1580674285054-bed31e145f59",
+  "aboutAlt": "Boxes being loaded into a van",
+  "gallery": [
+   "1758523670991-ee93bc48d81d",
+   "1769972557854-7eae6f95585b",
+   "1694113372786-2553caec0c76",
+   "1758523671893-0ba21cf4260f",
+   "1566576721346-d4a3b4eaeb55",
+   "1786396798391-8c3f330cf3a8"
+  ]
+ },
+ "servicesHead": "Removal services",
+ "servicesSub": "Furniture removals from Kyabram.",
+ "services": [
+  {
+   "id": "house",
+   "title": "House moves",
+   "img": "1758523670991-ee93bc48d81d",
+   "short": "Home to home.",
+   "long": "Moving the contents of your home to your new place.",
+   "points": [
+    "Furniture",
+    "Boxes",
+    "Whole homes"
+   ]
+  },
+  {
+   "id": "furniture",
+   "title": "Furniture removals",
+   "img": "1769972557854-7eae6f95585b",
+   "short": "Big items moved.",
+   "long": "Furniture removals for the heavy and awkward pieces.",
+   "points": [
+    "Beds & mattresses",
+    "Lounges",
+    "Whitegoods"
+   ]
+  },
+  {
+   "id": "local",
+   "title": "Local moves",
+   "img": "1783473007464-1dbf2ff30dec",
+   "short": "Around Kyabram.",
+   "long": "Moves around Kyabram and nearby towns.",
+   "points": [
+    "Kyabram",
+    "Nearby towns",
+    "Call to check"
+   ]
+  },
+  {
+   "id": "loading",
+   "title": "Loading & unloading",
+   "img": "1620455800201-7f00aeef12ed",
+   "short": "Loaded with care.",
+   "long": "Loading and unloading your belongings with care.",
+   "points": [
+    "Careful loading",
+    "Unloading",
+    "Boxes & furniture"
+   ]
+  }
+ ],
+ "whyHead": "Why use a local removalist",
+ "whyText": "Merv's Removal Service is based right in Kyabram on Station Street. Call to talk through your move.",
+ "why": [
+  "Based in Kyabram",
+  "Furniture removals",
+  "Easy to reach by phone",
+  "Quotes on request"
+ ],
+ "galleryHead": "Moving day",
+ "gallerySub": "Furniture, boxes and trucks.",
+ "faq": [
+  [
+   "Where are you based?",
+   "3 Station Street, Kyabram VIC 3620."
+  ],
+  [
+   "How do I get a quote?",
+   "Call 0418 356 629, or send the form with your moving details."
+  ],
+  [
+   "Do you move furniture?",
+   "Yes, Merv's Removal Service does furniture removals."
+  ]
+ ],
+ "aboutHead": "About Merv's Removal Service",
+ "aboutSub": "Furniture removalist in Kyabram.",
+ "aboutParas": [
+  "Merv's Removal Service is a furniture removals business based at 3 Station Street, Kyabram VIC.",
+  "Call 0418 356 629 to talk about your move and get a quote."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Local",
+   "Kyabram based."
+  ],
+  [
+   "Careful",
+   "Your things handled with care."
+  ],
+  [
+   "Simple",
+   "One call to get a quote."
+  ]
+ ],
+ "contactHead": "Get a moving quote",
+ "contactSub": "Tell us what's moving, from where and to where. Or call 0418 356 629.",
+ "bandText": "Moving soon?",
+ "footerBlurb": "Furniture removalist in Kyabram VIC.",
+ "hours": [
+  [
+   "Quotes",
+   "Call 0418 356 629"
+  ],
+  [
+   "Location",
+   "3 Station Street, Kyabram"
+  ]
+ ],
+ "reviews": [],
+ "reviewsSub": "",
+ "formExtra": [
+  [
+   "Moving from",
+   "from"
+  ],
+  [
+   "Moving to",
+   "to"
+  ],
+  [
+   "Moving date",
+   "date"
+  ]
+ ],
+ "theme": {
+  "radius": "16px",
+  "btnRadius": "999px",
+  "h1max": "84px",
+  "logoRadius": 16,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "400",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "icon": "truck",
+  "fontsQuery": "family=Alfa+Slab+One&family=Nunito+Sans:wght@400;600;800",
+  "headFont": "'Alfa Slab One',Georgia,serif",
+  "bodyFont": "'Nunito Sans',system-ui,sans-serif",
+  "bg": "#FFFBF5",
+  "surface": "#FDF0E1",
+  "ink": "#231A12",
+  "muted": "#62564B",
+  "line": "#F0DFC9",
+  "brand": "#C2410C",
+  "brand2": "#7C2D12",
+  "accent": "#FACC15",
+  "onAccent": "#231A12",
+  "headerInk": "#7C2D12",
+  "overlay": "rgba(50,22,8,.68)",
+  "footBg": "#2B1A10",
+  "footInk": "#D7C3AE",
+  "footHead": "#FACC15",
+  "logoBg": "#C2410C",
+  "logoFg": "#FFF4D6",
+  "layout": {
+   "nav": "stripe",
+   "hero": "arch",
+   "stats": "pills",
+   "services": "cards",
+   "why": "band",
+   "gallery": "strip",
+   "reviews": "cards",
+   "hours": "mapbg",
+   "cta": "card",
+   "footer": "grid",
+   "pagehead": "image",
+   "decor": "none",
+   "btn": "shadow",
+   "order": "A",
+   "eyebrow": false
+  },
+  "hero": "arch"
+ }
+}

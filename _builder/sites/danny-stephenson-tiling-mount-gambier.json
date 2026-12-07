@@ -1,0 +1,261 @@
+{
+ "ctaLabel": "Get a tiling quote",
+ "schemaType": "HomeAndConstructionBusiness",
+ "formButton": "Send quote request",
+ "formHead": "Tiling quote",
+ "reviewsHead": "Reviews",
+ "slug": "danny-stephenson-tiling-mount-gambier",
+ "name": "Danny Stephenson Tiling",
+ "short": "Danny Stephenson Tiling",
+ "tag": "Wall & floor tiler · Mount Gambier SA",
+ "street": "",
+ "suburb": "Mount Gambier",
+ "state": "SA",
+ "postcode": "5290",
+ "phone": "0417 843 036",
+ "phoneIntl": "+61417843036",
+ "topline": "Wall & floor tiling in Mount Gambier · New homes, renovations & commercial · Call Danny 0417 843 036",
+ "addressLine": "Mount Gambier SA 5290",
+ "area": "Mount Gambier and surrounds",
+ "areaShort": "Mount Gambier",
+ "areaText": "Danny Stephenson Tiling works across Mount Gambier East and West and around 20 km of town. Call Danny on 0417 843 036.",
+ "mapQuery": "Mount Gambier SA 5290",
+ "seoTitle": "Tiler in Mount Gambier SA",
+ "metaDesc": "Danny Stephenson Tiling, Mount Gambier SA: floor and wall tiling for new homes, renovations and commercial jobs, marble and porcelain, insurance work. Call 0417 843 036.",
+ "ownerOrUs": "Danny",
+ "badge": [
+  "Mount Gambier local",
+  "Walls & floors"
+ ],
+ "facebook": "https://www.facebook.com/p/Danny-Stephenson-Tiling-100054276351090/",
+ "hero": {
+  "title": "Floors and walls, tiled true.",
+  "titleHtml": "Floors and walls,<br>tiled true.",
+  "lede": "Wall and floor tiling for new homes, renovations and commercial jobs around Mount Gambier, including large floors, marble and porcelain.",
+  "trust": [
+   "New homes & renos",
+   "Marble & porcelain",
+   "Insurance work"
+  ]
+ },
+ "images": {
+  "hero": "1600328604921-300918f36018",
+  "heroAlt": "Freshly laid floor tiles",
+  "about": "1580398562556-d33329a0f29b",
+  "about2": "1781445781804-dff17e05bd53",
+  "aboutAlt": "White and grey ceramic tiles",
+  "gallery": [
+   "1534503442463-e0ddba45cf4c",
+   "1523350165414-082d792c4bcc",
+   "1620626011761-996317b8d101",
+   "1706629503571-c165023a7792",
+   "1782765251734-d9996623016e",
+   "1784288195989-056788fdae4c"
+  ]
+ },
+ "servicesHead": "Tiling services",
+ "servicesSub": "Floor and wall tiling around Mount Gambier.",
+ "services": [
+  {
+   "id": "floors",
+   "title": "Floor tiling",
+   "img": "1534503442463-e0ddba45cf4c",
+   "short": "Floors laid flat and true.",
+   "long": "Floor tiling for homes and businesses, including large floor installations.",
+   "points": [
+    "Large floors",
+    "Living areas",
+    "Kitchens"
+   ]
+  },
+  {
+   "id": "walls",
+   "title": "Wall tiling",
+   "img": "1781445781804-dff17e05bd53",
+   "short": "Splashbacks to full walls.",
+   "long": "Wall tiling for bathrooms, kitchens and laundries.",
+   "points": [
+    "Bathrooms",
+    "Splashbacks",
+    "Laundries"
+   ]
+  },
+  {
+   "id": "newhomes",
+   "title": "New homes & renovations",
+   "img": "1620626011761-996317b8d101",
+   "short": "New builds and renos.",
+   "long": "Tiling for new homes and renovations around Mount Gambier.",
+   "points": [
+    "New builds",
+    "Bathroom renos",
+    "Kitchen renos"
+   ]
+  },
+  {
+   "id": "stone",
+   "title": "Marble & porcelain",
+   "img": "1706629503571-c165023a7792",
+   "short": "Premium materials.",
+   "long": "Laying marble and porcelain tiles with care.",
+   "points": [
+    "Marble",
+    "Porcelain",
+    "Feature areas"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Commercial tiling",
+   "img": "1600328604921-300918f36018",
+   "short": "Shops and workplaces.",
+   "long": "Commercial tiling jobs around Mount Gambier.",
+   "points": [
+    "Shops",
+    "Offices",
+    "Large areas"
+   ]
+  },
+  {
+   "id": "insurance",
+   "title": "Insurance work",
+   "img": "1580398562556-d33329a0f29b",
+   "short": "Insurance claim repairs.",
+   "long": "Tiling for insurance claims, to put damaged floors and walls back as they were.",
+   "points": [
+    "Claim repairs",
+    "Floors",
+    "Walls"
+   ]
+  }
+ ],
+ "whyHead": "Why Mount Gambier calls Danny",
+ "whyText": "One local tiler for floors and walls, from new homes and renovations to commercial jobs, large floors, marble and porcelain, and insurance work.",
+ "why": [
+  "Floors and walls",
+  "New homes, renos & commercial",
+  "Marble & porcelain",
+  "Mount Gambier East & West"
+ ],
+ "galleryHead": "Tile ideas",
+ "gallerySub": "Floors, walls, bathrooms and feature tiles.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Mount Gambier East and West, within about 20 km of town."
+  ],
+  [
+   "Do you do commercial jobs?",
+   "Yes, as well as new homes and renovations."
+  ],
+  [
+   "Do you lay marble and porcelain?",
+   "Yes."
+  ],
+  [
+   "Do you do insurance work?",
+   "Yes, Danny takes on insurance claim tiling."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text Danny on 0417 843 036, or send the form."
+  ]
+ ],
+ "aboutHead": "About Danny Stephenson Tiling",
+ "aboutSub": "Wall and floor tiler in Mount Gambier.",
+ "aboutParas": [
+  "Danny Stephenson Tiling is a wall and floor tiling business in Mount Gambier, South Australia.",
+  "Danny tiles floors and walls for new homes, renovations and commercial jobs, including large floor installations, marble and porcelain, and insurance work.",
+  "Call or text Danny on 0417 843 036 for a quote."
+ ],
+ "valuesHead": "How Danny works",
+ "values": [
+  [
+   "Precise",
+   "Straight lines, even grout."
+  ],
+  [
+   "Versatile",
+   "Floors, walls, marble, porcelain."
+  ],
+  [
+   "Local",
+   "Mount Gambier based."
+  ]
+ ],
+ "contactHead": "Get a tiling quote",
+ "contactSub": "Tell Danny about your job and he'll get back to you. Or call 0417 843 036.",
+ "bandText": "Planning a tiling job?",
+ "footerBlurb": "Wall and floor tiler in Mount Gambier SA.",
+ "hours": [
+  [
+   "Quotes",
+   "Call or text 0417 843 036"
+  ],
+  [
+   "Office",
+   "(08) 8725 1969"
+  ]
+ ],
+ "reviews": [],
+ "reviewsSub": "",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "What needs tiling?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "4px",
+  "btnRadius": "4px",
+  "h1max": "84px",
+  "logoRadius": 4,
+  "headTrack": "-.02em",
+  "headExtra": "",
+  "headWeight": "800",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "icon": "grid",
+  "fontsQuery": "family=Syne:wght@600;800&family=Inter:wght@400;500;600",
+  "headFont": "'Syne',system-ui,sans-serif",
+  "bodyFont": "'Inter',system-ui,sans-serif",
+  "bg": "#FFFFFF",
+  "surface": "#F4F6F6",
+  "ink": "#16201F",
+  "muted": "#56625F",
+  "line": "#DDE4E2",
+  "brand": "#B5562F",
+  "brand2": "#7E3519",
+  "accent": "#2A7F7A",
+  "onAccent": "#FFFFFF",
+  "headerInk": "#16201F",
+  "overlay": "rgba(22,32,31,.7)",
+  "footBg": "#16201F",
+  "footInk": "#AEBDBA",
+  "footHead": "#E58E66",
+  "logoBg": "#16201F",
+  "logoFg": "#E58E66",
+  "layout": {
+   "nav": "bar",
+   "hero": "stack",
+   "stats": "ticker",
+   "services": "bento",
+   "why": "stackimg",
+   "gallery": "grid",
+   "reviews": "cards",
+   "hours": "cards",
+   "cta": "band",
+   "footer": "bold",
+   "pagehead": "light",
+   "decor": "grid",
+   "btn": "arrow",
+   "order": "F",
+   "eyebrow": true
+  },
+  "hero": "stack"
+ }
+}

@@ -1,0 +1,252 @@
+{
+ "ctaLabel": "Get a fencing quote",
+ "schemaType": "HomeAndConstructionBusiness",
+ "formButton": "Send quote request",
+ "formHead": "Fencing quote",
+ "reviewsHead": "What Bathurst customers say",
+ "slug": "littles-fencing-bathurst",
+ "name": "Little's Fencing Bathurst",
+ "short": "Little's Fencing",
+ "tag": "Fencing contractor · Bathurst NSW",
+ "street": "",
+ "suburb": "Gowan",
+ "state": "NSW",
+ "postcode": "2795",
+ "phone": "0414 067 598",
+ "phoneIntl": "+61414067598",
+ "topline": "Fencing contractor serving Bathurst & West Bathurst · Call Mark 0414 067 598",
+ "addressLine": "Gowan (Bathurst) NSW 2795",
+ "area": "Bathurst and West Bathurst",
+ "areaShort": "Bathurst",
+ "areaText": "Little's Fencing is a Bathurst fencing contractor serving Bathurst and West Bathurst, for homes and commercial jobs. Call Mark on 0414 067 598.",
+ "mapQuery": "Bathurst NSW 2795",
+ "seoTitle": "Fencing Contractor in Bathurst NSW",
+ "metaDesc": "Little's Fencing Bathurst: fencing contractor for homes and businesses in Bathurst and West Bathurst NSW. Call Mark on 0414 067 598 for a quote.",
+ "ownerOrUs": "Mark",
+ "badge": [
+  "Bathurst local",
+  "Homes & commercial"
+ ],
+ "facebook": "https://www.facebook.com/p/Littles-Fencing-bathurst-100054256880765/",
+ "hero": {
+  "title": "Fences built right in Bathurst.",
+  "titleHtml": "Fences built right<br>in Bathurst.",
+  "lede": "Little's Fencing builds fences for Bathurst homes and businesses. Customers say Mark is fair on price, reliable and gets the job done quickly.",
+  "trust": [
+   "Fair prices",
+   "Reliable",
+   "Quick turnaround"
+  ]
+ },
+ "images": {
+  "hero": "1769831190663-95fe8454d8c9",
+  "heroAlt": "Wooden fence with a gate on a sunny day",
+  "about": "1604015641586-6fa03629f976",
+  "about2": "1586574208875-cd77c2bfb851",
+  "aboutAlt": "New timber fence",
+  "gallery": [
+   "1583805978118-ba9a81ac1399",
+   "1537407034356-b8f5f1ac2aa8",
+   "1645791498650-2509fad63992",
+   "1508263073532-98ed924de82d",
+   "1783002933106-273634f7b33e",
+   "1761185259302-88d5175c9d42"
+  ]
+ },
+ "servicesHead": "Fencing services",
+ "servicesSub": "Fencing for homes and businesses around Bathurst.",
+ "services": [
+  {
+   "id": "residential",
+   "title": "Residential fencing",
+   "img": "1604015641586-6fa03629f976",
+   "short": "Fences for Bathurst homes.",
+   "long": "New fences for houses around Bathurst and West Bathurst, built to look good and last.",
+   "points": [
+    "Boundary fences",
+    "Front fences",
+    "Backyards"
+   ]
+  },
+  {
+   "id": "gates",
+   "title": "Gates",
+   "img": "1769831190663-95fe8454d8c9",
+   "short": "Gates to match your fence.",
+   "long": "Gates fitted as part of your fencing job so everything lines up and works properly.",
+   "points": [
+    "Pedestrian gates",
+    "Driveway gates",
+    "Matched to the fence"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Commercial fencing",
+   "img": "1508263073532-98ed924de82d",
+   "short": "Fencing for businesses.",
+   "long": "Little's Fencing also takes on commercial fencing work around Bathurst.",
+   "points": [
+    "Business premises",
+    "Yards",
+    "Boundaries"
+   ]
+  },
+  {
+   "id": "rural",
+   "title": "Fence replacement",
+   "img": "1645791498650-2509fad63992",
+   "short": "Old fence? Replace it.",
+   "long": "Swap a tired or damaged fence for a new one. Call Mark to talk through the job.",
+   "points": [
+    "Old fences out",
+    "New fences in",
+    "Neat finish"
+   ]
+  }
+ ],
+ "whyHead": "Why Bathurst calls Mark",
+ "whyText": "Customers say the same things: Mark is fair with his price, reliable, quick and the fences look great.",
+ "why": [
+  "5.0★ from 3 Yellow Pages reviews",
+  "Fair, upfront pricing",
+  "Fast, efficient work",
+  "Bathurst local"
+ ],
+ "galleryHead": "Fencing work",
+ "gallerySub": "Timber, metal and rural fences.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Bathurst and West Bathurst NSW."
+  ],
+  [
+   "Do you do commercial jobs?",
+   "Yes, Little's Fencing does commercial work as well as homes."
+  ],
+  [
+   "Do you fit gates?",
+   "Yes, call Mark to talk about gates with your fence."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text Mark on 0414 067 598, or send the form."
+  ]
+ ],
+ "aboutHead": "About Little's Fencing",
+ "aboutSub": "Bathurst fencing contractor.",
+ "aboutParas": [
+  "Little's Fencing is a fencing contractor based in Gowan, near Bathurst NSW, serving Bathurst and West Bathurst.",
+  "Mark builds fences for homes and businesses. Customers describe him as reliable, quick and fair with his price, and say the finished fences look great.",
+  "Call or text Mark on 0414 067 598 for a quote."
+ ],
+ "valuesHead": "How Mark works",
+ "values": [
+  [
+   "Fair",
+   "Fair with the price."
+  ],
+  [
+   "Reliable",
+   "Turns up and gets it done."
+  ],
+  [
+   "Quick",
+   "Jobs finished in no time."
+  ]
+ ],
+ "contactHead": "Get a fencing quote",
+ "contactSub": "Tell Mark about your fence and he'll get back to you. Or call 0414 067 598.",
+ "bandText": "Need a new fence?",
+ "footerBlurb": "Fencing contractor in Bathurst NSW.",
+ "hours": [
+  [
+   "Quotes",
+   "Call or text 0414 067 598"
+  ],
+  [
+   "Area",
+   "Bathurst & West Bathurst"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Mark was fair with the price, reliable and the fence looks great.",
+   "who": "Ben",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Work was completed well and would recommend his business to anyone.",
+   "who": "Helena R.",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Very quick, efficient, professional and does a wonderful job! Mark completed the job in no time at all.",
+   "who": "Ellie I.",
+   "src": "Yellow Pages"
+  }
+ ],
+ "reviewsSub": "From Yellow Pages reviews.",
+ "rating": 5.0,
+ "reviewCount": 3,
+ "ratingSource": "Yellow Pages",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "Fence length / type",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "10px",
+  "btnRadius": "8px",
+  "h1max": "84px",
+  "logoRadius": 12,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "icon": "picket",
+  "fontsQuery": "family=Roboto+Slab:wght@600;800&family=Karla:wght@400;500;700",
+  "headFont": "'Roboto Slab',Georgia,serif",
+  "bodyFont": "'Karla',system-ui,sans-serif",
+  "bg": "#FAF8F4",
+  "surface": "#F1ECE3",
+  "ink": "#22201C",
+  "muted": "#5D574D",
+  "line": "#E2DACB",
+  "brand": "#3C4A3E",
+  "brand2": "#263127",
+  "accent": "#D98E04",
+  "onAccent": "#1B1A16",
+  "headerInk": "#263127",
+  "overlay": "rgba(28,34,29,.72)",
+  "footBg": "#1E2720",
+  "footInk": "#B9C2B6",
+  "footHead": "#F2B544",
+  "logoBg": "#3C4A3E",
+  "logoFg": "#F2B544",
+  "layout": {
+   "nav": "split",
+   "hero": "card",
+   "stats": "strip",
+   "services": "alt",
+   "why": "splitR",
+   "gallery": "strip",
+   "reviews": "slider",
+   "hours": "mapbg",
+   "cta": "dark",
+   "footer": "simple",
+   "pagehead": "light",
+   "decor": "lines",
+   "btn": "arrow",
+   "order": "B",
+   "eyebrow": true
+  },
+  "hero": "card"
+ }
+}
