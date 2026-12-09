@@ -1,0 +1,264 @@
+{
+ "schemaType": "LocalBusiness",
+ "formButton": "Send quote request",
+ "street": "",
+ "reviewsSub": "From Google reviews.",
+ "slug": "south-coast-trees-habitat-ulladulla",
+ "name": "South Coast Trees & Habitat",
+ "short": "South Coast Trees",
+ "tag": "Tree services · Ulladulla & Milton NSW",
+ "ctaLabel": "Get a tree quote",
+ "formHead": "Tree job quote",
+ "reviewsHead": "What south coast customers say about Sam",
+ "suburb": "Little Forest",
+ "state": "NSW",
+ "postcode": "2538",
+ "phone": "0497 672 728",
+ "topline": "Tree removal & pruning on the NSW south coast · Call Sam 0497 672 728",
+ "addressLine": "Little Forest (Milton) NSW 2538",
+ "area": "Milton, Ulladulla and the NSW south coast",
+ "areaShort": "Ulladulla",
+ "areaText": "South Coast Trees & Habitat is Sam's tree business near Milton, doing tree removal, lopping, stump work and habitat hollows. Call Sam on 0497 672 728.",
+ "mapQuery": "Little Forest NSW 2538",
+ "seoTitle": "Tree Removal & Pruning near Ulladulla NSW",
+ "metaDesc": "South Coast Trees & Habitat: Sam removes and prunes trees, grinds stumps and creates habitat hollows around Milton and Ulladulla. 5.0★ on Google. Call 0497 672 728.",
+ "ownerOrUs": "Sam",
+ "badge": [
+  "5.0★ on Google",
+  "Eco-minded tree care"
+ ],
+ "hero": {
+  "title": "Tree work that respects the bush.",
+  "titleHtml": "Tree work that<br>respects the bush.",
+  "lede": "Sam removes, prunes and lops trees around Milton and Ulladulla, climbing and lowering branches by rope so your garden and the surrounding plants stay untouched.",
+  "trust": [
+   "Rope-lowered branches",
+   "Gardens left untouched",
+   "Habitat hollows"
+  ]
+ },
+ "images": {
+  "hero": "1765064520296-1e56ebb82e17",
+  "heroAlt": "Arborist pruning a large tree",
+  "about": "1644308852777-c129f2182388",
+  "about2": "1631300313270-227604e71ea5",
+  "aboutAlt": "Arborist on a rope in a tree",
+  "gallery": [
+   "1754321871548-61bdbc6f1506",
+   "1757425053242-82c49a4256d0",
+   "1721486168037-aab8e6095f67",
+   "1474742509976-ddec6b387356",
+   "1636706529713-7cceb3d46365",
+   "1690777056106-bf26e55b67ce"
+  ]
+ },
+ "servicesHead": "Tree services",
+ "servicesSub": "Careful tree work on the NSW south coast.",
+ "services": [
+  {
+   "id": "removal",
+   "title": "Tree removal",
+   "img": "1474742509976-ddec6b387356",
+   "short": "Large and difficult trees.",
+   "long": "Sam takes down trees, including very large ones on sloping blocks, climbing and lowering branches by rope so nothing underneath gets damaged.",
+   "points": [
+    "Large trees",
+    "Sloping blocks",
+    "Rope lowering"
+   ]
+  },
+  {
+   "id": "pruning",
+   "title": "Pruning & lopping",
+   "img": "1754321871548-61bdbc6f1506",
+   "short": "Trees trimmed, not just cut.",
+   "long": "Tree lopping and pruning with a knowledgeable, careful approach to the tree and the garden around it.",
+   "points": [
+    "Lopping",
+    "Pruning",
+    "Careful work"
+   ]
+  },
+  {
+   "id": "stumps",
+   "title": "Stump removal",
+   "img": "1636706529713-7cceb3d46365",
+   "short": "Stumps ground out or removed.",
+   "long": "Stumps ground out or removed, even close to the house, while saving the plants around them.",
+   "points": [
+    "Stump grinding",
+    "Close to the house",
+    "Plants saved"
+   ]
+  },
+  {
+   "id": "storm",
+   "title": "Fallen & hung-up trees",
+   "img": "1721486168037-aab8e6095f67",
+   "short": "After strong winds.",
+   "long": "Trees blown over or hung up in other trees after strong winds, dealt with safely.",
+   "points": [
+    "Blown-over trees",
+    "Hung-up branches",
+    "Dangerous trees"
+   ]
+  },
+  {
+   "id": "habitat",
+   "title": "Habitat hollows",
+   "img": "1690777056106-bf26e55b67ce",
+   "short": "Homes for native wildlife.",
+   "long": "Sam creates habitat hollows in trees for native animals and birds, keeping the ecosystem healthy.",
+   "points": [
+    "Native birds",
+    "Native animals",
+    "Healthy ecosystem"
+   ]
+  }
+ ],
+ "whyHead": "Why the south coast calls Sam",
+ "whyText": "Customers say Sam is skilled, knowledgeable, passionate about doing a great job and well priced.",
+ "why": [
+  "5.0★ from 8 Google reviews",
+  "Eco-friendly approach",
+  "On time & communicative",
+  "Well priced"
+ ],
+ "galleryHead": "Tree work",
+ "gallerySub": "Removals, pruning and clean-ups.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Milton, Ulladulla and the NSW south coast."
+  ],
+  [
+   "Will my garden get damaged?",
+   "Sam climbs the tree and lowers branches by rope. Customers say not one fruit tree or vegie plant got touched."
+  ],
+  [
+   "Do you remove stumps?",
+   "Yes, stumps can be ground out or removed."
+  ],
+  [
+   "What are habitat hollows?",
+   "Hollows made in trees as homes for native animals and birds."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text Sam on 0497 672 728, or send the form."
+  ]
+ ],
+ "aboutHead": "About South Coast Trees & Habitat",
+ "aboutSub": "Sam's tree business near Milton.",
+ "aboutParas": [
+  "South Coast Trees & Habitat is Sam's tree business, based in Little Forest near Milton on the NSW south coast.",
+  "Sam is skilled and knowledgeable in tree removal and tree lopping, and takes a whole-of-garden approach, removing trees while keeping the ecosystem around them healthy. He also creates habitat hollows for native animals and birds.",
+  "Call or text Sam on 0497 672 728 for a quote."
+ ],
+ "valuesHead": "How Sam works",
+ "values": [
+  [
+   "Careful",
+   "Nothing underneath gets touched."
+  ],
+  [
+   "Safe",
+   "Professional, safe and on time."
+  ],
+  [
+   "Eco-minded",
+   "Habitat kept, wildlife looked after."
+  ]
+ ],
+ "contactHead": "Get a tree quote",
+ "contactSub": "Tell Sam about your trees and he'll get back to you. Or call 0497 672 728.",
+ "bandText": "Tree causing trouble?",
+ "footerBlurb": "Tree removal, pruning and habitat work on the NSW south coast.",
+ "hours": [
+  [
+   "Quotes",
+   "Call or text Sam 0497 672 728"
+  ],
+  [
+   "Area",
+   "Milton, Ulladulla & south coast"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "We had the team come to take down three trees, two were very large. Because of the difficult slope on the block and vegetable gardens and new fruit trees underneath the job was difficult. Not one fruit tree or vege plant got touched as they climb the tree they are cutting and lower cut branches down by rope."
+  },
+  {
+   "text": "Sam did a fantastic job for us. He removed trees and ground out/removed stumps that were too close to the house whilst managing to save surrounding vegetation at the same time. Well priced, very knowledgeable, on time and eco friendly."
+  },
+  {
+   "text": "Sam is very skilled and knowledgeable in tree removal and tree lopping and passionate about doing a great job. Very efficient, a pleasure to deal with, and priced right."
+  },
+  {
+   "text": "Sam has done several jobs for us, dropping a large dangerous tree, dealing with several trees that had been blown over in heavy winds and creating habitat hollows for native animals and birds. Very professional, safe, on time, communicative and friendly."
+  }
+ ],
+ "rating": 5.0,
+ "reviewCount": 8,
+ "ratingSource": "Google",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "Trees / job",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "22px",
+  "btnRadius": "14px",
+  "h1max": "86px",
+  "logoRadius": 999,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#F3F1E8",
+  "icon": "owl",
+  "fontsQuery": "family=Zilla+Slab:wght@600;700&family=Rubik:wght@400;500;600",
+  "headFont": "'Zilla Slab',Georgia,serif",
+  "bodyFont": "'Rubik',system-ui,sans-serif",
+  "bg": "#F3F1E8",
+  "surface": "#E5E6D6",
+  "ink": "#1C2419",
+  "muted": "#55604F",
+  "line": "#D4D7C2",
+  "brand": "#2D4A2B",
+  "brand2": "#1E331D",
+  "accent": "#E07A2F",
+  "onAccent": "#FFFFFF",
+  "headerInk": "#1E331D",
+  "overlay": "rgba(20,34,19,.70)",
+  "footBg": "#17261A",
+  "footInk": "#B5C1AE",
+  "footHead": "#F0A465",
+  "logoBg": "#2D4A2B",
+  "logoFg": "#F0A465",
+  "layout": {
+   "nav": "split",
+   "hero": "overlay",
+   "stats": "ticker",
+   "services": "alt",
+   "why": "splitR",
+   "gallery": "strip",
+   "reviews": "slider",
+   "hours": "cards",
+   "cta": "card",
+   "footer": "bold",
+   "pagehead": "image",
+   "decor": "lines",
+   "btn": "shadow",
+   "order": "F",
+   "eyebrow": true
+  },
+  "hero": "overlay"
+ },
+ "phoneIntl": "+61497672728"
+}

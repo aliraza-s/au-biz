@@ -1,0 +1,237 @@
+{
+ "schemaType": "HomeAndConstructionBusiness",
+ "formButton": "Send quote request",
+ "street": "",
+ "reviewsSub": "From Google reviews.",
+ "slug": "healy-property-maintenance-margaret-river",
+ "name": "Healy Property Maintenance",
+ "short": "Healy Property",
+ "tag": "Carpentry & maintenance · Margaret River WA",
+ "ctaLabel": "Get a quote",
+ "formHead": "Job quote",
+ "reviewsHead": "What customers say about Jon",
+ "suburb": "Margaret River",
+ "state": "WA",
+ "postcode": "6285",
+ "phone": "0408 943 086",
+ "topline": "Carpentry, cabinet fitting & property maintenance in Margaret River · 0408 943 086",
+ "addressLine": "Margaret River WA 6285",
+ "area": "Margaret River and surrounds",
+ "areaShort": "Margaret River",
+ "areaText": "Healy Property Maintenance is a local Margaret River business offering carpentry, cabinet fitting and property maintenance. Call 0408 943 086.",
+ "mapQuery": "Margaret River WA 6285",
+ "seoTitle": "Carpentry & Property Maintenance in Margaret River WA",
+ "metaDesc": "Healy Property Maintenance: carpentry, cabinet fitting, decks and property maintenance in Margaret River WA. Call 0408 943 086.",
+ "facebook": "https://www.facebook.com/Healypropertymaintenance/",
+ "ownerOrUs": "Jon",
+ "badge": [
+  "Margaret River local",
+  "Carpentry & cabinets"
+ ],
+ "hero": {
+  "title": "Carpentry and upkeep for Margaret River homes.",
+  "titleHtml": "Carpentry & upkeep<br>for Margaret River homes.",
+  "lede": "Healy Property Maintenance is a local Margaret River business doing carpentry, cabinet fitting and property maintenance, from deck work to the small jobs around the house.",
+  "trust": [
+   "Local business",
+   "Carpentry & cabinets",
+   "Accommodating"
+  ]
+ },
+ "images": {
+  "hero": "1773430273188-bd58cb3aaabf",
+  "heroAlt": "Timber deck being built beside a house",
+  "about": "1631396326838-de37e5f8bcbc",
+  "about2": "1544164560-adac3045edb2",
+  "aboutAlt": "Carpenter working with timber",
+  "gallery": [
+   "1773430272778-28c224216811",
+   "1600489000022-c2086d79f9d4",
+   "1771371282665-545256b20dca",
+   "1773430273016-630960da6aa7",
+   "1622372738946-62e02505feb3",
+   "1788296817269-8df0458ab799"
+  ]
+ },
+ "servicesHead": "What we do",
+ "servicesSub": "Carpentry and maintenance around Margaret River.",
+ "services": [
+  {
+   "id": "carpentry",
+   "title": "Carpentry",
+   "img": "1631396326838-de37e5f8bcbc",
+   "short": "Timber work around the home.",
+   "long": "General carpentry for Margaret River homes. Call to talk through your job.",
+   "points": [
+    "Timber work",
+    "Repairs",
+    "Built to last"
+   ]
+  },
+  {
+   "id": "cabinets",
+   "title": "Cabinet fitting",
+   "img": "1600489000022-c2086d79f9d4",
+   "short": "Cabinets fitted properly.",
+   "long": "Cabinet fitting for kitchens and around the house, lined up and finished neatly.",
+   "points": [
+    "Kitchens",
+    "Laundries",
+    "Neat fit"
+   ]
+  },
+  {
+   "id": "decks",
+   "title": "Deck work",
+   "img": "1773430272778-28c224216811",
+   "short": "Decks fixed up for summer.",
+   "long": "Outdoor deck work, finished on time — one customer had theirs done before family arrived from overseas.",
+   "points": [
+    "Deck repairs",
+    "Outdoor timber",
+    "On time"
+   ]
+  },
+  {
+   "id": "maintenance",
+   "title": "Property maintenance",
+   "img": "1773430273016-630960da6aa7",
+   "short": "Keep the place in shape.",
+   "long": "Ongoing property maintenance for homes around Margaret River.",
+   "points": [
+    "Homes",
+    "Holiday properties",
+    "Small jobs"
+   ]
+  }
+ ],
+ "whyHead": "Why Margaret River calls Healy",
+ "whyText": "Local, accommodating and the end result is great — that's what customers say.",
+ "why": [
+  "Margaret River local",
+  "Carpentry & cabinet fitting",
+  "Accommodating to deadlines",
+  "Great end result"
+ ],
+ "galleryHead": "Carpentry & cabinets",
+ "gallerySub": "Decks, timber and kitchens.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Margaret River and the surrounding area."
+  ],
+  [
+   "Do you fit cabinets?",
+   "Yes, cabinet fitting is part of what we do."
+  ],
+  [
+   "Can you work to a deadline?",
+   "One customer had their deck finished in time for family visiting from overseas."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text 0408 943 086, or send the form."
+  ]
+ ],
+ "aboutHead": "About Healy Property Maintenance",
+ "aboutSub": "Local Margaret River business.",
+ "aboutParas": [
+  "Healy Property Maintenance is a local Margaret River business offering a range of carpentry and cabinet fitting, along with property maintenance.",
+  "Customers say Jon is very accommodating and couldn't do enough for them, with a great end result.",
+  "Call or text 0408 943 086 for a quote."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Local",
+   "Margaret River based."
+  ],
+  [
+   "Accommodating",
+   "Works to your timeline."
+  ],
+  [
+   "Quality",
+   "A great end result."
+  ]
+ ],
+ "contactHead": "Get a quote",
+ "contactSub": "Tell us about the job and we'll get back to you. Or call 0408 943 086.",
+ "bandText": "Got a job around the house?",
+ "footerBlurb": "Carpentry, cabinet fitting and property maintenance in Margaret River WA.",
+ "hours": [
+  [
+   "Mon–Fri",
+   "8:00am – 5:00pm"
+  ],
+  [
+   "Sat–Sun",
+   "Closed"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Jon was very accomodating and managed to complete works on my outside deck in time to have the family stay from overseas! He couldn't do enough for me and the end result was great!"
+  }
+ ],
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "What needs doing?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "12px",
+  "btnRadius": "10px",
+  "h1max": "78px",
+  "logoRadius": 14,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "600",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "icon": "saw",
+  "fontsQuery": "family=Kanit:wght@500;600&family=Mulish:wght@400;600;700",
+  "headFont": "'Kanit',system-ui,sans-serif",
+  "bodyFont": "'Mulish',system-ui,sans-serif",
+  "bg": "#FBF8F3",
+  "surface": "#EEF3EF",
+  "ink": "#22201D",
+  "muted": "#5E5A54",
+  "line": "#E1DCD2",
+  "brand": "#7A4B2A",
+  "brand2": "#5A361D",
+  "accent": "#8FB9A8",
+  "onAccent": "#1C2421",
+  "headerInk": "#5A361D",
+  "overlay": "rgba(50,32,18,.66)",
+  "footBg": "#2B211A",
+  "footInk": "#C9BDAF",
+  "footHead": "#A9D0C0",
+  "logoBg": "#7A4B2A",
+  "logoFg": "#DDEDE6",
+  "layout": {
+   "nav": "bar",
+   "hero": "stack",
+   "stats": "pills",
+   "services": "cards",
+   "why": "split",
+   "gallery": "tilt",
+   "reviews": "featured",
+   "hours": "grid",
+   "cta": "band",
+   "footer": "grid",
+   "pagehead": "solid",
+   "decor": "blob",
+   "btn": "flat",
+   "order": "A",
+   "eyebrow": false
+  },
+  "hero": "stack"
+ },
+ "phoneIntl": "+61408943086"
+}

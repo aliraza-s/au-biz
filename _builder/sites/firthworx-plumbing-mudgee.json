@@ -1,0 +1,245 @@
+{
+ "schemaType": "HomeAndConstructionBusiness",
+ "formButton": "Send quote request",
+ "street": "",
+ "reviewsSub": "From Google reviews.",
+ "slug": "firthworx-plumbing-mudgee",
+ "name": "Firthworx",
+ "short": "Firthworx",
+ "tag": "Plumber · Mudgee NSW",
+ "ctaLabel": "Get a plumbing quote",
+ "formHead": "Plumbing quote",
+ "reviewsHead": "What Mudgee customers say about Jack",
+ "suburb": "Mudgee",
+ "state": "NSW",
+ "postcode": "2850",
+ "phone": "0409 908 750",
+ "topline": "Local plumber in Mudgee · Call Jack 0409 908 750",
+ "addressLine": "Mudgee NSW 2850",
+ "area": "Mudgee and the Mid-Western region",
+ "areaShort": "Mudgee",
+ "areaText": "Firthworx is a Mudgee plumber run by Jack, doing new builds, bathrooms and everyday plumbing around Mudgee. Call Jack on 0409 908 750.",
+ "mapQuery": "Mudgee NSW 2850",
+ "seoTitle": "Plumber in Mudgee NSW",
+ "metaDesc": "Firthworx: Mudgee plumber for new builds, bathrooms, showers and everyday plumbing. Call Jack on 0409 908 750 for a quote.",
+ "ownerOrUs": "Jack",
+ "badge": [
+  "Mudgee local",
+  "Jack on the tools"
+ ],
+ "hero": {
+  "title": "Plumbing done properly in Mudgee.",
+  "titleHtml": "Plumbing done<br>properly in Mudgee.",
+  "lede": "Firthworx is Jack's plumbing business in Mudgee. Customers say he is professional, on time, sticks to his quote and doesn't leave tradie mud everywhere.",
+  "trust": [
+   "Quotes that don't blow out",
+   "On time",
+   "Cleans up after"
+  ]
+ },
+ "images": {
+  "hero": "1694827893591-af9b80361599",
+  "heroAlt": "Copper plumbing pipes on a wall",
+  "about": "1584622650111-993a426fbf0a",
+  "about2": "1704750660778-db55114fa0fc",
+  "aboutAlt": "Modern bathroom with shower",
+  "gallery": [
+   "1760546120487-ccb54df9838c",
+   "1774815250852-0bc10206bbbe",
+   "1561361398-d1f7b6cfee79",
+   "1763950865631-4ca11bebe017",
+   "1550979967-5839959d4cbc",
+   "1652662700928-5a4685e87d64"
+  ]
+ },
+ "servicesHead": "Plumbing services",
+ "servicesSub": "From new builds to a single tap, around Mudgee.",
+ "services": [
+  {
+   "id": "newbuild",
+   "title": "New build plumbing",
+   "img": "1763950865631-4ca11bebe017",
+   "short": "Plumbing for new homes.",
+   "long": "Jack has plumbed complete new builds in Mudgee, and customers say he handles changes along the way without fuss.",
+   "points": [
+    "New homes",
+    "Changes handled",
+    "Clear pricing"
+   ]
+  },
+  {
+   "id": "bathrooms",
+   "title": "Bathrooms & showers",
+   "img": "1760546120487-ccb54df9838c",
+   "short": "Baths, showers and fit-offs.",
+   "long": "Bathroom plumbing including showers and baths, done neatly and to the quote.",
+   "points": [
+    "Showers",
+    "Baths",
+    "Neat finish"
+   ]
+  },
+  {
+   "id": "outdoor",
+   "title": "Outdoor baths & showers",
+   "img": "1774815250852-0bc10206bbbe",
+   "short": "Plumbing outside the house.",
+   "long": "Jack has installed outdoor bathtubs and showers for Mudgee customers, on time and on quote.",
+   "points": [
+    "Outdoor showers",
+    "Outdoor baths",
+    "On quote"
+   ]
+  },
+  {
+   "id": "general",
+   "title": "General plumbing",
+   "img": "1694827893591-af9b80361599",
+   "short": "Everyday plumbing jobs.",
+   "long": "Everyday plumbing work around the home. Call or text Jack to talk through what you need.",
+   "points": [
+    "Repairs",
+    "Installs",
+    "Call or text Jack"
+   ]
+  }
+ ],
+ "whyHead": "Why Mudgee calls Jack",
+ "whyText": "Every review says the same thing: professional, reliable and the price doesn't blow out.",
+ "why": [
+  "5.0★ on Google",
+  "Sticks to the quote",
+  "Turns up on time",
+  "Leaves the site clean"
+ ],
+ "galleryHead": "Plumbing work",
+ "gallerySub": "Bathrooms, showers and new builds.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Mudgee and the surrounding area."
+  ],
+  [
+   "Do you do new builds?",
+   "Yes, Jack has plumbed complete new builds in Mudgee."
+  ],
+  [
+   "Can you do outdoor showers and baths?",
+   "Yes, Jack has installed outdoor bathtubs and showers."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text Jack on 0409 908 750, or send the form."
+  ]
+ ],
+ "aboutHead": "About Firthworx",
+ "aboutSub": "Jack's plumbing business in Mudgee.",
+ "aboutParas": [
+  "Firthworx is a plumbing business in Mudgee NSW, run by Jack.",
+  "Jack does new build plumbing, bathrooms, showers and outdoor baths. Customers say his pricing and professionalism are second to none, he turns up on time and he cleans up after himself.",
+  "Call or text Jack on 0409 908 750 for a quote."
+ ],
+ "valuesHead": "How Jack works",
+ "values": [
+  [
+   "On quote",
+   "The price you agree is the price."
+  ],
+  [
+   "On time",
+   "Turns up when he says."
+  ],
+  [
+   "Tidy",
+   "No tradie mud left behind."
+  ]
+ ],
+ "contactHead": "Get a plumbing quote",
+ "contactSub": "Tell Jack about the job and he'll get back to you. Or call 0409 908 750.",
+ "bandText": "Need a plumber in Mudgee?",
+ "footerBlurb": "Plumber in Mudgee NSW.",
+ "hours": [
+  [
+   "Mon–Fri",
+   "6:30am – 4:30pm"
+  ],
+  [
+   "Sat–Sun",
+   "Closed"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Jack completed a new build for me. His pricing, professionalism and ability to accommodate changes are second to none. Can't recommend more for all plumbing work."
+  },
+  {
+   "text": "We had Jack come and do our outside bathtub and shower. He did a fantastic job, was on time, provided a quote that didn't blow out and was professional and friendly."
+  },
+  {
+   "text": "Jack is a legend. Professional, reliable and didn't leave tradie mud everywhere! Clean up goes a long way mate."
+  },
+  {
+   "text": "What a breath of fresh air! Jack's professionalism is second to none."
+  }
+ ],
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "What needs doing?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "16px",
+  "btnRadius": "999px",
+  "h1max": "80px",
+  "logoRadius": 18,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "800",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "icon": "tap",
+  "fontsQuery": "family=Urbanist:wght@600;800&family=Nunito+Sans:wght@400;600;700",
+  "headFont": "'Urbanist',system-ui,sans-serif",
+  "bodyFont": "'Nunito Sans',system-ui,sans-serif",
+  "bg": "#F7FAFB",
+  "surface": "#E9F1F3",
+  "ink": "#14232A",
+  "muted": "#4E616A",
+  "line": "#D3E1E5",
+  "brand": "#0E4D64",
+  "brand2": "#093647",
+  "accent": "#F28C28",
+  "onAccent": "#1A1208",
+  "headerInk": "#093647",
+  "overlay": "rgba(8,38,50,.72)",
+  "footBg": "#0A2C39",
+  "footInk": "#B3C8CF",
+  "footHead": "#F6A85A",
+  "logoBg": "#0E4D64",
+  "logoFg": "#F6A85A",
+  "layout": {
+   "nav": "pill",
+   "hero": "split",
+   "stats": "pills",
+   "services": "bento",
+   "why": "dark",
+   "gallery": "tilt",
+   "reviews": "featured",
+   "hours": "cards",
+   "cta": "card",
+   "footer": "bold",
+   "pagehead": "image",
+   "decor": "blob",
+   "btn": "shadow",
+   "order": "C",
+   "eyebrow": true
+  },
+  "hero": "split"
+ },
+ "phoneIntl": "+61409908750"
+}

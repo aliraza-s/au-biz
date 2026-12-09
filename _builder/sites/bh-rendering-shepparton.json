@@ -1,0 +1,223 @@
+{
+ "schemaType": "HomeAndConstructionBusiness",
+ "formButton": "Send quote request",
+ "street": "",
+ "reviewsSub": "From Google reviews.",
+ "slug": "bh-rendering-shepparton",
+ "name": "BH Rendering",
+ "short": "BH Rendering",
+ "tag": "Renderer · Shepparton & Kialla VIC",
+ "ctaLabel": "Get a rendering quote",
+ "formHead": "Rendering quote",
+ "reviewsHead": "What Shepparton customers say",
+ "suburb": "Kialla",
+ "state": "VIC",
+ "postcode": "3631",
+ "phone": "0424 804 375",
+ "topline": "House rendering in Shepparton & Kialla · Call 0424 804 375",
+ "addressLine": "Kialla (Shepparton) VIC 3631",
+ "area": "Shepparton, Kialla and the Goulburn Valley",
+ "areaShort": "Shepparton",
+ "areaText": "BH Rendering is a renderer based in Kialla, rendering homes around Shepparton. Call 0424 804 375.",
+ "mapQuery": "Kialla VIC 3631",
+ "seoTitle": "House Rendering in Shepparton VIC",
+ "metaDesc": "BH Rendering: house rendering in Shepparton and Kialla VIC, including double-storey homes. Call 0424 804 375 for a quote.",
+ "ownerOrUs": "us",
+ "badge": [
+  "Shepparton local",
+  "Double-storey homes"
+ ],
+ "hero": {
+  "title": "Render that transforms the house.",
+  "titleHtml": "Render that<br>transforms the house.",
+  "lede": "BH Rendering renders homes around Shepparton and Kialla. A recent customer called the finish on their double-storey home flawless.",
+  "trust": [
+   "Flawless finish",
+   "Attention to detail",
+   "Reliable"
+  ]
+ },
+ "images": {
+  "hero": "1761986757577-140af8859587",
+  "heroAlt": "Renderer smoothing a wall with a trowel",
+  "about": "1768839725085-829e6ac7ac26",
+  "about2": "1787786505667-f16e9a69b5bb",
+  "aboutAlt": "Render being applied with trowels",
+  "gallery": [
+   "1768941124452-9a624bb5c8ab",
+   "1721815693498-cc28507c0ba2",
+   "1771366260867-7e07094579d7",
+   "1783125127341-81112b795c23",
+   "1769021168470-ef68f57a2049",
+   "1628012209120-d9db7abf7eab"
+  ]
+ },
+ "servicesHead": "Rendering services",
+ "servicesSub": "Rendering for homes around Shepparton.",
+ "services": [
+  {
+   "id": "house",
+   "title": "House rendering",
+   "img": "1768941124452-9a624bb5c8ab",
+   "short": "Render for the whole house.",
+   "long": "Exterior render for homes around Shepparton and Kialla, finished with care.",
+   "points": [
+    "Exterior walls",
+    "Even finish",
+    "Neat edges"
+   ]
+  },
+  {
+   "id": "double",
+   "title": "Double-storey homes",
+   "img": "1721815693498-cc28507c0ba2",
+   "short": "Two-storey render jobs.",
+   "long": "BH Rendering has rendered double-storey homes in Shepparton with a finish the owner called flawless.",
+   "points": [
+    "Two storeys",
+    "Big walls",
+    "Consistent finish"
+   ]
+  },
+  {
+   "id": "makeover",
+   "title": "Home makeovers",
+   "img": "1761986757577-140af8859587",
+   "short": "Change the look of your home.",
+   "long": "Render can completely change how a house looks. Call to talk through your home.",
+   "points": [
+    "New look",
+    "Street appeal",
+    "Call for a quote"
+   ]
+  }
+ ],
+ "whyHead": "Why choose BH Rendering",
+ "whyText": "Customers say the work is professional and reliable, with real pride in the quality of the finish.",
+ "why": [
+  "Professional & reliable",
+  "Attention to detail",
+  "Pride in the finish",
+  "Local to Shepparton"
+ ],
+ "galleryHead": "Rendered homes",
+ "gallerySub": "Clean, modern finishes.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Shepparton, Kialla and the surrounding area."
+  ],
+  [
+   "Do you render double-storey homes?",
+   "Yes."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text 0424 804 375, or send the form."
+  ]
+ ],
+ "aboutHead": "About BH Rendering",
+ "aboutSub": "Rendering in Shepparton.",
+ "aboutParas": [
+  "BH Rendering is a rendering business based in Kialla, serving Shepparton and the surrounding area.",
+  "Customers say the work is professional and reliable, the attention to detail is second to none, and the finish can completely transform the look of a home.",
+  "Call or text 0424 804 375 for a quote."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Detail",
+   "Attention to detail, every wall."
+  ],
+  [
+   "Reliable",
+   "Turns up and gets it done."
+  ],
+  [
+   "Pride",
+   "Proud of every finish."
+  ]
+ ],
+ "contactHead": "Get a rendering quote",
+ "contactSub": "Tell us about your home and we'll get back to you. Or call 0424 804 375.",
+ "bandText": "Ready for a new look?",
+ "footerBlurb": "House rendering in Shepparton VIC.",
+ "hours": [
+  [
+   "Quotes",
+   "Call or text 0424 804 375"
+  ],
+  [
+   "Area",
+   "Shepparton & Kialla"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Absolutely outstanding work by BH Rendering. The rendering on my double-storey home is flawless, and the attention to detail is second to none. Professional, reliable, and takes real pride in the quality of their work."
+  },
+  {
+   "text": "The finish exceeded all my expectations and completely transformed the look of my home. I highly recommend BH Rendering to anyone looking for exceptional workmanship."
+  }
+ ],
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "House / job",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "0px",
+  "btnRadius": "0px",
+  "h1max": "92px",
+  "logoRadius": 0,
+  "headTrack": "-0.03em",
+  "headExtra": "text-transform:uppercase;",
+  "headWeight": "800",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#F4F1EC",
+  "icon": "trowel",
+  "fontsQuery": "family=Epilogue:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600",
+  "headFont": "'Epilogue',system-ui,sans-serif",
+  "bodyFont": "'IBM Plex Sans',system-ui,sans-serif",
+  "bg": "#F4F1EC",
+  "surface": "#E8E2D9",
+  "ink": "#1E1F22",
+  "muted": "#5A5B60",
+  "line": "#D6CEC2",
+  "brand": "#3F434B",
+  "brand2": "#2A2D33",
+  "accent": "#C9A66B",
+  "onAccent": "#1E1F22",
+  "headerInk": "#2A2D33",
+  "overlay": "rgba(30,31,34,.68)",
+  "footBg": "#1E1F22",
+  "footInk": "#B7B4AD",
+  "footHead": "#C9A66B",
+  "logoBg": "#3F434B",
+  "logoFg": "#C9A66B",
+  "layout": {
+   "nav": "stripe",
+   "hero": "mosaic",
+   "stats": "none",
+   "services": "side",
+   "why": "band",
+   "gallery": "bento",
+   "reviews": "light",
+   "hours": "mapbg",
+   "cta": "dark",
+   "footer": "simple",
+   "pagehead": "light",
+   "decor": "grid",
+   "btn": "arrow",
+   "order": "E",
+   "eyebrow": true
+  },
+  "hero": "mosaic"
+ },
+ "phoneIntl": "+61424804375"
+}
