@@ -1,0 +1,262 @@
+{
+ "schemaType": "HousePainter",
+ "formButton": "Send quote request",
+ "street": "10 Montgomery Street",
+ "reviewsSub": "From an Oneflare review.",
+ "slug": "superior-painting-services-sale",
+ "name": "Superior Painting Services",
+ "short": "Superior Painting",
+ "tag": "Painter & Roof restorations · Sale VIC",
+ "ctaLabel": "Get a painting quote",
+ "formHead": "Painting quote",
+ "reviewsHead": "What customers say",
+ "suburb": "Sale",
+ "state": "VIC",
+ "postcode": "3850",
+ "phone": "0406 957 494",
+ "topline": "Painting & roof restorations across Gippsland · Call Anthony 0406 957 494",
+ "addressLine": "10 Montgomery Street, Sale VIC 3850",
+ "area": "Sale and all of Gippsland",
+ "areaShort": "Gippsland",
+ "areaText": "Superior Painting Services is based in Sale and services all Gippsland areas. Call Anthony on 0406 957 494.",
+ "mapQuery": "10 Montgomery Street, Sale VIC 3850",
+ "seoTitle": "Painter & Roof Restorations in Sale VIC | Gippsland",
+ "metaDesc": "Superior Painting Services, Sale: roof restorations, residential, commercial and industrial painting, pressure cleaning and floor coatings across Gippsland. Over 20 years experience. Call 0406 957 494.",
+ "ownerOrUs": "Anthony",
+ "badge": [
+  "20+ years experience",
+  "All of Gippsland"
+ ],
+ "hero": {
+  "title": "Painting and roof restorations across Gippsland.",
+  "titleHtml": "Painting &amp;<br>roof restorations.",
+  "lede": "Over 20 years experience painting homes, businesses and industrial sites, and restoring roofs, from Sale across all of Gippsland.",
+  "trust": [
+   "20+ years",
+   "Residential & commercial",
+   "Roof restorations"
+  ]
+ },
+ "images": {
+  "hero": "1742900280864-bcc27353ceba",
+  "heroAlt": "Painter working on a building exterior",
+  "about": "1574359411659-15573a27fd0c",
+  "about2": "1635424824849-1b09bdcc55b1",
+  "aboutAlt": "Painters on ladders",
+  "gallery": [
+   "1745665777586-09381ba528d6",
+   "1734475318787-b2b737296469",
+   "1679018179962-06922435f6bc",
+   "1693985120993-e9b203ce7631",
+   "1763665814538-8ba04597286c",
+   "1688372199140-cade7ae820fe"
+  ]
+ },
+ "servicesHead": "Painting services",
+ "servicesSub": "Residential, commercial and industrial, across Gippsland.",
+ "services": [
+  {
+   "id": "roof",
+   "title": "Roof restorations",
+   "img": "1635424824849-1b09bdcc55b1",
+   "short": "A specialty.",
+   "long": "Roof restorations are one of the business's specialties.",
+   "points": [
+    "Roof restoration",
+    "Roof painting",
+    "Gippsland-wide"
+   ]
+  },
+  {
+   "id": "residential",
+   "title": "Residential painting",
+   "img": "1745665777586-09381ba528d6",
+   "short": "Homes inside and out.",
+   "long": "House painting, including full exterior repaints.",
+   "points": [
+    "Exteriors",
+    "Interiors",
+    "Repaints"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Commercial painting",
+   "img": "1742900280864-bcc27353ceba",
+   "short": "Shops and businesses.",
+   "long": "Commercial painting for businesses around Gippsland.",
+   "points": [
+    "Shops",
+    "Offices",
+    "Buildings"
+   ]
+  },
+  {
+   "id": "industrial",
+   "title": "Industrial coatings",
+   "img": "1679018179962-06922435f6bc",
+   "short": "Tough coatings for industry.",
+   "long": "Industrial painting and coatings.",
+   "points": [
+    "Industrial",
+    "Coatings",
+    "Sites"
+   ]
+  },
+  {
+   "id": "pressure",
+   "title": "Pressure cleaning",
+   "img": "1734475318787-b2b737296469",
+   "short": "Clean surfaces first.",
+   "long": "Pressure cleaning, on its own or before painting.",
+   "points": [
+    "Pressure cleaning",
+    "Prep",
+    "Exteriors"
+   ]
+  },
+  {
+   "id": "floors",
+   "title": "Floor coatings",
+   "img": "1688372199140-cade7ae820fe",
+   "short": "Hard-wearing floors.",
+   "long": "Floor coatings for homes and businesses.",
+   "points": [
+    "Floor coatings",
+    "Garages",
+    "Commercial floors"
+   ]
+  }
+ ],
+ "whyHead": "Why Gippsland calls Anthony",
+ "whyText": "Over 20 years experience in residential, commercial and industrial painting and roof restorations. A customer in Golden Beach found Anthony and the boys very professional and friendly to deal with.",
+ "why": [
+  "Over 20 years experience",
+  "Roof restoration specialists",
+  "Residential, commercial & industrial",
+  "Services all Gippsland"
+ ],
+ "galleryHead": "Painting work",
+ "gallerySub": "Homes, roofs and buildings.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Sale and all Gippsland areas."
+  ],
+  [
+   "Do you restore roofs?",
+   "Yes, roof restorations are a specialty."
+  ],
+  [
+   "Do you do commercial jobs?",
+   "Yes, residential, commercial and industrial painting."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text Anthony on 0406 957 494, or send the form."
+  ]
+ ],
+ "aboutHead": "About Superior Painting Services",
+ "aboutSub": "Anthony and the team, Sale VIC.",
+ "aboutParas": [
+  "Superior Painting Services is a painting business based in Sale VIC, servicing all Gippsland areas.",
+  "With over 20 years experience, it specialises in roof restorations and residential, commercial and industrial painting, plus pressure cleaning and floor coatings.",
+  "Call or text Anthony on 0406 957 494 for a quote."
+ ],
+ "valuesHead": "How Anthony works",
+ "values": [
+  [
+   "Experienced",
+   "Over 20 years in the trade."
+  ],
+  [
+   "Professional",
+   "Very professional to deal with."
+  ],
+  [
+   "Friendly",
+   "Anthony and the boys are friendly."
+  ]
+ ],
+ "contactHead": "Get a painting quote",
+ "contactSub": "Tell Anthony about the job and he'll get back to you. Or call 0406 957 494.",
+ "bandText": "House or roof due for a refresh?",
+ "footerBlurb": "Painting and roof restorations in Sale and Gippsland, VIC.",
+ "hours": [
+  [
+   "Quotes",
+   "Call or text Anthony"
+  ],
+  [
+   "Area",
+   "All of Gippsland"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "So happy with the painting of our house (exterior). Anthony and the boys were very professional and friendly to deal with.",
+   "who": "Robyn, Golden Beach",
+   "src": "Oneflare"
+  }
+ ],
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "Painting or roof job",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "0px",
+  "btnRadius": "0px",
+  "h1max": "90px",
+  "logoRadius": 0,
+  "headTrack": "-0.01em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "icon": "spraygun",
+  "fontsQuery": "family=Libre+Baskerville:wght@400;700&family=Mulish:wght@400;600;700",
+  "headFont": "'Libre Baskerville',Georgia,serif",
+  "bodyFont": "'Mulish',system-ui,sans-serif",
+  "bg": "#F7F6F2",
+  "surface": "#ECE9E0",
+  "ink": "#141B2D",
+  "muted": "#545B6C",
+  "line": "#DCD8CC",
+  "brand": "#1C2E5A",
+  "brand2": "#111E3D",
+  "accent": "#C9A227",
+  "onAccent": "#141B2D",
+  "headerInk": "#111E3D",
+  "overlay": "rgba(12,20,42,.66)",
+  "footBg": "#111E3D",
+  "footInk": "#BAC1D3",
+  "footHead": "#C9A227",
+  "logoBg": "#1C2E5A",
+  "logoFg": "#C9A227",
+  "layout": {
+   "nav": "split",
+   "hero": "stack",
+   "stats": "pills",
+   "services": "side",
+   "why": "stackimg",
+   "gallery": "strip",
+   "reviews": "featured",
+   "hours": "grid",
+   "cta": "card",
+   "footer": "simple",
+   "pagehead": "light",
+   "decor": "none",
+   "btn": "arrow",
+   "order": "F",
+   "eyebrow": false
+  },
+  "hero": "stack"
+ },
+ "phoneIntl": "+61406957494"
+}

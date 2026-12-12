@@ -1,0 +1,292 @@
+{
+ "schemaType": "LocalBusiness",
+ "formButton": "Send cleaning request",
+ "street": "110 Winnellie Rd",
+ "reviewsSub": "From Google reviews.",
+ "slug": "bali-green-cleaners-darwin",
+ "name": "Bali Green Cleaners",
+ "short": "Bali Green Cleaners",
+ "tag": "Cleaning · Winnellie, Darwin NT",
+ "ctaLabel": "Get a cleaning quote",
+ "formHead": "Cleaning quote",
+ "reviewsHead": "What Darwin customers say",
+ "suburb": "Winnellie",
+ "state": "NT",
+ "postcode": "0820",
+ "phone": "0432 641 699",
+ "topline": "Home, office & end-of-lease cleaning in Darwin · Call 0432 641 699",
+ "addressLine": "110 Winnellie Rd, Winnellie NT 0820",
+ "area": "Darwin and surrounds",
+ "areaShort": "Darwin",
+ "areaText": "Bali Green Cleaners is a locally owned Darwin cleaning business doing homes, offices and end-of-lease cleans. Call 0432 641 699.",
+ "mapQuery": "Bali Green Cleaners, 110 Winnellie Rd, Winnellie NT 0820",
+ "seoTitle": "Cleaners in Darwin NT | Home, Office & Bond Cleaning",
+ "metaDesc": "Bali Green Cleaners: locally owned Darwin cleaners for deep cleans, end-of-lease, office, windows and carpets. 4.8★ from 22 Google reviews. Call 0432 641 699.",
+ "ownerOrUs": "us",
+ "badge": [
+  "4.8★ on Google",
+  "Locally owned"
+ ],
+ "hero": {
+  "title": "Reliable cleaners for Darwin homes and offices.",
+  "titleHtml": "Spotless homes.<br>Happy agents.",
+  "lede": "Locally owned Darwin cleaners for fortnightly house cleans, bond cleans, offices and windows. Customers call the team reliable, trustworthy and excellent.",
+  "trust": [
+   "Police cleared",
+   "Insured",
+   "Bond cleans"
+  ]
+ },
+ "images": {
+  "hero": "1758273238415-01ec03d9ef27",
+  "heroAlt": "Cleaner mopping a bright living room",
+  "about": "1646980241033-cd7abda2ee88",
+  "about2": "1581578731548-c64695cc6952",
+  "aboutAlt": "Cleaner with a cleaning caddy",
+  "gallery": [
+   "1757387240036-d7eb9b096c40",
+   "1581578949510-fa7315c4c350",
+   "1773579305267-8d75e0af5be4",
+   "1527515637462-cff94eecc1ac",
+   "1583847268964-b28dc8f51f92",
+   "1686178827149-6d55c72d81df"
+  ]
+ },
+ "servicesHead": "Cleaning services",
+ "servicesSub": "Homes, rentals and workplaces around Darwin.",
+ "services": [
+  {
+   "id": "end-of-lease",
+   "title": "End-of-lease & bond cleans",
+   "img": "1581578949510-fa7315c4c350",
+   "short": "Clean before you hand the keys back.",
+   "long": "End-of-lease and bond cleans for houses, townhouses and units. One customer's end-of-lease clean impressed the real estate agent.",
+   "points": [
+    "Bond cleans",
+    "Pre-rental cleans",
+    "Townhouses & units"
+   ]
+  },
+  {
+   "id": "deep",
+   "title": "Deep & regular house cleans",
+   "img": "1758273238415-01ec03d9ef27",
+   "short": "Deep cleans and fortnightly cleans.",
+   "long": "Deep cleans for the whole house, plus regular fortnightly house cleaning for customers who want it kept that way.",
+   "points": [
+    "Deep cleans",
+    "Fortnightly cleans",
+    "Whole house"
+   ]
+  },
+  {
+   "id": "office",
+   "title": "Office & workplace cleaning",
+   "img": "1583847268964-b28dc8f51f92",
+   "short": "Offices and workplaces.",
+   "long": "Commercial and domestic cleaning, including offices and workplaces around Darwin.",
+   "points": [
+    "Offices",
+    "Workplaces",
+    "Commercial"
+   ]
+  },
+  {
+   "id": "windows",
+   "title": "Window cleaning",
+   "img": "1581578731548-c64695cc6952",
+   "short": "Clear glass, inside and out.",
+   "long": "Window cleaning as a standalone job or as part of a bigger clean.",
+   "points": [
+    "Windows",
+    "Frames",
+    "Part of any clean"
+   ]
+  },
+  {
+   "id": "carpet",
+   "title": "Carpet, upholstery & tiles",
+   "img": "1527515637462-cff94eecc1ac",
+   "short": "Carpet shampooing and more.",
+   "long": "Carpet shampooing, upholstery cleaning and tile cleaning.",
+   "points": [
+    "Carpet shampooing",
+    "Upholstery",
+    "Tile cleaning"
+   ]
+  },
+  {
+   "id": "outdoor",
+   "title": "High-pressure cleaning & rubbish",
+   "img": "1686178827149-6d55c72d81df",
+   "short": "Pressure cleaning and rubbish removal.",
+   "long": "High-pressure cleaning and rubbish removal to finish off a move or a big clean.",
+   "points": [
+    "Pressure cleaning",
+    "Rubbish removal",
+    "Move-outs"
+   ]
+  }
+ ],
+ "whyHead": "Why Darwin books Bali Green",
+ "whyText": "A locally owned cleaning company with years in the industry. The team holds police clearances and liability insurance, and customers say they give professional advice to scope the job correctly and fairly.",
+ "why": [
+  "4.8★ from 22 Google reviews",
+  "Police clearances",
+  "Liability insurance",
+  "Locally owned & operated"
+ ],
+ "galleryHead": "Fresh, clean spaces",
+ "gallerySub": "Homes, rentals and offices.",
+ "faq": [
+  [
+   "Do you do end-of-lease cleans?",
+   "Yes, bond and end-of-lease cleans for houses, townhouses and units."
+  ],
+  [
+   "Do you clean offices?",
+   "Yes, commercial and domestic cleaning, including offices and workplaces."
+  ],
+  [
+   "Can I book a regular clean?",
+   "Yes, customers book regular fortnightly house cleans."
+  ],
+  [
+   "How do I get a quote?",
+   "Call 0432 641 699 or send the form."
+  ]
+ ],
+ "aboutHead": "About Bali Green Cleaners",
+ "aboutSub": "Locally owned cleaners in Darwin.",
+ "aboutParas": [
+  "Bali Green Cleaners is a commercial and domestic cleaning company based in Winnellie, Darwin. It is locally owned and operated.",
+  "The team has years of experience in the cleaning industry, holds police clearances and liability insurance, and aims to treat every client as number one.",
+  "Call 0432 641 699 to book or get a quote."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Reliable",
+   "Turn up and get it done."
+  ],
+  [
+   "Trustworthy",
+   "Police-cleared, insured team."
+  ],
+  [
+   "Fair",
+   "Jobs scoped correctly and fairly."
+  ]
+ ],
+ "contactHead": "Get a cleaning quote",
+ "contactSub": "Tell us about the clean and we'll get back to you. Or call 0432 641 699.",
+ "bandText": "Moving out or just need a hand?",
+ "footerBlurb": "Home, office and end-of-lease cleaning in Darwin NT.",
+ "hours": [
+  [
+   "Mon–Thu",
+   "8:00am – 6:00pm"
+  ],
+  [
+   "Friday",
+   "8:00am – 5:00pm"
+  ],
+  [
+   "Saturday",
+   "10:00am – 3:00pm"
+  ],
+  [
+   "Sunday",
+   "Closed"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "They are extremely reliable, trustworthy and excellent cleaners.",
+   "who": "Gee"
+  },
+  {
+   "text": "Professional, Reliable and did an absolutely outstanding job!!",
+   "who": "Hayley"
+  },
+  {
+   "text": "Nyoman gave professional advice to help us scope the cleaning works correctly and fairly. Value for money. Happy.",
+   "who": "Matt"
+  },
+  {
+   "text": "A big thanks to Nyoman and the team at Bali Green Cleaners.",
+   "who": "Alice"
+  },
+  {
+   "text": "Excellent job done by Bali Green Cleaners! Very happy!",
+   "who": "Sabra"
+  },
+  {
+   "text": "really happy with the service, everything was cleaned properly.",
+   "who": "Gita"
+  }
+ ],
+ "rating": 4.8,
+ "reviewCount": 22,
+ "ratingSource": "Google",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "Type of clean",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "18px",
+  "btnRadius": "999px",
+  "h1max": "76px",
+  "logoRadius": 50,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "icon": "leaf",
+  "fontsQuery": "family=Gloock&family=Outfit:wght@400;500;700",
+  "headFont": "'Gloock',Georgia,serif",
+  "bodyFont": "'Outfit',system-ui,sans-serif",
+  "bg": "#F6FBF7",
+  "surface": "#E6F3EA",
+  "ink": "#10261C",
+  "muted": "#4D6559",
+  "line": "#D3E6D9",
+  "brand": "#1F7A4D",
+  "brand2": "#145536",
+  "accent": "#F2B33D",
+  "onAccent": "#10261C",
+  "headerInk": "#145536",
+  "overlay": "rgba(10,40,25,.62)",
+  "footBg": "#0E2219",
+  "footInk": "#B9CEC2",
+  "footHead": "#F2B33D",
+  "logoBg": "#1F7A4D",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "bar",
+   "hero": "editorial",
+   "stats": "pills",
+   "services": "list",
+   "why": "band",
+   "gallery": "tilt",
+   "reviews": "slider",
+   "hours": "cards",
+   "cta": "card",
+   "footer": "simple",
+   "pagehead": "light",
+   "decor": "blob",
+   "btn": "shadow",
+   "order": "B",
+   "eyebrow": true
+  },
+  "hero": "editorial"
+ },
+ "phoneIntl": "+61432641699"
+}

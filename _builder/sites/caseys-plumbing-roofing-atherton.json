@@ -1,0 +1,290 @@
+{
+ "schemaType": "RoofingContractor",
+ "formButton": "Send quote request",
+ "street": "",
+ "reviewsSub": "From Localsearch reviews.",
+ "slug": "caseys-plumbing-roofing-atherton",
+ "name": "Casey's Plumbing & Roofing",
+ "short": "Casey's Plumbing & Roofing",
+ "tag": "Plumber & Roofer · Atherton Tablelands QLD",
+ "ctaLabel": "Get a free quote",
+ "formHead": "Free quote",
+ "reviewsHead": "What the Tablelands says",
+ "suburb": "Atherton",
+ "state": "QLD",
+ "postcode": "4883",
+ "phone": "0487 868 423",
+ "topline": "Plumbing & roofing across the Atherton Tablelands · Call Casey 0487 868 423",
+ "addressLine": "Atherton QLD 4883 · mobile service",
+ "area": "the Atherton Tablelands",
+ "areaShort": "Atherton Tablelands",
+ "areaText": "Casey's team services the whole Tablelands, from Atherton and Malanda to Kuranda and Petford. Call 0487 868 423.",
+ "mapQuery": "Atherton QLD 4883",
+ "seoTitle": "Plumber & Roofer in Atherton QLD | Tablelands",
+ "metaDesc": "Casey's Plumbing & Roofing: re-roofing, Colorbond, roof restorations, hot water, drains and 24/7 emergency plumbing across the Atherton Tablelands. 5.0★ on Localsearch. Call 0487 868 423.",
+ "ownerOrUs": "Casey",
+ "badge": [
+  "5.0★ on Localsearch",
+  "QBCC 1297267"
+ ],
+ "hero": {
+  "title": "Roofs and plumbing, done right on the Tablelands.",
+  "titleHtml": "Roofs &amp; plumbing,<br>done right.",
+  "lede": "Casey and his crew re-roof houses and sheds and fix plumbing from Atherton and Malanda to Kuranda and Petford. Customers say prompt, tidy and spot on budget.",
+  "trust": [
+   "Free quotes",
+   "24/7 emergency plumbing",
+   "QBCC licensed"
+  ]
+ },
+ "images": {
+  "hero": "1632759145351-1d592919f522",
+  "heroAlt": "Roofer standing on a house roof",
+  "about": "1673645652350-6a4c31c1c78f",
+  "about2": "1694827893591-af9b80361599",
+  "aboutAlt": "Roofer at work",
+  "gallery": [
+   "1787672357715-46d73872fe79",
+   "1635424709961-f3a150459ad4",
+   "1763665814485-a0a1b6f51ed7",
+   "1760546120487-ccb54df9838c",
+   "1780445392484-5fb7d5610708",
+   "1561361398-d1f7b6cfee79"
+  ]
+ },
+ "servicesHead": "Plumbing & roofing",
+ "servicesSub": "Residential and commercial work across the Tablelands.",
+ "services": [
+  {
+   "id": "reroof",
+   "title": "Re-roofing & Colorbond",
+   "img": "1787672357715-46d73872fe79",
+   "short": "Houses and sheds re-roofed.",
+   "long": "Metal and Colorbond roofing, including full re-roofs of houses and sheds.",
+   "points": [
+    "Re-roofing",
+    "Colorbond",
+    "Metal roofs"
+   ]
+  },
+  {
+   "id": "restore",
+   "title": "Roof repairs & restorations",
+   "img": "1635424709961-f3a150459ad4",
+   "short": "Leaks, downpipes, maintenance.",
+   "long": "Roof restorations, roof maintenance, leak repairs, downpipes and insurance work.",
+   "points": [
+    "Leak repairs",
+    "Downpipes",
+    "Insurance work"
+   ]
+  },
+  {
+   "id": "hotwater",
+   "title": "Hot water systems",
+   "img": "1694827893591-af9b80361599",
+   "short": "Install and repair.",
+   "long": "Hot water unit installations and repairs, plus solar hot water repairs.",
+   "points": [
+    "Hot water units",
+    "Solar hot water",
+    "Repairs"
+   ]
+  },
+  {
+   "id": "drains",
+   "title": "Drains",
+   "img": "1561361398-d1f7b6cfee79",
+   "short": "Blocked, repaired or new.",
+   "long": "Blocked drain clearing, drain repairs and new drain installations.",
+   "points": [
+    "Blocked drains",
+    "Drain repairs",
+    "New drains"
+   ]
+  },
+  {
+   "id": "plumbing",
+   "title": "General & new home plumbing",
+   "img": "1760546120487-ccb54df9838c",
+   "short": "Installs, renos, toilets, tanks.",
+   "long": "New home plumbing, renovations, toilet repairs and installs, rainwater tanks and general maintenance.",
+   "points": [
+    "New homes",
+    "Renovations",
+    "Rainwater tanks"
+   ]
+  },
+  {
+   "id": "emergency",
+   "title": "24/7 emergency plumbing",
+   "img": "1763665814485-a0a1b6f51ed7",
+   "short": "When it can't wait.",
+   "long": "24/7 emergency plumbing across the Tablelands.",
+   "points": [
+    "24/7",
+    "Mobile service",
+    "Tablelands-wide"
+   ]
+  }
+ ],
+ "whyHead": "Why the Tablelands calls Casey",
+ "whyText": "Customers say Casey and his crew are prompt, professional, tidy every day, and finish on time and on budget.",
+ "why": [
+  "5.0★ from 9 Localsearch reviews",
+  "QBCC licence 1297267",
+  "Free no-obligation quotes",
+  "Residential & commercial"
+ ],
+ "galleryHead": "Roofs and plumbing",
+ "gallerySub": "Re-roofs, repairs and plumbing work.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "The whole Tablelands, from Atherton and Malanda to Kuranda and Petford."
+  ],
+  [
+   "Do you do emergency plumbing?",
+   "Yes, 24/7 emergency plumbing."
+  ],
+  [
+   "Are quotes free?",
+   "Yes, free no-obligation quotes."
+  ],
+  [
+   "How do I pay?",
+   "Cash, EFT, EFTPOS, Mastercard and Visa."
+  ]
+ ],
+ "aboutHead": "About Casey's Plumbing & Roofing",
+ "aboutSub": "Casey and his crew, Atherton Tablelands.",
+ "aboutParas": [
+  "Casey's Plumbing & Roofing is a plumbing and roofing business based in Atherton, servicing the whole Tablelands region from Atherton and Malanda to Kuranda and Petford.",
+  "Casey and his team fix, repair and maintain roofs, hot water systems, downpipes, leaks and much more, for residential and commercial customers. QBCC licence 1297267.",
+  "Call Casey on 0487 868 423 for a free, no-obligation quote."
+ ],
+ "valuesHead": "How Casey works",
+ "values": [
+  [
+   "Prompt",
+   "Quick to come and assess the job."
+  ],
+  [
+   "Tidy",
+   "Site left clean every day."
+  ],
+  [
+   "On budget",
+   "Done on time and to budget."
+  ]
+ ],
+ "contactHead": "Get a free quote",
+ "contactSub": "Tell Casey about the job and he'll get back to you. Or call 0487 868 423.",
+ "bandText": "Leaking roof or plumbing problem?",
+ "footerBlurb": "Plumbing and roofing on the Atherton Tablelands, QLD.",
+ "hours": [
+  [
+   "Monday",
+   "Opens 7:00am"
+  ],
+  [
+   "Emergencies",
+   "24/7 emergency plumbing"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "The work done was professional and to detail the service was fantastic. Would Highly recommend you guys to anyone.",
+   "who": "John",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Excellent service, incredibly professional, prompt, work completed to time and spot on to our budget needs.",
+   "who": "Ann-Marie",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Casey and his team did a fantastic job re-roofing our house in Kuranda.",
+   "who": "Marcus",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Casey was prompt, did a great job..left the site very clean and tidy..will be using him again for sure.",
+   "who": "Kristie",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Very reasonable pricing and guaranteed to get the job done right the first time.",
+   "who": "Tracey",
+   "src": "Localsearch"
+  },
+  {
+   "text": "He tidied up every day, and left no mess at the end of the week-long job.",
+   "who": "Rob",
+   "src": "Localsearch"
+  }
+ ],
+ "rating": 5.0,
+ "reviewCount": 9,
+ "ratingSource": "Localsearch",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "Roof or plumbing job",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "2px",
+  "btnRadius": "2px",
+  "h1max": "96px",
+  "logoRadius": 2,
+  "headTrack": "0.01em",
+  "headExtra": "",
+  "headWeight": "600",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#16201B",
+  "icon": "house",
+  "fontsQuery": "family=Teko:wght@500;600&family=Hind:wght@400;500;700",
+  "headFont": "'Teko',Impact,sans-serif",
+  "bodyFont": "'Hind',system-ui,sans-serif",
+  "bg": "#F4F5F1",
+  "surface": "#E3E8DF",
+  "ink": "#16201B",
+  "muted": "#56625B",
+  "line": "#D2DACE",
+  "brand": "#2F5D46",
+  "brand2": "#1E3F2F",
+  "accent": "#C8692C",
+  "onAccent": "#FFFFFF",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(15,28,22,.64)",
+  "footBg": "#16201B",
+  "footInk": "#B7C2BB",
+  "footHead": "#E58A4E",
+  "logoBg": "#C8692C",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "stripe",
+   "hero": "frame",
+   "stats": "ticker",
+   "services": "alt",
+   "why": "dark",
+   "gallery": "strip",
+   "reviews": "featured",
+   "hours": "mapbg",
+   "cta": "dark",
+   "footer": "bold",
+   "pagehead": "image",
+   "decor": "lines",
+   "btn": "arrow",
+   "order": "C",
+   "eyebrow": false
+  },
+  "hero": "frame"
+ },
+ "phoneIntl": "+61487868423"
+}

@@ -1,0 +1,281 @@
+{
+ "schemaType": "LocalBusiness",
+ "formButton": "Send enquiry",
+ "street": "",
+ "reviewsSub": "From Localsearch reviews.",
+ "slug": "bri-ant-pest-control-armidale",
+ "name": "Bri-Ant Pest Control",
+ "short": "Bri-Ant Pest Control",
+ "tag": "Pest control · Armidale NSW",
+ "ctaLabel": "Book a pest treatment",
+ "formHead": "Pest control enquiry",
+ "reviewsHead": "What Armidale customers say",
+ "suburb": "Armidale",
+ "state": "NSW",
+ "postcode": "2350",
+ "phone": "(02) 6772 5828",
+ "landline": true,
+ "topline": "Pest control & termite work in Armidale · Call (02) 6772 5828",
+ "addressLine": "Armidale NSW 2350 · mobile service",
+ "area": "Armidale and surrounding areas",
+ "areaShort": "Armidale",
+ "areaText": "Bri-Ant Pest Control services homes, schools and workplaces in Armidale and surrounding areas. Call (02) 6772 5828.",
+ "mapQuery": "Armidale NSW 2350",
+ "seoTitle": "Pest Control in Armidale NSW | Termites & Pests",
+ "metaDesc": "Bri-Ant Pest Control: general pest control, termite treatments and barriers, and timber pest inspections in Armidale NSW. 16 years trading. Call (02) 6772 5828.",
+ "ownerOrUs": "us",
+ "badge": [
+  "5.0★ on Localsearch",
+  "16 years trading"
+ ],
+ "hero": {
+  "title": "Pest control and termite protection in Armidale.",
+  "titleHtml": "Pests out.<br>Termites stopped.",
+  "lede": "General pest control, termite treatments and barriers, and timber pest inspections for homes, schools and workplaces around Armidale.",
+  "trust": [
+   "16 years trading",
+   "Termite accredited",
+   "Homes & businesses"
+  ]
+ },
+ "images": {
+  "hero": "1747659629851-a92bd71149f6",
+  "heroAlt": "Technician holding a spray unit",
+  "about": "1484154218962-a197022b5858",
+  "about2": "1583847268964-b28dc8f51f92",
+  "aboutAlt": "Clean, pest-free living room",
+  "gallery": [
+   "1502005097973-6a7082348e28",
+   "1541123437800-1bb1317badc2",
+   "1757387240036-d7eb9b096c40",
+   "1484154218962-a197022b5858",
+   "1583847268964-b28dc8f51f92",
+   "1747659629851-a92bd71149f6"
+  ]
+ },
+ "servicesHead": "Pest control services",
+ "servicesSub": "Residential, commercial and industrial, around Armidale.",
+ "services": [
+  {
+   "id": "general",
+   "title": "General pest control",
+   "img": "1484154218962-a197022b5858",
+   "short": "Cockroaches, ants, spiders, fleas, rodents.",
+   "long": "Cockroach, ant, flea, spider and rodent control for homes and businesses.",
+   "points": [
+    "Cockroaches & ants",
+    "Spiders & fleas",
+    "Rodents"
+   ]
+  },
+  {
+   "id": "termite",
+   "title": "Termite treatments",
+   "img": "1747659629851-a92bd71149f6",
+   "short": "Treatments using Termidor.",
+   "long": "Termite treatments using Termidor, by a termite-accredited operator.",
+   "points": [
+    "Termidor",
+    "Treatments",
+    "Accredited"
+   ]
+  },
+  {
+   "id": "barriers",
+   "title": "Termite barriers",
+   "img": "1541123437800-1bb1317badc2",
+   "short": "Pre-construction and Termseal.",
+   "long": "Pre-construction termite barriers and Termseal physical termite barrier installation.",
+   "points": [
+    "Pre-construction",
+    "Termseal",
+    "Physical barriers"
+   ]
+  },
+  {
+   "id": "inspections",
+   "title": "Timber pest inspections",
+   "img": "1583847268964-b28dc8f51f92",
+   "short": "Visual and pre-purchase.",
+   "long": "Visual timber pest inspections and pre-purchase pest inspections, using moisture meters.",
+   "points": [
+    "Pre-purchase",
+    "Visual inspections",
+    "Moisture meters"
+   ]
+  },
+  {
+   "id": "moth-bird",
+   "title": "Carpet moth & bird control",
+   "img": "1757387240036-d7eb9b096c40",
+   "short": "The less common pests.",
+   "long": "Carpet moth control and bird control.",
+   "points": [
+    "Carpet moth",
+    "Birds",
+    "Advice"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Schools & workplaces",
+   "img": "1502005097973-6a7082348e28",
+   "short": "Commercial and industrial.",
+   "long": "Pest control for schools, workplaces, commercial and industrial sites.",
+   "points": [
+    "Schools",
+    "Workplaces",
+    "Industrial"
+   ]
+  }
+ ],
+ "whyHead": "Why Armidale calls Bri-Ant",
+ "whyText": "16 years trading in Armidale. Customers mention prompt service, attention to detail, a clean and tidy job with no smell, and a great price.",
+ "why": [
+  "16 years trading",
+  "Licence 5072712",
+  "Termite accreditation 047914",
+  "Mobile service"
+ ],
+ "galleryHead": "Pest-free homes",
+ "gallerySub": "Homes, schools and workplaces.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Armidale and surrounding areas."
+  ],
+  [
+   "Do you do pre-purchase inspections?",
+   "Yes, pre-purchase and visual timber pest inspections."
+  ],
+  [
+   "Do you install termite barriers?",
+   "Yes, pre-construction barriers and Termseal physical barriers."
+  ],
+  [
+   "How do I pay?",
+   "Cash, EFT, EFTPOS, Mastercard and Visa."
+  ]
+ ],
+ "aboutHead": "About Bri-Ant Pest Control",
+ "aboutSub": "Pest control in Armidale for 16 years.",
+ "aboutParas": [
+  "Bri-Ant Pest Control is a pest control business in Armidale NSW that has been trading for 16 years.",
+  "It covers residential, commercial and industrial pest control for homes, schools and workplaces, from general pests to termite treatments, barriers and timber pest inspections. Licence 5072712, termite accreditation 047914.",
+  "Call (02) 6772 5828 to book."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Prompt",
+   "Always prompt service."
+  ],
+  [
+   "Detail",
+   "Super work ethic and attention to detail."
+  ],
+  [
+   "Clean",
+   "Clean and tidy, no smell."
+  ]
+ ],
+ "contactHead": "Book a pest treatment",
+ "contactSub": "Tell us about the pest problem and we'll get back to you. Or call (02) 6772 5828.",
+ "bandText": "Seeing pests or worried about termites?",
+ "footerBlurb": "Pest control and termite work in Armidale NSW.",
+ "hours": [
+  [
+   "Monday",
+   "Opens 8:00am"
+  ],
+  [
+   "Other days",
+   "Call to book"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Super work ethic and attention to detail, great job - thanks!",
+   "who": "Jane",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Amazing service clean and tidy, no smell and working well with the kill.",
+   "who": "Marnie",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Always prompt service and charge at a great price.",
+   "who": "Holly",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Thanks Anthony for the wonderful kill at our home.",
+   "who": "Jazmine",
+   "src": "Localsearch"
+  }
+ ],
+ "rating": 5.0,
+ "reviewCount": 5,
+ "ratingSource": "Localsearch",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "Pest / inspection",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "10px",
+  "btnRadius": "8px",
+  "h1max": "84px",
+  "logoRadius": 10,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "400",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FAF7F2",
+  "icon": "spider",
+  "fontsQuery": "family=Righteous&family=Karla:wght@400;500;700",
+  "headFont": "'Righteous',system-ui,sans-serif",
+  "bodyFont": "'Karla',system-ui,sans-serif",
+  "bg": "#FAF7F2",
+  "surface": "#F0E8DC",
+  "ink": "#1F1A14",
+  "muted": "#62584C",
+  "line": "#E4D8C8",
+  "brand": "#2E4A2A",
+  "brand2": "#1F331C",
+  "accent": "#E86A1C",
+  "onAccent": "#FFFFFF",
+  "headerInk": "#1F331C",
+  "overlay": "rgba(25,30,18,.66)",
+  "footBg": "#1F1A14",
+  "footInk": "#C9BFB2",
+  "footHead": "#F08A45",
+  "logoBg": "#2E4A2A",
+  "logoFg": "#F08A45",
+  "layout": {
+   "nav": "center",
+   "hero": "diagonal",
+   "stats": "none",
+   "services": "tiles",
+   "why": "splitR",
+   "gallery": "grid",
+   "reviews": "light",
+   "hours": "cards",
+   "cta": "band",
+   "footer": "grid",
+   "pagehead": "solid",
+   "decor": "dots",
+   "btn": "shadow",
+   "order": "E",
+   "eyebrow": true
+  },
+  "hero": "diagonal"
+ },
+ "phoneIntl": "+61267725828"
+}
