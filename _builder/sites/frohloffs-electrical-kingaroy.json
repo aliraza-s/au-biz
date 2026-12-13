@@ -1,0 +1,275 @@
+{
+ "street": "",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "What needs doing?",
+   "job"
+  ]
+ ],
+ "schemaType": "Electrician",
+ "formButton": "Send job details",
+ "reviewsSub": "From Localsearch reviews.",
+ "slug": "frohloffs-electrical-kingaroy",
+ "name": "Frohloff's Electrical",
+ "short": "Frohloff's Electrical",
+ "tag": "Electrician · Kingaroy QLD",
+ "ctaLabel": "Get a free quote",
+ "formHead": "Free electrical quote",
+ "reviewsHead": "What South Burnett customers say",
+ "suburb": "Kingaroy",
+ "state": "QLD",
+ "postcode": "4610",
+ "phone": "0458 111 131",
+ "topline": "South Burnett electrician · After-hours emergencies · Call Ryan 0458 111 131",
+ "addressLine": "Kingaroy QLD",
+ "area": "Kingaroy & the South Burnett",
+ "areaShort": "Kingaroy",
+ "areaText": "Frohloff's Electrical is a young local electrical business serving Kingaroy, Nanango, Wondai, Murgon, Yarraman, Goomeri, Blackbutt and the South Burnett. Call Ryan on 0458 111 131.",
+ "mapQuery": "Kingaroy QLD",
+ "seoTitle": "Electrician in Kingaroy & South Burnett | Frohloff's Electrical",
+ "metaDesc": "Frohloff's Electrical: Kingaroy electrician for homes, farms and businesses. Switchboards, rewires, smoke alarms, solar, test & tag and after-hours emergencies. Call 0458 111 131.",
+ "ownerOrUs": "Ryan",
+ "badge": [
+  "Licence 83144",
+  "After-hours emergencies"
+ ],
+ "facebook": "https://www.facebook.com/Frohloffselectrical/",
+ "instagram": "https://www.instagram.com/frohloffselectrical/",
+ "hero": {
+  "title": "Reliable electrical work across the South Burnett.",
+  "titleHtml": "Reliable sparky work<br>for the South Burnett.",
+  "lede": "Ryan and the team handle residential, commercial and industrial electrical work around Kingaroy, from smoke alarms and switchboard upgrades to sheds, underground power and after-hours emergencies. Free quotes.",
+  "trust": [
+   "Licensed contractor 83144",
+   "CEC solar accredited",
+   "Free quotes"
+  ]
+ },
+ "images": {
+  "hero": "1621905251189-08b45d6a269e",
+  "heroAlt": "Electrician working on wiring",
+  "about": "1758101755915-462eddc23f57",
+  "about2": "1576446468729-7674e99608f5",
+  "aboutAlt": "Electrician testing a switchboard",
+  "gallery": [
+   "1635335874521-7987db781153",
+   "1761507320645-b11a00bfcc34",
+   "1780034766312-73825064806c",
+   "1624397640148-949b1732bb0a",
+   "1544724569-5f546fd6f2b5",
+   "1783419752280-46a2073ef7dc"
+  ]
+ },
+ "servicesHead": "Electrical services",
+ "servicesSub": "Residential, commercial and industrial work around Kingaroy.",
+ "services": [
+  {
+   "id": "switchboards",
+   "title": "Switchboards & rewires",
+   "img": "1576446468729-7674e99608f5",
+   "short": "Upgrades and full rewires.",
+   "long": "Switchboard upgrades, safety switches and house rewires.",
+   "points": [
+    "Switchboard upgrades",
+    "Safety switches",
+    "House rewires"
+   ]
+  },
+  {
+   "id": "safety",
+   "title": "Smoke alarms & test and tag",
+   "img": "1635335874521-7987db781153",
+   "short": "Stay safe and compliant.",
+   "long": "Smoke alarm installs and test and tag.",
+   "points": [
+    "Smoke alarms",
+    "Test & tag",
+    "Safety checks"
+   ]
+  },
+  {
+   "id": "rural",
+   "title": "Sheds, poles & underground power",
+   "img": "1544724569-5f546fd6f2b5",
+   "short": "Power where you need it.",
+   "long": "Shed power, property poles and underground power runs.",
+   "points": [
+    "Shed power",
+    "Property poles",
+    "Underground power"
+   ]
+  },
+  {
+   "id": "appliances",
+   "title": "Ovens, hot water & aircon",
+   "img": "1780034766312-73825064806c",
+   "short": "Install and repair.",
+   "long": "Ovens and hot plates, hot water systems, air conditioning and refrigeration.",
+   "points": [
+    "Ovens & hot plates",
+    "Hot water",
+    "Air conditioning"
+   ]
+  },
+  {
+   "id": "lighting",
+   "title": "Lights, fans & data",
+   "img": "1761507320645-b11a00bfcc34",
+   "short": "Indoor and outdoor.",
+   "long": "Fans and lighting, plus TV, speaker and phone points.",
+   "points": [
+    "Lighting",
+    "Ceiling fans",
+    "TV & phone points"
+   ]
+  },
+  {
+   "id": "solar",
+   "title": "Solar",
+   "img": "1624397640148-949b1732bb0a",
+   "short": "CEC accredited.",
+   "long": "Solar work by a CEC accredited installer (A0321268).",
+   "points": [
+    "CEC accredited",
+    "Solar installs",
+    "Advice"
+   ]
+  }
+ ],
+ "whyHead": "Why the South Burnett calls Ryan",
+ "whyText": "A hardworking young local business that customers describe as easy to deal with, knowledgeable and tidy, with after-hours help when things go wrong.",
+ "why": [
+  "Licensed electrical contractor",
+  "Master Electricians member",
+  "After-hours emergency service",
+  "Free quotes"
+ ],
+ "galleryHead": "Electrical work",
+ "gallerySub": "Switchboards, lights, power and solar.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Kingaroy, Nanango, Wondai, Murgon, Yarraman, Goomeri, Blackbutt and the wider South Burnett."
+  ],
+  [
+   "Do you do after-hours work?",
+   "Yes, after-hours emergency service is available."
+  ],
+  [
+   "Do you work on farms and sheds?",
+   "Yes: shed power, property poles and underground power."
+  ],
+  [
+   "How do I get a quote?",
+   "Quotes are free. Call or text Ryan on 0458 111 131, or send the form."
+  ]
+ ],
+ "aboutHead": "About Frohloff's Electrical",
+ "aboutSub": "A young local electrical business in Kingaroy.",
+ "aboutParas": [
+  "Frohloff's Electrical is a reliable, hardworking young electrical business based in Kingaroy, trading for around 8 years.",
+  "Ryan and the team do residential, commercial and industrial work: rewires, switchboards, smoke alarms, hot water, aircon, sheds, underground power, solar and test and tag. The business holds Electrical Contractor's Licence 83144, CEC solar accreditation and Master Electricians membership.",
+  "Call or text 0458 111 131 for a free quote."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Easy to deal with",
+   "Clear schedule and fair estimates."
+  ],
+  [
+   "Knowledgeable",
+   "No job too big or small."
+  ],
+  [
+   "Tidy",
+   "Friendly, efficient and clean."
+  ]
+ ],
+ "contactHead": "Get a free electrical quote",
+ "contactSub": "Tell Ryan about the job and he'll get back to you. Or call 0458 111 131.",
+ "bandText": "Need a sparky in the South Burnett?",
+ "footerBlurb": "Electrician in Kingaroy and the South Burnett, QLD. Licence 83144.",
+ "hours": [
+  [
+   "Mon–Sun",
+   "Open 24 hours"
+  ],
+  [
+   "After hours",
+   "Emergency service"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "No job is too big or small and Ryan has a wealth of knowledge when it comes to everything electrical.",
+   "who": "John H"
+  },
+  {
+   "text": "I highly recommend Frohloff Electrical for electrical work.",
+   "who": "Daryll Peacock"
+  },
+  {
+   "text": "Just had smoke alarms fitted in compliance with the law.",
+   "who": "BIG D"
+  },
+  {
+   "text": "Exceptional service!",
+   "who": "Karla"
+  }
+ ],
+ "theme": {
+  "radius": "6px",
+  "btnRadius": "4px",
+  "h1max": "88px",
+  "logoRadius": 4,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "800",
+  "onBrand": "#FFFFFF",
+  "icon": "bulb",
+  "fontsQuery": "family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;700",
+  "headFont": "'Barlow Condensed',system-ui,sans-serif",
+  "bodyFont": "'Barlow',system-ui,sans-serif",
+  "bg": "#F6F5F2",
+  "surface": "#ECE9E3",
+  "ink": "#1B1D21",
+  "muted": "#5A5F66",
+  "line": "#DDD8CF",
+  "brand": "#E8590C",
+  "brand2": "#B8440A",
+  "accent": "#1B1D21",
+  "onAccent": "#FFFFFF",
+  "headerBg": "#1B1D21",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(20,20,22,.66)",
+  "footBg": "#131417",
+  "footInk": "#B9BBC0",
+  "footHead": "#FF8A3D",
+  "logoBg": "#E8590C",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "center",
+   "hero": "diagonal",
+   "stats": "pills",
+   "services": "list",
+   "why": "band",
+   "gallery": "tilt",
+   "reviews": "light",
+   "hours": "mapbg",
+   "cta": "card",
+   "footer": "simple",
+   "pagehead": "light",
+   "decor": "lines",
+   "btn": "arrow",
+   "order": "D",
+   "eyebrow": true
+  },
+  "hero": "diagonal"
+ },
+ "phoneIntl": "+61458111131"
+}

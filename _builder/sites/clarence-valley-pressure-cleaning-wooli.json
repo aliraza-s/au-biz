@@ -1,0 +1,274 @@
+{
+ "street": "",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "What needs doing?",
+   "job"
+  ]
+ ],
+ "schemaType": "HomeAndConstructionBusiness",
+ "formButton": "Send job details",
+ "reviewsSub": "From Localsearch reviews.",
+ "slug": "clarence-valley-pressure-cleaning-wooli",
+ "name": "Clarence Valley Pressure Cleaning",
+ "short": "Clarence Valley Pressure Cleaning",
+ "tag": "Pressure cleaning · Clarence Valley NSW",
+ "ctaLabel": "Get a cleaning quote",
+ "formHead": "Pressure cleaning quote",
+ "reviewsHead": "What Clarence Valley customers say",
+ "suburb": "Wooli",
+ "state": "NSW",
+ "postcode": "2462",
+ "phone": "0418 224 880",
+ "topline": "Pressure cleaning across the Clarence Valley · 20+ years · Call Dean 0418 224 880",
+ "addressLine": "347 North St, Wooli NSW 2462",
+ "area": "the Clarence Valley",
+ "areaShort": "Clarence Valley",
+ "areaText": "Clarence Valley Pressure Cleaning is based in Wooli and has served homes and businesses in the Clarence Valley region for more than 20 years. Call Dean on 0418 224 880.",
+ "mapQuery": "347 North St, Wooli NSW 2462",
+ "seoTitle": "Pressure Cleaning in the Clarence Valley NSW | House Washing, Roofs & Driveways",
+ "metaDesc": "Clarence Valley Pressure Cleaning: house washing, brick cleaning, roof and gutter cleaning, driveways, graffiti removal and commercial cleans. 20+ years. Call 0418 224 880.",
+ "ownerOrUs": "Dean",
+ "badge": [
+  "20+ years",
+  "Clarence Valley"
+ ],
+ "facebook": "https://www.facebook.com/Clarence-Valley-Pressure-Cleaning-442719996196238/",
+ "hero": {
+  "title": "House washing, roofs and driveways, back to clean.",
+  "titleHtml": "Back to clean.<br>Walls, roofs, paths.",
+  "lede": "Clarence Valley Pressure Cleaning washes house exteriors, bricks, roofs, gutters, paths and driveways for homes and businesses, and handles graffiti removal and commercial building cleans. More than 20 years in the Clarence Valley.",
+  "trust": [
+   "20+ years",
+   "Homes & businesses",
+   "Well-maintained equipment"
+  ]
+ },
+ "images": {
+  "hero": "1677956787377-a0f32c0974af",
+  "heroAlt": "Man using a pressure washer",
+  "about": "1581883579507-019c44b711cb",
+  "about2": "1610891170442-79392fc76493",
+  "aboutAlt": "Pressure cleaning a surface",
+  "gallery": [
+   "1718152521364-b9655b8a7926",
+   "1652829069807-95a2f6d1a601",
+   "1611288875785-f62fb9b044a7",
+   "1734475318787-b2b737296469",
+   "1718152470408-cfeebeb6b9fc",
+   "1763026227930-ec2c91d4e7f2"
+  ]
+ },
+ "servicesHead": "Pressure cleaning services",
+ "servicesSub": "Homes and businesses across the Clarence Valley.",
+ "services": [
+  {
+   "id": "house",
+   "title": "Exterior house washing",
+   "img": "1677956787377-a0f32c0974af",
+   "short": "Whole-house washes.",
+   "long": "Exterior house washes, including prep for house painting.",
+   "points": [
+    "House exteriors",
+    "Pre-paint prep",
+    "Shade sails"
+   ]
+  },
+  {
+   "id": "roofs",
+   "title": "Roof & gutter cleaning",
+   "img": "1611288875785-f62fb9b044a7",
+   "short": "Roofs and gutters.",
+   "long": "Roof cleaning, gutter cleaning and gutter maintenance.",
+   "points": [
+    "Roof cleaning",
+    "Gutters",
+    "Maintenance"
+   ]
+  },
+  {
+   "id": "driveways",
+   "title": "Driveways & paths",
+   "img": "1652829069807-95a2f6d1a601",
+   "short": "Concrete come up clean.",
+   "long": "Cement, driveway and path cleaning.",
+   "points": [
+    "Driveways",
+    "Paths",
+    "Cement"
+   ]
+  },
+  {
+   "id": "brick",
+   "title": "Brick cleaning",
+   "img": "1734475318787-b2b737296469",
+   "short": "Brickwork refreshed.",
+   "long": "Brick cleaning for homes and businesses.",
+   "points": [
+    "Brick walls",
+    "Fences",
+    "Exteriors"
+   ]
+  },
+  {
+   "id": "graffiti",
+   "title": "Graffiti removal",
+   "img": "1718152521364-b9655b8a7926",
+   "short": "Gone, fast.",
+   "long": "Graffiti removal for businesses and buildings.",
+   "points": [
+    "Walls",
+    "Shopfronts",
+    "Public areas"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Commercial buildings",
+   "img": "1763026227930-ec2c91d4e7f2",
+   "short": "Business premises.",
+   "long": "Commercial building cleaning.",
+   "points": [
+    "Buildings",
+    "Shopfronts",
+    "Industrial"
+   ]
+  }
+ ],
+ "whyHead": "Why the Clarence Valley calls Dean",
+ "whyText": "Customers call the work professional and prompt, top quality and great value, and say Dean responds right away.",
+ "why": [
+  "More than 20 years' experience",
+  "Regularly maintained equipment",
+  "Homes and businesses",
+  "Responds right away"
+ ],
+ "galleryHead": "Cleaning work",
+ "gallerySub": "Houses, roofs, bricks and concrete.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "The Clarence Valley region, based in Wooli."
+  ],
+  [
+   "Do you clean roofs?",
+   "Yes, roof and gutter cleaning."
+  ],
+  [
+   "Can you wash my house before it's painted?",
+   "Yes, prep for house painting is one of the services."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text Dean on 0418 224 880, or send the form."
+  ]
+ ],
+ "aboutHead": "About Clarence Valley Pressure Cleaning",
+ "aboutSub": "Dean and the team, based in Wooli.",
+ "aboutParas": [
+  "Clarence Valley Pressure Cleaning has served homes and businesses in the Clarence Valley region for more than 20 years, from a base in Wooli.",
+  "The team does exterior house washes, brick cleaning, roof and gutter work, paths and driveways, plus graffiti removal and commercial building cleans, with regularly maintained equipment.",
+  "Call or text Dean on 0418 224 880 for a quote."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Professional",
+   "Top quality jobs."
+  ],
+  [
+   "Prompt",
+   "Dean responds right away."
+  ],
+  [
+   "Great value",
+   "Fair for the work done."
+  ]
+ ],
+ "contactHead": "Get a pressure cleaning quote",
+ "contactSub": "Tell Dean what needs a clean and he'll get back to you. Or call 0418 224 880.",
+ "bandText": "Time to bring the house back to clean?",
+ "footerBlurb": "Pressure cleaning for homes and businesses in the Clarence Valley, NSW.",
+ "hours": [
+  [
+   "Opens",
+   "7:30am"
+  ],
+  [
+   "Quotes",
+   "Call or text Dean"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Professional. Top quality job. Great value. Highly recommended.",
+   "who": "Norm Trudgett"
+  },
+  {
+   "text": "Just got my whole house exterior pressure cleaned, all broken tiles replaced.",
+   "who": "Steve"
+  },
+  {
+   "text": "Dean responded right away & arrangements have been made to complete the job required. Thank you",
+   "who": "Sheila Foley"
+  },
+  {
+   "text": "Professional & Prompt",
+   "who": "Shanea Young"
+  }
+ ],
+ "theme": {
+  "radius": "20px",
+  "btnRadius": "14px",
+  "h1max": "78px",
+  "logoRadius": 16,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "800",
+  "onBrand": "#FFFFFF",
+  "icon": "spraygun",
+  "fontsQuery": "family=Outfit:wght@600;800&family=Mulish:wght@400;600;700",
+  "headFont": "'Outfit',system-ui,sans-serif",
+  "bodyFont": "'Mulish',system-ui,sans-serif",
+  "bg": "#F4F8FC",
+  "surface": "#E2ECF7",
+  "ink": "#0B1F33",
+  "muted": "#4B6075",
+  "line": "#CCDCEC",
+  "brand": "#0A5DA8",
+  "brand2": "#08447C",
+  "accent": "#B8E14A",
+  "onAccent": "#0B1F33",
+  "headerBg": "#0A5DA8",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(6,32,60,.6)",
+  "footBg": "#071C33",
+  "footInk": "#A7BCD2",
+  "footHead": "#B8E14A",
+  "logoBg": "#B8E14A",
+  "logoFg": "#0B1F33",
+  "layout": {
+   "nav": "stripe",
+   "hero": "overlay",
+   "stats": "none",
+   "services": "bento",
+   "why": "dark",
+   "gallery": "strip",
+   "reviews": "cards",
+   "hours": "cards",
+   "cta": "band",
+   "footer": "grid",
+   "pagehead": "image",
+   "decor": "grid",
+   "btn": "flat",
+   "order": "C",
+   "eyebrow": false
+  },
+  "hero": "overlay"
+ },
+ "phoneIntl": "+61418224880"
+}

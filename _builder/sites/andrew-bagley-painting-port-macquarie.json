@@ -1,0 +1,279 @@
+{
+ "street": "",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "What needs doing?",
+   "job"
+  ]
+ ],
+ "schemaType": "HousePainter",
+ "formButton": "Send job details",
+ "reviewsSub": "From Localsearch reviews.",
+ "slug": "andrew-bagley-painting-port-macquarie",
+ "name": "Andrew Bagley Professional Painting",
+ "short": "Andrew Bagley Painting",
+ "tag": "Painter · Port Macquarie NSW",
+ "ctaLabel": "Get a free quote",
+ "formHead": "Free painting quote",
+ "reviewsHead": "What Port Macquarie clients say",
+ "suburb": "Port Macquarie",
+ "state": "NSW",
+ "postcode": "2444",
+ "phone": "0411 366 963",
+ "topline": "Residential painter in Port Macquarie · Free quotes · Call Andrew 0411 366 963",
+ "addressLine": "Port Macquarie NSW",
+ "area": "Port Macquarie & surrounds",
+ "areaShort": "Port Macquarie",
+ "areaText": "Andrew Bagley Professional Painting is a residential painting contractor serving Port Macquarie and surrounding areas. Call Andrew on 0411 366 963.",
+ "mapQuery": "Port Macquarie NSW",
+ "seoTitle": "Painter in Port Macquarie NSW | Andrew Bagley Professional Painting",
+ "metaDesc": "Andrew Bagley Professional Painting: Port Macquarie house painter for repaints, decorative finishes, wallpapering, roof painting and colour consultations. Free quotes on 0411 366 963.",
+ "ownerOrUs": "Andrew",
+ "badge": [
+  "Free quotes",
+  "Colour consultant"
+ ],
+ "facebook": "https://www.facebook.com/andrewbagleypainting",
+ "instagram": "https://www.instagram.com/andrewbagleydecor",
+ "hero": {
+  "title": "Quality repaints and decorative finishes in Port Macquarie.",
+  "titleHtml": "A quality paint job,<br>done efficiently.",
+  "lede": "Andrew Bagley is a residential painting contractor offering repaints, decorative finishes, wallpapering, roof painting, colour consultations and property maintenance around Port Macquarie, using Wattyl and Dulux paints.",
+  "trust": [
+   "Licence 159260C",
+   "Certified colour consultant",
+   "Wattyl & Dulux"
+  ]
+ },
+ "images": {
+  "hero": "1774199496664-a9690967be5a",
+  "heroAlt": "Freshly painted living room",
+  "about": "1742900280861-32bed068938b",
+  "about2": "1599619585752-c3edb42a414c",
+  "aboutAlt": "Painter on a ladder",
+  "gallery": [
+   "1562259949-e8e7689d7828",
+   "1693985120993-e9b203ce7631",
+   "1574359411659-15573a27fd0c",
+   "1525909002-1b05e0c869d8",
+   "1564078516393-cf04bd966897",
+   "1580587771525-78b9dba3b914"
+  ]
+ },
+ "servicesHead": "Painting services",
+ "servicesSub": "Homes, units and offices around Port Macquarie.",
+ "services": [
+  {
+   "id": "repaints",
+   "title": "Interior & exterior repaints",
+   "img": "1693985120993-e9b203ce7631",
+   "short": "Homes, units and offices.",
+   "long": "Re-painting of homes, units and offices, inside and out.",
+   "points": [
+    "Interiors",
+    "Exteriors",
+    "Unit repaints"
+   ]
+  },
+  {
+   "id": "decorative",
+   "title": "Decorative finishes & wallpaper",
+   "img": "1525909002-1b05e0c869d8",
+   "short": "Feature walls and paper.",
+   "long": "Decorative finishes and wallpapering.",
+   "points": [
+    "Decorative finishes",
+    "Wallpapering",
+    "Feature walls"
+   ]
+  },
+  {
+   "id": "roofs",
+   "title": "Roof painting",
+   "img": "1580587771525-78b9dba3b914",
+   "short": "Freshen up the roof.",
+   "long": "Roof painting and protective coatings.",
+   "points": [
+    "Roof painting",
+    "Protective coatings",
+    "Prep"
+   ]
+  },
+  {
+   "id": "colour",
+   "title": "Colour consultations",
+   "img": "1562259949-e8e7689d7828",
+   "short": "Certified colour consultant.",
+   "long": "Colour consultations from a certified colour consultant.",
+   "points": [
+    "Colour schemes",
+    "Advice",
+    "Wattyl & Dulux"
+   ]
+  },
+  {
+   "id": "floors",
+   "title": "Decks, floors & driveways",
+   "img": "1574359411659-15573a27fd0c",
+   "short": "Outdoor surfaces.",
+   "long": "Deck painting, floor staining, driveway painting and concrete resurfacing.",
+   "points": [
+    "Decks",
+    "Floor staining",
+    "Driveways"
+   ]
+  },
+  {
+   "id": "repairs",
+   "title": "Plaster & crack repairs",
+   "img": "1564078516393-cf04bd966897",
+   "short": "Prep done properly.",
+   "long": "Plaster repairs, crack repairs and property maintenance.",
+   "points": [
+    "Plaster repairs",
+    "Crack repairs",
+    "Maintenance"
+   ]
+  }
+ ],
+ "whyHead": "Why Port Macquarie calls Andrew",
+ "whyText": "Clients mention great workmanship, professional work and efficient service, from unit repaints to offices.",
+ "why": [
+  "Licensed painter, 159260C",
+  "Certified colour consultant",
+  "Mobile service, free quotes",
+  "9 years trading"
+ ],
+ "galleryHead": "Painting work",
+ "gallerySub": "Repaints, colour and finishes.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Port Macquarie and surrounding areas."
+  ],
+  [
+   "What paint do you use?",
+   "Wattyl and Dulux, with other brands on request."
+  ],
+  [
+   "Can you help choose colours?",
+   "Yes, Andrew is a certified colour consultant."
+  ],
+  [
+   "How do I get a quote?",
+   "Quotes are free. Call or text Andrew on 0411 366 963, or send the form."
+  ]
+ ],
+ "aboutHead": "About Andrew Bagley Professional Painting",
+ "aboutSub": "Andrew, residential painter in Port Macquarie.",
+ "aboutParas": [
+  "Andrew Bagley Professional Painting is a residential painting contractor in Port Macquarie, trading for around 9 years. Licence 159260C.",
+  "Andrew offers repaints, decorative finishes, wallpapering, roof painting, colour consultations and property maintenance, using Wattyl and Dulux paints or other brands on request.",
+  "Call or text 0411 366 963 for a free quote."
+ ],
+ "valuesHead": "How Andrew works",
+ "values": [
+  [
+   "Quality",
+   "Great workmanship on every repaint."
+  ],
+  [
+   "Efficient",
+   "Gets the job done."
+  ],
+  [
+   "Professional",
+   "Homes, units and offices."
+  ]
+ ],
+ "contactHead": "Get a free painting quote",
+ "contactSub": "Tell Andrew about the job and he'll get back to you. Or call 0411 366 963.",
+ "bandText": "Ready for a fresh coat in Port Macquarie?",
+ "footerBlurb": "Residential painting contractor in Port Macquarie, NSW. Licence 159260C.",
+ "hours": [
+  [
+   "Opens",
+   "7:30am"
+  ],
+  [
+   "Quotes",
+   "Call or text Andrew"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "A quality paint job and efficient service. Highly Recommend.",
+   "who": "Fiona Turner"
+  },
+  {
+   "text": "Great workmanship for our unit repaint.",
+   "who": "Johan"
+  },
+  {
+   "text": "Great service and Support from Andrew and Team.",
+   "who": "Ray White Real Estate"
+  },
+  {
+   "text": "Thank you Andrew for your services painting our office.",
+   "who": "Ventum"
+  },
+  {
+   "text": "Thank you for the professional work.",
+   "who": "Bec F"
+  }
+ ],
+ "theme": {
+  "radius": "4px",
+  "btnRadius": "2px",
+  "h1max": "78px",
+  "logoRadius": 50,
+  "headTrack": "-0.01em",
+  "headExtra": "",
+  "headWeight": "800",
+  "onBrand": "#FFFFFF",
+  "icon": "brush",
+  "fontsQuery": "family=Playfair+Display:wght@600;800&family=Manrope:wght@400;600;700",
+  "headFont": "'Playfair Display',Georgia,serif",
+  "bodyFont": "'Manrope',system-ui,sans-serif",
+  "bg": "#FBF7EF",
+  "surface": "#F1E9DA",
+  "ink": "#1F2A26",
+  "muted": "#5E6A64",
+  "line": "#E3D8C3",
+  "brand": "#2F5D50",
+  "brand2": "#1E4037",
+  "accent": "#E3A72F",
+  "onAccent": "#1F2A26",
+  "headerBg": "#FBF7EF",
+  "headerInk": "#1E4037",
+  "overlay": "rgba(20,40,34,.6)",
+  "footBg": "#1B302A",
+  "footInk": "#C3CEC8",
+  "footHead": "#E3A72F",
+  "logoBg": "#2F5D50",
+  "logoFg": "#FBF7EF",
+  "layout": {
+   "nav": "split",
+   "hero": "mosaic",
+   "stats": "strip",
+   "services": "alt",
+   "why": "stackimg",
+   "gallery": "grid",
+   "reviews": "featured",
+   "hours": "grid",
+   "cta": "band",
+   "footer": "bold",
+   "pagehead": "solid",
+   "decor": "blob",
+   "btn": "flat",
+   "order": "E",
+   "eyebrow": true
+  },
+  "hero": "mosaic"
+ },
+ "phoneIntl": "+61411366963"
+}

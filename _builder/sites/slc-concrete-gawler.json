@@ -1,0 +1,272 @@
+{
+ "street": "",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "What needs doing?",
+   "job"
+  ]
+ ],
+ "schemaType": "GeneralContractor",
+ "formButton": "Send job details",
+ "reviewsSub": "From Google reviews.",
+ "rating": 5,
+ "reviewCount": 16,
+ "ratingSource": "Google",
+ "slug": "slc-concrete-gawler",
+ "name": "SLC Concrete",
+ "short": "SLC Concrete",
+ "tag": "Concreter · Gawler & northern Adelaide SA",
+ "ctaLabel": "Get a concrete quote",
+ "formHead": "Concrete quote",
+ "reviewsHead": "What customers say",
+ "suburb": "Gawler",
+ "state": "SA",
+ "postcode": "5118",
+ "phone": "0421 950 658",
+ "topline": "Family-owned concreters · 15+ years · Call Glenn 0421 950 658",
+ "addressLine": "Gawler & northern Adelaide SA",
+ "area": "Gawler & Adelaide",
+ "areaShort": "Gawler",
+ "areaText": "SLC Concrete services Gawler, Elizabeth, Munno Para, Paralowie, Pooraka, Woodville, Lockleys, Grange, Glynde, Tanunda and Adelaide. Call Glenn on 0421 950 658.",
+ "mapQuery": "Gawler SA",
+ "seoTitle": "Concreter in Gawler & Adelaide SA | SLC Concrete",
+ "metaDesc": "SLC Concrete: family-owned concreters with 15+ years' experience. Driveways, pool surrounds, shed slabs and garden edging in exposed aggregate, coloured and plain concrete. Call 0421 950 658.",
+ "ownerOrUs": "Glenn",
+ "badge": [
+  "5.0★ Google",
+  "16 reviews"
+ ],
+ "hero": {
+  "title": "Driveways, slabs and pool surrounds, poured right.",
+  "titleHtml": "Concrete,<br>poured right.",
+  "lede": "SLC Concrete is a family-owned business with over 15 years' experience in residential and commercial concreting: driveways, pool surrounds, shed slabs and garden edging in exposed aggregate, coloured and traditional finishes.",
+  "trust": [
+   "Family-owned",
+   "15+ years",
+   "Homes & commercial"
+  ]
+ },
+ "images": {
+  "hero": "1652829069807-95a2f6d1a601",
+  "heroAlt": "Finished concrete driveway",
+  "about": "1605117882932-f9e32b03fea9",
+  "about2": "1621272156568-7306716648df",
+  "aboutAlt": "Concreter at work",
+  "gallery": [
+   "1738193830098-2d92352a1856",
+   "1623358519330-00f61d89396b",
+   "1700689807667-82630348b301",
+   "1579724175242-0204ecac28cb",
+   "1565626424178-c699f6601afd",
+   "1621272156568-7306716648df"
+  ]
+ },
+ "servicesHead": "Concreting services",
+ "servicesSub": "Residential and commercial work across Gawler and Adelaide.",
+ "services": [
+  {
+   "id": "driveways",
+   "title": "Driveways",
+   "img": "1738193830098-2d92352a1856",
+   "short": "Built to last.",
+   "long": "Concrete driveways for homes and businesses.",
+   "points": [
+    "New driveways",
+    "Replacements",
+    "Crossovers"
+   ]
+  },
+  {
+   "id": "finishes",
+   "title": "Exposed aggregate & coloured",
+   "img": "1652829069807-95a2f6d1a601",
+   "short": "Pick your finish.",
+   "long": "Exposed aggregate, coloured and traditional concrete finishes.",
+   "points": [
+    "Exposed aggregate",
+    "Coloured",
+    "Plain"
+   ]
+  },
+  {
+   "id": "pools",
+   "title": "Pool surrounds",
+   "img": "1579724175242-0204ecac28cb",
+   "short": "Around the pool.",
+   "long": "Concrete pool surrounds.",
+   "points": [
+    "Pool surrounds",
+    "Paths",
+    "Entertaining areas"
+   ]
+  },
+  {
+   "id": "slabs",
+   "title": "Shed slabs",
+   "img": "1623358519330-00f61d89396b",
+   "short": "Solid bases.",
+   "long": "Shed slabs and commercial concreting.",
+   "points": [
+    "Shed slabs",
+    "Commercial",
+    "Car parks"
+   ]
+  },
+  {
+   "id": "edging",
+   "title": "Garden edging",
+   "img": "1700689807667-82630348b301",
+   "short": "Neat borders.",
+   "long": "Concrete garden edging.",
+   "points": [
+    "Garden edging",
+    "Borders",
+    "Paths"
+   ]
+  },
+  {
+   "id": "cutting",
+   "title": "Concrete cutting",
+   "img": "1565626424178-c699f6601afd",
+   "short": "Clean cuts.",
+   "long": "Concrete cutting.",
+   "points": [
+    "Cutting",
+    "Prep",
+    "Repairs"
+   ]
+  }
+ ],
+ "whyHead": "Why customers choose SLC",
+ "whyText": "Customers say Glenn and his team did an amazing job, with exceptional communication and speed.",
+ "why": [
+  "Family-owned business",
+  "Over 15 years' experience",
+  "5.0★ from 16 Google reviews",
+  "Residential & commercial"
+ ],
+ "galleryHead": "Concrete work",
+ "gallerySub": "Driveways, slabs and finishes.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Gawler, Elizabeth, Munno Para, Paralowie, Pooraka, Woodville, Lockleys, Grange, Glynde, Tanunda and Adelaide."
+  ],
+  [
+   "What finishes do you offer?",
+   "Exposed aggregate, coloured and traditional concrete."
+  ],
+  [
+   "Do you do commercial work?",
+   "Yes, residential and commercial concreting."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text Glenn on 0421 950 658, or send the form."
+  ]
+ ],
+ "aboutHead": "About SLC Concrete",
+ "aboutSub": "A family-owned concreting business.",
+ "aboutParas": [
+  "SLC Concrete is a family-owned business with over 15 years' experience, serving Gawler and Adelaide.",
+  "Glenn and the team do residential and commercial concreting, including driveways, pool surrounds, shed slabs and garden edging, in exposed aggregate, coloured and traditional finishes.",
+  "Call or text 0421 950 658 for a quote."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Communication",
+   "Customers call it exceptional."
+  ],
+  [
+   "Speed",
+   "Jobs done efficiently."
+  ],
+  [
+   "Family-owned",
+   "15+ years in concrete."
+  ]
+ ],
+ "contactHead": "Get a concrete quote",
+ "contactSub": "Tell Glenn about the job and he'll get back to you. Or call 0421 950 658.",
+ "bandText": "Planning a driveway or slab?",
+ "footerBlurb": "Family-owned concreters serving Gawler and Adelaide, SA.",
+ "hours": [
+  [
+   "Mon–Fri",
+   "7:00am – 4:00pm"
+  ],
+  [
+   "Saturday",
+   "7:00am – 2:00pm"
+  ],
+  [
+   "Sunday",
+   "Closed"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Glenn and his team did an amazing job with putting down our concrete.",
+   "who": "Chloe French"
+  },
+  {
+   "text": "Communication and speed of job was exceptional.",
+   "who": "Mel Veeken"
+  }
+ ],
+ "theme": {
+  "radius": "8px",
+  "btnRadius": "6px",
+  "h1max": "96px",
+  "logoRadius": 6,
+  "headTrack": "0.01em",
+  "headExtra": "",
+  "headWeight": "900",
+  "onBrand": "#FFFFFF",
+  "icon": "screed",
+  "fontsQuery": "family=Big+Shoulders+Display:wght@700;900&family=Inter:wght@400;500;700",
+  "headFont": "'Big Shoulders Display',system-ui,sans-serif",
+  "bodyFont": "'Inter',system-ui,sans-serif",
+  "bg": "#F4F1EC",
+  "surface": "#E7E2D9",
+  "ink": "#22262A",
+  "muted": "#5F646A",
+  "line": "#D8D1C4",
+  "brand": "#3D4248",
+  "brand2": "#24282C",
+  "accent": "#E4572E",
+  "onAccent": "#FFFFFF",
+  "headerBg": "#F4F1EC",
+  "headerInk": "#24282C",
+  "overlay": "rgba(30,32,35,.62)",
+  "footBg": "#1E2124",
+  "footInk": "#B4B7BB",
+  "footHead": "#E4572E",
+  "logoBg": "#E4572E",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "pill",
+   "hero": "frame",
+   "stats": "strip",
+   "services": "cards",
+   "why": "split",
+   "gallery": "bento",
+   "reviews": "cards",
+   "hours": "mapbg",
+   "cta": "dark",
+   "footer": "bold",
+   "pagehead": "light",
+   "decor": "none",
+   "btn": "shadow",
+   "order": "F",
+   "eyebrow": true
+  },
+  "hero": "frame"
+ },
+ "phoneIntl": "+61421950658"
+}
