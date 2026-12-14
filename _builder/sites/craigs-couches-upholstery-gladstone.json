@@ -1,0 +1,265 @@
+{
+ "street": "",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "What needs cleaning?",
+   "job"
+  ]
+ ],
+ "formButton": "Request a quote",
+ "reviewsSub": "From Localsearch reviews.",
+ "schemaType": "HomeAndConstructionBusiness",
+ "rating": 5,
+ "reviewCount": 11,
+ "ratingSource": "Localsearch",
+ "facebook": "https://www.facebook.com/craigscouchesandupholsterycleaning",
+ "slug": "craigs-couches-upholstery-gladstone",
+ "name": "Craig's Complete Couches & Upholstery Cleaning",
+ "short": "Craig's Couches",
+ "tag": "Couch, upholstery & carpet cleaning · Gladstone QLD",
+ "ctaLabel": "Get a cleaning quote",
+ "formHead": "Cleaning quote",
+ "reviewsHead": "Lounges brought back to life",
+ "suburb": "Gladstone",
+ "state": "QLD",
+ "postcode": "4680",
+ "phone": "0452 054 542",
+ "topline": "Couch & upholstery cleaning in Gladstone · Call Craig 0452 054 542",
+ "addressLine": "Gladstone QLD 4680",
+ "area": "Gladstone",
+ "areaShort": "Gladstone",
+ "areaText": "Craig cleans couches, upholstery, carpets, rugs and cars for homes around Gladstone, including Clinton, Barney Point, Kin Kora, Telina and Toolooa. Call 0452 054 542.",
+ "mapQuery": "Gladstone QLD 4680",
+ "seoTitle": "Couch & Upholstery Cleaning Gladstone | Craig's Complete Couches",
+ "metaDesc": "Craig's Complete Couches & Upholstery Cleaning, Gladstone QLD: couch, upholstery, carpet, rug and car cleaning. 5.0★ from 11 Localsearch reviews. Call 0452 054 542.",
+ "ownerOrUs": "Craig",
+ "hero": {
+  "title": "Couches that look and smell like new again.",
+  "titleHtml": "Your couch,<br>fresh again.",
+  "lede": "Craig's Complete Couches & Upholstery Cleaning cleans lounges, upholstery, carpets, rugs and car interiors around Gladstone, and customers say their lounges come up looking and smelling amazing.",
+  "trust": [
+   "5.0★ Localsearch",
+   "Couches & upholstery",
+   "Carpets & rugs"
+  ]
+ },
+ "images": {
+  "hero": "1686178827149-6d55c72d81df",
+  "heroAlt": "Upholstered couch being cleaned",
+  "about": "1600166898405-da9535204843",
+  "about2": "1527515637462-cff94eecc1ac",
+  "aboutAlt": "Cleaning fabric",
+  "gallery": [
+   "1686178827149-6d55c72d81df",
+   "1534889156217-d643df14f14a",
+   "1527515637462-cff94eecc1ac",
+   "1580256081112-e49377338b7f",
+   "1549637642-90187f64f420",
+   "1600166898405-da9535204843"
+  ]
+ },
+ "servicesHead": "What Craig cleans",
+ "servicesSub": "Couches, upholstery, carpets, rugs and cars around Gladstone.",
+ "services": [
+  {
+   "id": "couches",
+   "title": "Couch cleaning",
+   "img": "1686178827149-6d55c72d81df",
+   "short": "Lounges refreshed.",
+   "long": "Deep cleaning for fabric couches and lounges.",
+   "points": [
+    "Lounges",
+    "Sofas",
+    "Recliners"
+   ]
+  },
+  {
+   "id": "upholstery",
+   "title": "Upholstery cleaning",
+   "img": "1600166898405-da9535204843",
+   "short": "Fabric furniture.",
+   "long": "Upholstery cleaning for chairs and fabric furniture.",
+   "points": [
+    "Dining chairs",
+    "Armchairs",
+    "Fabric furniture"
+   ]
+  },
+  {
+   "id": "carpets",
+   "title": "Carpet cleaning",
+   "img": "1527515637462-cff94eecc1ac",
+   "short": "Fresh floors.",
+   "long": "Carpet cleaning for homes.",
+   "points": [
+    "Lounge rooms",
+    "Bedrooms",
+    "Hallways"
+   ]
+  },
+  {
+   "id": "rugs",
+   "title": "Rug cleaning",
+   "img": "1534889156217-d643df14f14a",
+   "short": "Rugs revived.",
+   "long": "Rug cleaning.",
+   "points": [
+    "Floor rugs",
+    "Runners",
+    "Mats"
+   ]
+  },
+  {
+   "id": "cars",
+   "title": "Car cleaning",
+   "img": "1549637642-90187f64f420",
+   "short": "Seats & interiors.",
+   "long": "Car cleaning.",
+   "points": [
+    "Car seats",
+    "Interiors",
+    "Carpets"
+   ]
+  }
+ ],
+ "whyHead": "Why Gladstone books Craig",
+ "whyText": "Reviewers keep mentioning the same things: attention to detail, friendly, polite service, and lounges that look and smell amazing afterwards.",
+ "why": [
+  "5.0★ from 11 Localsearch reviews",
+  "Attention to detail",
+  "Friendly & punctual",
+  "Cash, EFTPOS & card"
+ ],
+ "galleryHead": "Fresh results",
+ "gallerySub": "Couches, carpets and rugs.",
+ "faq": [
+  [
+   "What do you clean?",
+   "Couches, upholstery, carpets, rugs and cars."
+  ],
+  [
+   "What areas do you cover?",
+   "Gladstone and nearby suburbs like Clinton, Barney Point, Kin Kora, Telina and Toolooa."
+  ],
+  [
+   "How can I pay?",
+   "Cash, EFT, EFTPOS, Mastercard and Visa."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text Craig on 0452 054 542, or send the form."
+  ]
+ ],
+ "aboutHead": "About Craig's Couches",
+ "aboutSub": "A local Gladstone cleaning business.",
+ "aboutParas": [
+  "Craig's Complete Couches & Upholstery Cleaning is a local Gladstone business cleaning couches, upholstery, carpets, rugs and cars.",
+  "Customers describe Craig as friendly, polite and punctual, with great attention to detail.",
+  "Call or text 0452 054 542 for a quote."
+ ],
+ "valuesHead": "How Craig works",
+ "values": [
+  [
+   "Detail",
+   "Reviewers highlight his attention to detail."
+  ],
+  [
+   "Friendly",
+   "Polite, on-time service."
+  ],
+  [
+   "Easy to pay",
+   "Cash, EFTPOS or card."
+  ]
+ ],
+ "contactHead": "Get a cleaning quote",
+ "contactSub": "Tell Craig what needs cleaning and he'll get back to you. Or call 0452 054 542.",
+ "bandText": "Is your lounge looking tired?",
+ "footerBlurb": "Couch, upholstery, carpet, rug and car cleaning in Gladstone, QLD.",
+ "hours": [
+  [
+   "Mon–Fri",
+   "From 8:00am"
+  ],
+  [
+   "Weekends",
+   "Call or text to check"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Thanks heaps to Craig for making my lounge look and smell amazing.",
+   "who": "Peta"
+  },
+  {
+   "text": "Highly recommend Craig for his attention to detail.",
+   "who": "Ella"
+  },
+  {
+   "text": "Highly recommend Craig for doing an awesome job on our couches.",
+   "who": "Sharon"
+  },
+  {
+   "text": "They are polite and they did an excellent job.",
+   "who": "Michael"
+  },
+  {
+   "text": "They were friendly and they have excellent customer skills.",
+   "who": "Jo"
+  }
+ ],
+ "theme": {
+  "radius": "22px",
+  "btnRadius": "999px",
+  "h1max": "80px",
+  "logoRadius": 16,
+  "headTrack": "-0.01em",
+  "headExtra": "",
+  "headWeight": "600",
+  "onBrand": "#FFFFFF",
+  "icon": "sofa",
+  "fontsQuery": "family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700",
+  "headFont": "'Fraunces',Georgia,serif",
+  "bodyFont": "'Nunito Sans',system-ui,sans-serif",
+  "bg": "#FAF7F2",
+  "surface": "#EFE8F0",
+  "ink": "#2A1F2D",
+  "muted": "#66596A",
+  "line": "#E2D8E4",
+  "brand": "#6B3E75",
+  "brand2": "#4D2A55",
+  "accent": "#8FB996",
+  "onAccent": "#1D2B1F",
+  "headerBg": "#FAF7F2",
+  "headerInk": "#4D2A55",
+  "overlay": "rgba(44,24,50,.58)",
+  "footBg": "#2E1C33",
+  "footInk": "#C9BCCD",
+  "footHead": "#A8D1AE",
+  "logoBg": "#6B3E75",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "center",
+   "hero": "card",
+   "stats": "pills",
+   "services": "tiles",
+   "why": "band",
+   "gallery": "grid",
+   "reviews": "slider",
+   "hours": "grid",
+   "cta": "band",
+   "footer": "simple",
+   "pagehead": "light",
+   "decor": "blob",
+   "btn": "shadow",
+   "order": "A",
+   "eyebrow": false
+  },
+  "hero": "card"
+ },
+ "phoneIntl": "+61452054542"
+}

@@ -1,0 +1,274 @@
+{
+ "street": "",
+ "formExtra": [
+  [
+   "Moving from",
+   "from"
+  ],
+  [
+   "Moving to",
+   "to"
+  ],
+  [
+   "Moving date & size of move",
+   "job"
+  ]
+ ],
+ "formButton": "Request a moving quote",
+ "reviewsSub": "From Google reviews.",
+ "schemaType": "MovingCompany",
+ "facebook": "https://www.facebook.com/benhallremovals",
+ "slug": "ben-hall-removals-port-pirie",
+ "name": "Ben Hall Removals & Storage",
+ "short": "Ben Hall Removals",
+ "tag": "Removals & storage · Port Pirie SA",
+ "ctaLabel": "Get a moving quote",
+ "formHead": "Moving quote",
+ "reviewsHead": "Moves done right",
+ "suburb": "Port Pirie",
+ "state": "SA",
+ "postcode": "5540",
+ "phone": "0427 716 173",
+ "topline": "Country removals & secure storage · Port Pirie SA · 0427 716 173",
+ "addressLine": "Magor Road, Port Pirie South SA 5540",
+ "area": "Port Pirie & country SA",
+ "areaShort": "Port Pirie",
+ "areaText": "Ben Hall Removals & Storage is based in Port Pirie and moves people north to south and east to west, with a focus on country areas and moves to and from the city. Call 0427 716 173.",
+ "mapQuery": "Ben Hall Removals Port Pirie SA",
+ "seoTitle": "Removalist in Port Pirie SA | Ben Hall Removals & Storage",
+ "metaDesc": "Ben Hall Removals & Storage, Port Pirie: large or small moves, pre-packing, piano and antique removals, packing boxes and secure 24/7-access storage. Country and city moves. Call 0427 716 173.",
+ "ownerOrUs": "us",
+ "badge": [
+  "Port Pirie local",
+  "Country & city moves"
+ ],
+ "hero": {
+  "title": "Country removals and secure storage from Port Pirie.",
+  "titleHtml": "Moving house?<br>We'll take it from here.",
+  "lede": "Ben Hall Removals & Storage is a locally owned Port Pirie removalist handling large or small loads, pre-packing, pianos, antiques and pool tables, with secure storage you can access 24/7.",
+  "trust": [
+   "Locally owned",
+   "Free quotes",
+   "Secure 24/7 storage"
+  ]
+ },
+ "images": {
+  "hero": "1776885008664-68b2988373e6",
+  "heroAlt": "Movers unloading furniture from a truck",
+  "about": "1757837593538-b4a8654132f1",
+  "about2": "1663625318264-695d2d04f11a",
+  "aboutAlt": "Stacked moving boxes",
+  "gallery": [
+   "1616432043562-3671ea2e5242",
+   "1730154838368-c37b1fdebcf6",
+   "1773125929765-99d4d67e831d",
+   "1586781383963-8e66f88077ec",
+   "1695222833131-54ee679ae8e5",
+   "1600725935160-f67ee4f6084a"
+  ]
+ },
+ "servicesHead": "Removals & storage",
+ "servicesSub": "From a room full of furniture to a whole house.",
+ "services": [
+  {
+   "id": "removals",
+   "title": "House & furniture removals",
+   "img": "1776885008664-68b2988373e6",
+   "short": "Large or small loads.",
+   "long": "Large or small loads, with a range of truck sizes, from a room full of furniture to a whole house.",
+   "points": [
+    "Whole houses",
+    "Single rooms",
+    "Range of truck sizes"
+   ]
+  },
+  {
+   "id": "country",
+   "title": "Country & city moves",
+   "img": "1616432043562-3671ea2e5242",
+   "short": "North, south, east, west.",
+   "long": "A focus on country areas and moves to and from the city.",
+   "points": [
+    "Country moves",
+    "To & from the city",
+    "Flinders Ranges region"
+   ]
+  },
+  {
+   "id": "packing",
+   "title": "Pre-packing & boxes",
+   "img": "1757837593538-b4a8654132f1",
+   "short": "Packed for you.",
+   "long": "Pre-packing service, plus packing materials and boxes for sale.",
+   "points": [
+    "Pre-packing",
+    "Boxes",
+    "Packing materials"
+   ]
+  },
+  {
+   "id": "specialty",
+   "title": "Pianos, antiques & pool tables",
+   "img": "1695222833131-54ee679ae8e5",
+   "short": "Handled with care.",
+   "long": "Removals of pianos, pool tables, antiques and fine art.",
+   "points": [
+    "Pianos",
+    "Pool tables",
+    "Antiques & fine art"
+   ]
+  },
+  {
+   "id": "storage",
+   "title": "Secure storage",
+   "img": "1600725935160-f67ee4f6084a",
+   "short": "Access 24/7.",
+   "long": "Secure storage with 24/7 access.",
+   "points": [
+    "Secure",
+    "24/7 access",
+    "Short or long term"
+   ]
+  },
+  {
+   "id": "extras",
+   "title": "Cleaning, insurance & shipping",
+   "img": "1730154838368-c37b1fdebcf6",
+   "short": "The extras sorted.",
+   "long": "House cleaning, insurance and international shipping can be arranged.",
+   "points": [
+    "House cleaning",
+    "Insurance",
+    "International shipping"
+   ]
+  }
+ ],
+ "whyHead": "Why move with Ben Hall",
+ "whyText": "Locally owned and based in the country, with a friendly, trustworthy team. Customers say the crew is fast, efficient and reliable and takes care with their belongings.",
+ "why": [
+  "Australian owned & operated",
+  "Free, obligation-free quotes",
+  "Fixed-price option via inventory",
+  "Secure storage, 24/7 access"
+ ],
+ "galleryHead": "On the move",
+ "gallerySub": "Trucks, boxes and careful hands.",
+ "faq": [
+  [
+   "Where do you move to?",
+   "North to south and east to west, with a focus on country areas and moves to and from the city."
+  ],
+  [
+   "Can I get a fixed price?",
+   "Yes. Ask for a free, obligation-free quote, or fill in an inventory for a fixed-price move."
+  ],
+  [
+   "Do you have storage?",
+   "Yes, secure storage with 24/7 access."
+  ],
+  [
+   "Do you move pianos?",
+   "Yes, plus pool tables, antiques and fine art."
+  ]
+ ],
+ "aboutHead": "About Ben Hall Removals",
+ "aboutSub": "A locally owned removalist based in the country.",
+ "aboutParas": [
+  "Ben Hall Removals & Storage is Australian owned and operated and based in Port Pirie, South Australia.",
+  "The team moves everything from a room full of furniture to a whole house, with a range of truck sizes, pre-packing, packing boxes, and secure storage with 24/7 access.",
+  "Call 0427 716 173 for a free, obligation-free quote."
+ ],
+ "valuesHead": "How we move you",
+ "values": [
+  [
+   "Careful",
+   "Belongings handled with care."
+  ],
+  [
+   "Reliable",
+   "Fast, efficient crews."
+  ],
+  [
+   "Upfront",
+   "Free quotes or a fixed price."
+  ]
+ ],
+ "contactHead": "Get a moving quote",
+ "contactSub": "Tell us where you're moving from and to, and roughly when. Or call 0427 716 173.",
+ "bandText": "Planning a move?",
+ "footerBlurb": "Locally owned removals and secure storage in Port Pirie, SA.",
+ "hours": [
+  [
+   "Mon–Fri",
+   "9:00am – 6:00pm"
+  ],
+  [
+   "Weekends",
+   "Call to arrange"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Efficient, friendly and reliable.",
+   "who": "Mandy Hutchins"
+  },
+  {
+   "text": "Fast, efficient and reliable.",
+   "who": "Rebecca Rowe"
+  },
+  {
+   "text": "Top notch service, polite, went above and beyond.",
+   "who": "Alicia Pasche"
+  }
+ ],
+ "theme": {
+  "radius": "2px",
+  "btnRadius": "2px",
+  "h1max": "104px",
+  "logoRadius": 2,
+  "headTrack": "0.02em",
+  "headExtra": "",
+  "headWeight": "400",
+  "onBrand": "#FFFFFF",
+  "icon": "cube",
+  "fontsQuery": "family=Bebas+Neue&family=Work+Sans:wght@400;500;700",
+  "headFont": "'Bebas Neue',Impact,sans-serif",
+  "bodyFont": "'Work Sans',system-ui,sans-serif",
+  "bg": "#F7F5EF",
+  "surface": "#ECE7DA",
+  "ink": "#14213D",
+  "muted": "#565F73",
+  "line": "#DDD6C4",
+  "brand": "#14213D",
+  "brand2": "#0B1528",
+  "accent": "#F2B134",
+  "onAccent": "#14213D",
+  "headerBg": "#F7F5EF",
+  "headerInk": "#14213D",
+  "overlay": "rgba(11,21,40,.64)",
+  "footBg": "#0B1528",
+  "footInk": "#AEB6C7",
+  "footHead": "#F2B134",
+  "logoBg": "#F2B134",
+  "logoFg": "#14213D",
+  "layout": {
+   "nav": "bar",
+   "hero": "editorial",
+   "stats": "strip",
+   "services": "alt",
+   "why": "dark",
+   "gallery": "tilt",
+   "reviews": "light",
+   "hours": "mapbg",
+   "cta": "dark",
+   "footer": "grid",
+   "pagehead": "solid",
+   "decor": "lines",
+   "btn": "flat",
+   "order": "D",
+   "eyebrow": true
+  },
+  "hero": "editorial"
+ },
+ "phoneIntl": "+61427716173"
+}

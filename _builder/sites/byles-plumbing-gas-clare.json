@@ -1,0 +1,277 @@
+{
+ "street": "",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "What needs doing?",
+   "job"
+  ]
+ ],
+ "formButton": "Send job details",
+ "reviewsSub": "From Google reviews.",
+ "schemaType": "Plumber",
+ "rating": 4.9,
+ "reviewCount": 319,
+ "ratingSource": "Google",
+ "facebook": "https://www.facebook.com/bylesplumbingandgas",
+ "slug": "byles-plumbing-gas-clare",
+ "name": "Byles Plumbing & Gas",
+ "short": "Byles Plumbing",
+ "tag": "Plumbing & gas · Clare Valley & Mid North SA",
+ "ctaLabel": "Book a plumber",
+ "formHead": "Plumbing job details",
+ "reviewsHead": "What Clare locals say",
+ "suburb": "Armagh",
+ "state": "SA",
+ "postcode": "5453",
+ "phone": "0402 479 403",
+ "topline": "Clare Valley & Mid North plumbers · Open 24/7 · 0402 479 403",
+ "addressLine": "Emu Flat Road, Armagh (Clare) SA 5453",
+ "area": "Clare Valley & Mid North",
+ "areaShort": "Clare",
+ "areaText": "Byles Plumbing & Gas looks after homes, farms and businesses across Clare, the Clare Valley and the Mid North of SA, including after-hours emergencies. Call 0402 479 403.",
+ "mapQuery": "Byles Plumbing and Gas Armagh SA",
+ "seoTitle": "Plumber & Gas Fitter in Clare SA | Byles Plumbing & Gas",
+ "metaDesc": "Byles Plumbing & Gas: plumbing, gas fitting, hot water, pumps, drainage, rainwater tanks, backflow and blocked drains across the Clare Valley & Mid North. 4.9★ from 319 Google reviews. Call 0402 479 403.",
+ "ownerOrUs": "the Byles team",
+ "hero": {
+  "title": "Plumbing and gas for the Clare Valley, 24/7.",
+  "titleHtml": "Clare Valley plumbing<br>&amp; gas, 24/7.",
+  "lede": "From hot water and blocked drains to pumps, rainwater tanks and gas fitting, Byles Plumbing & Gas is the Clare Valley and Mid North's go-to team, with 4.9★ from more than 300 Google reviews.",
+  "trust": [
+   "Open 24/7",
+   "4.9★ · 319 reviews",
+   "Homes & commercial"
+  ]
+ },
+ "images": {
+  "hero": "1749532125405-70950966b0e5",
+  "heroAlt": "Plumber repairing pipes",
+  "about": "1676210134188-4c05dd172f89",
+  "about2": "1772442198677-10c8e7b46a5f",
+  "aboutAlt": "Plumber at work",
+  "gallery": [
+   "1607472586893-edb57bdc0e39",
+   "1650551182991-b07558247564",
+   "1761758674188-2b8e4c89c5e2",
+   "1775359924006-557dba8c862b",
+   "1620653713380-7a34b773fef8",
+   "1768321913920-d3ac011e0683"
+  ]
+ },
+ "servicesHead": "Plumbing & gas services",
+ "servicesSub": "Domestic and commercial work across the Clare Valley & Mid North.",
+ "services": [
+  {
+   "id": "plumbing-gas",
+   "title": "Plumbing & gas fitting",
+   "img": "1761758674188-2b8e4c89c5e2",
+   "short": "Licensed for both.",
+   "long": "General plumbing and gas fitting for homes and businesses.",
+   "points": [
+    "Plumbing",
+    "Gas fitting",
+    "Maintenance"
+   ]
+  },
+  {
+   "id": "hot-water",
+   "title": "Hot water & solar",
+   "img": "1650551182991-b07558247564",
+   "short": "Hot water back on.",
+   "long": "Hot water systems and solar.",
+   "points": [
+    "Hot water",
+    "Solar",
+    "Repairs"
+   ]
+  },
+  {
+   "id": "drains",
+   "title": "Blocked drains & drainage",
+   "img": "1607472586893-edb57bdc0e39",
+   "short": "Cleared fast.",
+   "long": "Blocked drains, drainage and waste management.",
+   "points": [
+    "Blocked drains",
+    "Drainage",
+    "Waste management"
+   ]
+  },
+  {
+   "id": "pumps-tanks",
+   "title": "Pumps & rainwater tanks",
+   "img": "1768321913920-d3ac011e0683",
+   "short": "Country water sorted.",
+   "long": "Pumps and rainwater tanks for town and farm properties.",
+   "points": [
+    "Pumps",
+    "Rainwater tanks",
+    "Water supply"
+   ]
+  },
+  {
+   "id": "backflow",
+   "title": "Backflow",
+   "img": "1620653713380-7a34b773fef8",
+   "short": "Protect your supply.",
+   "long": "Backflow work for homes and commercial sites.",
+   "points": [
+    "Backflow",
+    "Commercial",
+    "Domestic"
+   ]
+  },
+  {
+   "id": "renovations",
+   "title": "Renovations & maintenance",
+   "img": "1775359924006-557dba8c862b",
+   "short": "Commercial & domestic.",
+   "long": "Plumbing for renovations and general commercial and domestic maintenance.",
+   "points": [
+    "Renovations",
+    "General maintenance",
+    "Commercial"
+   ]
+  }
+ ],
+ "whyHead": "Why the Clare Valley calls Byles",
+ "whyText": "Customers say the team turns up the same day, explains the job, and just gets it done, and that they're training the next generation of local plumbers.",
+ "why": [
+  "Open 24/7 for emergencies",
+  "4.9★ from 319 Google reviews",
+  "Same-day service",
+  "Training young local plumbers"
+ ],
+ "galleryHead": "On the job",
+ "gallerySub": "Hot water, drains, gas and more.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "The Clare Valley and the Mid North of South Australia."
+  ],
+  [
+   "Do you do emergencies?",
+   "Yes, Byles Plumbing & Gas is open 24/7, including after-hours emergencies."
+  ],
+  [
+   "Do you do commercial work?",
+   "Yes, both commercial and domestic plumbing and maintenance."
+  ],
+  [
+   "How do I book?",
+   "Call or text 0402 479 403, or send the form."
+  ]
+ ],
+ "aboutHead": "About Byles Plumbing & Gas",
+ "aboutSub": "Professional & reliable service in the Clare Valley & Mid North.",
+ "aboutParas": [
+  "Byles Plumbing & Gas is a local plumbing and gas fitting business based at Armagh, just outside Clare, providing professional and reliable service across the Clare Valley and Mid North.",
+  "The team handles plumbing and gas fitting, hot water, solar, pumps and drainage, rainwater tanks, backflow, blocked drains, renovations and general commercial and domestic maintenance.",
+  "With 4.9★ from 319 Google reviews, locals rate them for prompt, friendly service. Call 0402 479 403 any time."
+ ],
+ "valuesHead": "How the team works",
+ "values": [
+  [
+   "Prompt",
+   "Often there the same day."
+  ],
+  [
+   "Clear",
+   "They explain the job, then do it."
+  ],
+  [
+   "Local",
+   "Training young people in the Valley."
+  ]
+ ],
+ "contactHead": "Book a plumber",
+ "contactSub": "Tell the team what's going on and they'll get back to you. Urgent? Call 0402 479 403, 24/7.",
+ "bandText": "Burst pipe, no hot water or a blocked drain?",
+ "footerBlurb": "Plumbing & gas fitting for the Clare Valley and Mid North, SA. Open 24/7.",
+ "hours": [
+  [
+   "Mon–Sun",
+   "Open 24 hours"
+  ],
+  [
+   "Emergencies",
+   "Call any time"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Prompt efficient and effective. Good explanation of what he was doing and then did it 👍",
+   "who": "Garry M."
+  },
+  {
+   "text": "Every interaction has been punctual, friendly and the job's always been done correctly.",
+   "who": "Ryan P."
+  },
+  {
+   "text": "The boys were friendly, professional and just got in and got it done.",
+   "who": "Trevor E."
+  },
+  {
+   "text": "Prompt service - plumbers arrived same day I contacted them even though 3 issues I had weren't urgent.",
+   "who": "Cynthia"
+  },
+  {
+   "text": "Excellent service, very professional and can highly recommend.",
+   "who": "Judy T."
+  }
+ ],
+ "theme": {
+  "radius": "4px",
+  "btnRadius": "999px",
+  "h1max": "78px",
+  "logoRadius": 999,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "icon": "wrench",
+  "fontsQuery": "family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500;700",
+  "headFont": "'Space Grotesk',system-ui,sans-serif",
+  "bodyFont": "'IBM Plex Sans',system-ui,sans-serif",
+  "bg": "#F5F8F7",
+  "surface": "#E3EDEB",
+  "ink": "#102A2C",
+  "muted": "#4F6466",
+  "line": "#CFDEDB",
+  "brand": "#0F5E63",
+  "brand2": "#0A4245",
+  "accent": "#D9772B",
+  "onAccent": "#FFFFFF",
+  "headerBg": "#0A4245",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(8,48,50,.66)",
+  "footBg": "#082E30",
+  "footInk": "#AFC6C5",
+  "footHead": "#F0A15F",
+  "logoBg": "#D9772B",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "split",
+   "hero": "center",
+   "stats": "ticker",
+   "services": "side",
+   "why": "stackimg",
+   "gallery": "strip",
+   "reviews": "featured",
+   "hours": "cards",
+   "cta": "card",
+   "footer": "bold",
+   "pagehead": "image",
+   "decor": "dots",
+   "btn": "arrow",
+   "order": "E",
+   "eyebrow": true
+  },
+  "hero": "center"
+ },
+ "phoneIntl": "+61402479403"
+}

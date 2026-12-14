@@ -1,0 +1,256 @@
+{
+ "street": "",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "What needs doing?",
+   "job"
+  ]
+ ],
+ "formButton": "Send job details",
+ "reviewsSub": "From TrueLocal reviews.",
+ "schemaType": "Electrician",
+ "rating": 4.9,
+ "reviewCount": 36,
+ "ratingSource": "TrueLocal",
+ "slug": "a1-electrician-murwillumbah",
+ "name": "A1 Electrician",
+ "short": "A1 Electrician",
+ "tag": "Electrician · Murwillumbah & the Tweed NSW",
+ "ctaLabel": "Book Peter",
+ "formHead": "Electrical job details",
+ "reviewsHead": "Tweed locals on Peter",
+ "suburb": "Murwillumbah",
+ "state": "NSW",
+ "postcode": "2484",
+ "phone": "0408 754 884",
+ "topline": "Tweed & Murwillumbah electrician · 24/7 · Call Peter 0408 754 884",
+ "addressLine": "Main Street, Murwillumbah NSW 2484",
+ "area": "Tweed & Murwillumbah",
+ "areaShort": "the Tweed",
+ "areaText": "A1 Electrician works across Murwillumbah, Tweed Heads and the surrounding Tweed area, with two bases (Tweed and Murwillumbah). Call Peter on 0408 754 884.",
+ "mapQuery": "Murwillumbah NSW 2484",
+ "seoTitle": "Electrician in Murwillumbah & Tweed Heads | A1 Electrician",
+ "metaDesc": "A1 Electrician: high standard electrical work throughout the Tweed and Murwillumbah. Mobile service, homes, commercial and trade. 4.9★ from 36 TrueLocal reviews. Call Peter 0408 754 884.",
+ "ownerOrUs": "Peter",
+ "hero": {
+  "title": "A high standard of electrical work across the Tweed.",
+  "titleHtml": "Tweed electrical,<br>done properly.",
+  "lede": "A1 Electrician brings a high standard of electrical work to Murwillumbah, Tweed Heads and surrounds. Customers say Peter is fast, friendly, fairly priced and comes when he says he will.",
+  "trust": [
+   "4.9★ TrueLocal",
+   "Mobile service",
+   "Open 24/7"
+  ]
+ },
+ "images": {
+  "hero": "1621905251189-08b45d6a269e",
+  "heroAlt": "Electrician installing wiring",
+  "about": "1758101755915-462eddc23f57",
+  "about2": "1544724569-5f546fd6f2b5",
+  "aboutAlt": "Electrician testing a panel",
+  "gallery": [
+   "1660330589693-99889d60181e",
+   "1635335874521-7987db781153",
+   "1555963966-b7ae5404b6ed",
+   "1780034766312-73825064806c",
+   "1646640381839-02748ae8ddf0",
+   "1783419752280-46a2073ef7dc"
+  ]
+ },
+ "servicesHead": "Electrical work",
+ "servicesSub": "Homes, businesses and trade across the Tweed.",
+ "services": [
+  {
+   "id": "residential",
+   "title": "Home electrical",
+   "img": "1660330589693-99889d60181e",
+   "short": "Problems solved.",
+   "long": "Electrical work for homes across the Tweed and Murwillumbah.",
+   "points": [
+    "Homes",
+    "Problem solving",
+    "Fair prices"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Commercial work",
+   "img": "1544724569-5f546fd6f2b5",
+   "short": "For businesses.",
+   "long": "Commercial electrical work.",
+   "points": [
+    "Shops",
+    "Offices",
+    "Businesses"
+   ]
+  },
+  {
+   "id": "callouts",
+   "title": "Same-day & 24/7 call-outs",
+   "img": "1758101755915-462eddc23f57",
+   "short": "When you need it.",
+   "long": "A mobile service that's open 24 hours, with same-day service.",
+   "points": [
+    "Same-day service",
+    "24/7",
+    "Mobile service"
+   ]
+  },
+  {
+   "id": "trade",
+   "title": "Trade work",
+   "img": "1621905251189-08b45d6a269e",
+   "short": "Trade welcome.",
+   "long": "Trade work welcome.",
+   "points": [
+    "Builders",
+    "Trades",
+    "Contract work"
+   ]
+  }
+ ],
+ "whyHead": "Why the Tweed calls A1",
+ "whyText": "\"He comes when he says he will.\" Reviewers say Peter is fast, friendly, knows his stuff and charges a fair price.",
+ "why": [
+  "4.9★ from 36 TrueLocal reviews",
+  "Same-day service",
+  "Fair prices",
+  "Bases in Tweed & Murwillumbah"
+ ],
+ "galleryHead": "Electrical work",
+ "gallerySub": "Wiring, lighting and switchboards.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Murwillumbah, Tweed Heads and the surrounding Tweed area."
+  ],
+  [
+   "Are you available after hours?",
+   "A1 Electrician is listed as open 24 hours, 7 days."
+  ],
+  [
+   "Do you do commercial and trade work?",
+   "Yes, commercial work, and trade is welcome."
+  ],
+  [
+   "How do I book?",
+   "Call or text Peter on 0408 754 884, or send the form."
+  ]
+ ],
+ "aboutHead": "About A1 Electrician",
+ "aboutSub": "A high standard of electrical work throughout the Tweed.",
+ "aboutParas": [
+  "A1 Electrician is a local electrical contractor with two bases, Tweed and Murwillumbah, providing a high standard of electrical work throughout the Tweed and surrounding areas.",
+  "Peter runs a mobile service for homes and businesses, and trade work is welcome.",
+  "Call or text 0408 754 884 to book."
+ ],
+ "valuesHead": "How Peter works",
+ "values": [
+  [
+   "Reliable",
+   "Comes when he says he will."
+  ],
+  [
+   "Fast",
+   "Same-day service."
+  ],
+  [
+   "Fair",
+   "Prices customers call more than fair."
+  ]
+ ],
+ "contactHead": "Book an electrician",
+ "contactSub": "Tell Peter what needs doing and he'll get back to you. Or call 0408 754 884.",
+ "bandText": "Power out or something sparking?",
+ "footerBlurb": "Electrical contractor serving Murwillumbah, Tweed Heads and the Tweed, NSW.",
+ "hours": [
+  [
+   "Mon–Sun",
+   "Open 24 hours"
+  ],
+  [
+   "Call-outs",
+   "Call 0408 754 884"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "We were so happy to receive same day service.",
+   "who": "Kira H."
+  },
+  {
+   "text": "Brilliant, fast service. I cannot thank Peter enough.",
+   "who": "Jo C."
+  },
+  {
+   "text": "Friendly, Fast, and knows his stuff.",
+   "who": "Robert M."
+  },
+  {
+   "text": "Definitely the go to man for Electrical work. The price was more than fair.",
+   "who": "Maureen-Don B."
+  },
+  {
+   "text": "He comes when he says he will.",
+   "who": "Leonie C."
+  },
+  {
+   "text": "Great electrician solved our problem at a reasonable price.",
+   "who": "Lili R."
+  }
+ ],
+ "theme": {
+  "radius": "16px",
+  "btnRadius": "8px",
+  "h1max": "76px",
+  "logoRadius": 8,
+  "headTrack": "-0.03em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "icon": "gpo",
+  "fontsQuery": "family=Unbounded:wght@600;700&family=DM+Sans:wght@400;500;700",
+  "headFont": "'Unbounded',system-ui,sans-serif",
+  "bodyFont": "'DM Sans',system-ui,sans-serif",
+  "bg": "#F6F6F2",
+  "surface": "#EAEAE2",
+  "ink": "#121212",
+  "muted": "#585852",
+  "line": "#DADAD0",
+  "brand": "#1C1C1C",
+  "brand2": "#0A0A0A",
+  "accent": "#F5D90A",
+  "onAccent": "#121212",
+  "headerBg": "#121212",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(10,10,10,.66)",
+  "footBg": "#0E0E0E",
+  "footInk": "#B8B8B0",
+  "footHead": "#F5D90A",
+  "logoBg": "#F5D90A",
+  "logoFg": "#121212",
+  "layout": {
+   "nav": "stripe",
+   "hero": "diagonal",
+   "stats": "pills",
+   "services": "bento",
+   "why": "split",
+   "gallery": "bento",
+   "reviews": "cards",
+   "hours": "cards",
+   "cta": "card",
+   "footer": "bold",
+   "pagehead": "solid",
+   "decor": "grid",
+   "btn": "shadow",
+   "order": "C",
+   "eyebrow": true
+  },
+  "hero": "diagonal"
+ },
+ "phoneIntl": "+61408754884"
+}

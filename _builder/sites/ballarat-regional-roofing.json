@@ -1,0 +1,235 @@
+{
+ "street": "",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "What needs doing?",
+   "job"
+  ]
+ ],
+ "formButton": "Send job details",
+ "reviewsSub": "From Localsearch reviews.",
+ "schemaType": "RoofingContractor",
+ "facebook": "https://www.facebook.com/p/Ballarat-Regional-Roofing-100077601262551/",
+ "instagram": "https://www.instagram.com/ballaratregionalroofing",
+ "slug": "ballarat-regional-roofing",
+ "name": "Ballarat Regional Roofing",
+ "short": "Ballarat Regional Roofing",
+ "tag": "Roofing · Ballarat & region VIC",
+ "ctaLabel": "Get a roofing quote",
+ "formHead": "Roofing quote",
+ "reviewsHead": "From a happy customer",
+ "suburb": "Ballarat",
+ "state": "VIC",
+ "postcode": "3350",
+ "phone": "0427 140 101",
+ "topline": "Roof installs, repairs & restorations · Ballarat VIC · 0427 140 101",
+ "addressLine": "Servicing Ballarat & region, VIC",
+ "area": "Ballarat & region",
+ "areaShort": "Ballarat",
+ "areaText": "Ballarat Regional Roofing services Ballarat and the surrounding region. Call or text 0427 140 101.",
+ "mapQuery": "Ballarat VIC",
+ "seoTitle": "Roofer in Ballarat | Ballarat Regional Roofing",
+ "metaDesc": "Ballarat Regional Roofing: roof installations, repairs, restorations, maintenance and replacements across Ballarat and the region, with a focus on quality workmanship. Call 0427 140 101.",
+ "ownerOrUs": "the team",
+ "badge": [
+  "Ballarat region",
+  "Quality workmanship"
+ ],
+ "hero": {
+  "title": "Ballarat roofing with a focus on quality workmanship.",
+  "titleHtml": "Roofs done right<br>in Ballarat.",
+  "lede": "Ballarat Regional Roofing handles roof installations, repairs, restorations, maintenance and replacements across Ballarat and the region, with a focus on quality workmanship.",
+  "trust": [
+   "Ballarat region",
+   "Restorations & repairs",
+   "Quality workmanship"
+  ]
+ },
+ "images": {
+  "hero": "1632759145351-1d592919f522",
+  "heroAlt": "Roofer standing on a house roof",
+  "about": "1635424709961-f3a150459ad4",
+  "about2": "1673645652350-6a4c31c1c78f",
+  "aboutAlt": "Roofers working on a house",
+  "gallery": [
+   "1779941373840-a93f6e0d5db0",
+   "1763665814485-a0a1b6f51ed7",
+   "1605450099279-533bd3ce379a",
+   "1518736346281-76873166a64a",
+   "1787672357715-46d73872fe79",
+   "1635424824849-1b09bdcc55b1"
+  ]
+ },
+ "servicesHead": "Roofing services",
+ "servicesSub": "Installs, repairs, restorations and maintenance across Ballarat.",
+ "services": [
+  {
+   "id": "restorations",
+   "title": "Roof restorations",
+   "img": "1632759145351-1d592919f522",
+   "short": "Make it look new.",
+   "long": "Roof restorations for tiled and other roofs.",
+   "points": [
+    "Tiled roofs",
+    "Restorations",
+    "Refresh"
+   ]
+  },
+  {
+   "id": "repairs",
+   "title": "Roof repairs",
+   "img": "1635424824849-1b09bdcc55b1",
+   "short": "Fix the leak.",
+   "long": "Roof repairs across Ballarat and the region.",
+   "points": [
+    "Leaks",
+    "Damage",
+    "Repairs"
+   ]
+  },
+  {
+   "id": "installations",
+   "title": "Roof installations & replacements",
+   "img": "1787672357715-46d73872fe79",
+   "short": "New roofs.",
+   "long": "Roof installations and replacements.",
+   "points": [
+    "New roofs",
+    "Replacements",
+    "Re-roofing"
+   ]
+  },
+  {
+   "id": "maintenance",
+   "title": "Roof maintenance",
+   "img": "1673645652350-6a4c31c1c78f",
+   "short": "Keep it sound.",
+   "long": "Ongoing roof maintenance.",
+   "points": [
+    "Maintenance",
+    "Inspections",
+    "Upkeep"
+   ]
+  }
+ ],
+ "whyHead": "Why choose Ballarat Regional Roofing",
+ "whyText": "A local roofing business with a focus on quality workmanship, from small repairs to full restorations.",
+ "why": [
+  "Local to Ballarat",
+  "Focus on quality workmanship",
+  "Repairs to full restorations",
+  "Servicing the wider region"
+ ],
+ "galleryHead": "Roof work",
+ "gallerySub": "Restorations, repairs and new roofs.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Ballarat and the surrounding region."
+  ],
+  [
+   "What roofing work do you do?",
+   "Roof installations, repairs, restorations, maintenance and replacements."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text 0427 140 101, or send the form."
+  ]
+ ],
+ "aboutHead": "About Ballarat Regional Roofing",
+ "aboutSub": "A Ballarat-region roofing business.",
+ "aboutParas": [
+  "Ballarat Regional Roofing is a local roofing business serving Ballarat and the surrounding region.",
+  "The team does roof installations, repairs, restorations, maintenance and replacements, with a focus on quality workmanship.",
+  "Call or text 0427 140 101 for a quote."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Quality",
+   "Workmanship comes first."
+  ],
+  [
+   "Local",
+   "Ballarat-region roofers."
+  ],
+  [
+   "Complete",
+   "Repairs to full restorations."
+  ]
+ ],
+ "contactHead": "Get a roofing quote",
+ "contactSub": "Tell us about your roof and we'll get back to you. Or call 0427 140 101.",
+ "bandText": "Roof leaking or looking tired?",
+ "footerBlurb": "Roof installations, repairs and restorations in Ballarat and the region, VIC.",
+ "hours": [
+  [
+   "Mon–Fri",
+   "From 8:00am"
+  ],
+  [
+   "Weekends",
+   "Call or text"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Thank you Sakye and team our tiled roof looks amazing.",
+   "who": "Glenda Anne"
+  }
+ ],
+ "theme": {
+  "radius": "10px",
+  "btnRadius": "6px",
+  "h1max": "88px",
+  "logoRadius": 6,
+  "headTrack": "-0.01em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "icon": "house",
+  "fontsQuery": "family=Kanit:wght@500;700&family=Karla:wght@400;500;700",
+  "headFont": "'Kanit',system-ui,sans-serif",
+  "bodyFont": "'Karla',system-ui,sans-serif",
+  "bg": "#FBF6F2",
+  "surface": "#F2E5DC",
+  "ink": "#2B2320",
+  "muted": "#6A5D57",
+  "line": "#E5D5CA",
+  "brand": "#A4452C",
+  "brand2": "#7C311E",
+  "accent": "#2F3B45",
+  "onAccent": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#2B2320",
+  "overlay": "rgba(43,25,18,.6)",
+  "footBg": "#231B18",
+  "footInk": "#C4B6AE",
+  "footHead": "#E58B6D",
+  "logoBg": "#A4452C",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "pill",
+   "hero": "split",
+   "stats": "none",
+   "services": "list",
+   "why": "splitR",
+   "gallery": "bento",
+   "reviews": "featured",
+   "hours": "grid",
+   "cta": "band",
+   "footer": "grid",
+   "pagehead": "image",
+   "decor": "none",
+   "btn": "arrow",
+   "order": "B",
+   "eyebrow": true
+  },
+  "hero": "split"
+ },
+ "phoneIntl": "+61427140101"
+}
