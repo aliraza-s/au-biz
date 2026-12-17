@@ -1,0 +1,222 @@
+{
+ "slug": "quality-house-cleaning-casino",
+ "name": "Quality House Cleaning",
+ "schemaType": "HomeAndConstructionBusiness",
+ "tag": "House cleaning · Casino NSW",
+ "ctaLabel": "Book a clean",
+ "formHead": "Ask about a clean",
+ "formButton": "Send cleaning request",
+ "formExtra": [
+  [
+   "Daily, weekly or monthly?",
+   "job"
+  ]
+ ],
+ "reviewsHead": "A kind word",
+ "reviewsSub": "From Localsearch reviews.",
+ "suburb": "Casino",
+ "state": "NSW",
+ "postcode": "2470",
+ "phone": "0428 685 899",
+ "topline": "House cleaning in Casino & surrounds · 0428 685 899",
+ "addressLine": "Servicing Casino & surrounds, NSW 2470",
+ "area": "Casino and surrounds",
+ "areaShort": "Casino",
+ "areaText": "Quality House Cleaning services all of Casino and surrounds. Call or text 0428 685 899.",
+ "mapQuery": "Casino NSW 2470",
+ "seoTitle": "House Cleaner in Casino NSW",
+ "metaDesc": "Quality House Cleaning: punctual, professional house cleaning in Casino NSW and surrounds. Daily, weekly or monthly visits, supplies included. Call 0428 685 899.",
+ "ownerOrUs": "us",
+ "badge": [
+  "Casino & surrounds",
+  "Own supplies"
+ ],
+ "hero": {
+  "title": "Punctual, professional house cleaning in Casino.",
+  "titleHtml": "Come home<br>to clean.",
+  "lede": "Quality House Cleaning services all of Casino and surrounds. Daily, weekly or monthly, we work around your schedule and bring our own supplies.",
+  "trust": [
+   "Punctual",
+   "Own supplies",
+   "Competitive rates"
+  ]
+ },
+ "images": {
+  "hero": "1758273238415-01ec03d9ef27",
+  "heroAlt": "Cleaner mopping a bright living room",
+  "about": "1646980241033-cd7abda2ee88",
+  "about2": "1581578731548-c64695cc6952",
+  "aboutAlt": "Cleaner carrying a cleaning caddy",
+  "gallery": [
+   "1757387240036-d7eb9b096c40",
+   "1581578949510-fa7315c4c350",
+   "1773579305267-8d75e0af5be4",
+   "1484154218962-a197022b5858",
+   "1583847268964-b28dc8f51f92",
+   "1581578731548-c64695cc6952"
+  ]
+ },
+ "servicesHead": "Cleaning that fits your week",
+ "servicesSub": "Choose how often. We'll work around you.",
+ "services": [
+  {
+   "id": "weekly",
+   "title": "Weekly cleaning",
+   "img": "1758273238415-01ec03d9ef27",
+   "short": "Keep on top of it.",
+   "long": "A regular weekly visit, timed around your schedule.",
+   "points": [
+    "Regular visits",
+    "Your schedule",
+    "Supplies included"
+   ]
+  },
+  {
+   "id": "monthly",
+   "title": "Monthly cleaning",
+   "img": "1757387240036-d7eb9b096c40",
+   "short": "A regular reset.",
+   "long": "A monthly visit for homes that only need a hand now and then.",
+   "points": [
+    "Once a month",
+    "Whole house",
+    "Competitive rates"
+   ]
+  },
+  {
+   "id": "daily",
+   "title": "Daily cleaning",
+   "img": "1581578949510-fa7315c4c350",
+   "short": "For busy households.",
+   "long": "Daily visits when you need more regular help.",
+   "points": [
+    "Daily visits",
+    "Punctual",
+    "Professional"
+   ]
+  }
+ ],
+ "whyHead": "Why Casino homes choose us",
+ "whyText": "Punctual, professional cleaners with competitive rates, looking after homes in Casino for over a decade.",
+ "why": [
+  "12 years of trading",
+  "All of Casino and surrounds",
+  "We bring our own supplies",
+  "Daily, weekly or monthly visits"
+ ],
+ "galleryHead": "Fresh, tidy rooms",
+ "gallerySub": "Every room, every visit.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "All of Casino and surrounds."
+  ],
+  [
+   "Do I need to supply anything?",
+   "No, we bring our own supplies."
+  ],
+  [
+   "How often can you come?",
+   "Daily, weekly or monthly. We work around your schedule."
+  ],
+  [
+   "How can I pay?",
+   "Cash, cheque, EFT or on account."
+  ]
+ ],
+ "aboutHead": "About Quality House Cleaning",
+ "aboutSub": "House cleaners in Casino NSW.",
+ "aboutParas": [
+  "Quality House Cleaning is a local cleaning business servicing all of Casino and surrounds.",
+  "The business has been trading for 12 years. Our cleaners are punctual and professional, and our rates are competitive.",
+  "Call or text 0428 685 899 to arrange a clean."
+ ],
+ "valuesHead": "What you can count on",
+ "values": [
+  [
+   "Punctual",
+   "We turn up when we say."
+  ],
+  [
+   "Flexible",
+   "Visits that suit your schedule."
+  ],
+  [
+   "Prepared",
+   "We bring our own supplies."
+  ]
+ ],
+ "contactHead": "Book a clean",
+ "contactSub": "Tell us about your home and how often you'd like a visit. Or call 0428 685 899.",
+ "bandText": "Ready to hand over the mop?",
+ "footerBlurb": "Punctual, professional house cleaning in Casino NSW and surrounds.",
+ "hours": [
+  [
+   "Open",
+   "7:30am – 3:30pm"
+  ],
+  [
+   "Bookings",
+   "Call or text to arrange"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Hi Natalie, thanks heaps looks fantastic! Would recommend you to anyone.",
+   "who": "Neil",
+   "src": "Localsearch"
+  }
+ ],
+ "theme": {
+  "radius": "24px",
+  "btnRadius": "999px",
+  "h1max": "84px",
+  "logoRadius": 20,
+  "headTrack": "-0.01em",
+  "headExtra": "",
+  "headWeight": "400",
+  "onBrand": "#FFFFFF",
+  "icon": "mop",
+  "fontsQuery": "family=Young+Serif&family=Nunito:wght@400;600;700",
+  "headFont": "'Young Serif',Georgia,serif",
+  "bodyFont": "'Nunito',system-ui,sans-serif",
+  "bg": "#FFF9F8",
+  "surface": "#FBE8E6",
+  "ink": "#3A2230",
+  "muted": "#745864",
+  "line": "#F0D3D1",
+  "brand": "#B03A5B",
+  "brand2": "#872943",
+  "accent": "#F6C667",
+  "onAccent": "#3A2230",
+  "headerBg": "#FFF9F8",
+  "headerInk": "#3A2230",
+  "overlay": "rgba(70,22,42,.55)",
+  "footBg": "#3A1E2B",
+  "footInk": "#D9BCC6",
+  "footHead": "#F6C667",
+  "logoBg": "#B03A5B",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "bar",
+   "hero": "arch",
+   "stats": "none",
+   "services": "alt",
+   "why": "band",
+   "gallery": "bento",
+   "reviews": "featured",
+   "hours": "cards",
+   "cta": "card",
+   "footer": "simple",
+   "pagehead": "light",
+   "decor": "dots",
+   "btn": "flat",
+   "order": "E",
+   "eyebrow": false
+  },
+  "hero": "arch"
+ },
+ "phoneIntl": "+61428685899",
+ "street": "",
+ "short": "Quality House Cleaning"
+}

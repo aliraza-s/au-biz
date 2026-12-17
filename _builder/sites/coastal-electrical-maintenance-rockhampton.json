@@ -1,0 +1,257 @@
+{
+ "slug": "coastal-electrical-maintenance-rockhampton",
+ "name": "Coastal Electrical Maintenance",
+ "short": "Coastal Electrical",
+ "schemaType": "Electrician",
+ "tag": "Electrician · Rockhampton region QLD",
+ "ctaLabel": "Book an electrician",
+ "formHead": "Electrical job",
+ "formButton": "Send job details",
+ "formExtra": [
+  [
+   "What needs doing?",
+   "job"
+  ]
+ ],
+ "reviewsHead": "What customers say about Daniel",
+ "reviewsSub": "Excerpts from reviews on SureQuote.",
+ "suburb": "Rockhampton",
+ "state": "QLD",
+ "postcode": "4700",
+ "phone": "0419 761 709",
+ "topline": "Electrician for the Rockhampton region · Call Daniel 0419 761 709",
+ "addressLine": "Servicing the Rockhampton region, QLD",
+ "area": "Rockhampton region",
+ "areaShort": "Rockhampton",
+ "areaText": "Coastal Electrical Maintenance covers the Rockhampton region and surrounding areas. Call or text Daniel on 0419 761 709 to check your town.",
+ "mapQuery": "Rockhampton QLD 4700",
+ "seoTitle": "Electrician in the Rockhampton Region",
+ "metaDesc": "Coastal Electrical Maintenance: Daniel handles lights, appliance installs, repairs and odd electrical jobs across the Rockhampton region. 5.0★ from 7 reviews. Call 0419 761 709.",
+ "ownerOrUs": "Daniel",
+ "badge": [
+  "5.0★ from 7 reviews",
+  "Rockhampton region"
+ ],
+ "hero": {
+  "title": "A trustworthy electrician for the Rockhampton region.",
+  "titleHtml": "The sparky who<br>turns up.",
+  "lede": "Daniel from Coastal Electrical Maintenance looks after lights, appliances, repairs and odd electrical jobs at home. Customers say he is prompt, friendly and leaves the place clean.",
+  "trust": [
+   "Prompt",
+   "Friendly",
+   "Tidy"
+  ]
+ },
+ "images": {
+  "hero": "1758101755915-462eddc23f57",
+  "heroAlt": "Electrician testing a panel",
+  "about": "1621905251189-08b45d6a269e",
+  "about2": "1576446468729-7674e99608f5",
+  "aboutAlt": "Electrician installing wiring",
+  "gallery": [
+   "1761507320645-b11a00bfcc34",
+   "1780034766312-73825064806c",
+   "1635335874521-7987db781153",
+   "1555963966-b7ae5404b6ed",
+   "1660330589693-99889d60181e",
+   "1783419752280-46a2073ef7dc"
+  ]
+ },
+ "servicesHead": "Electrical jobs, big list or small",
+ "servicesSub": "The work customers call Daniel for.",
+ "services": [
+  {
+   "id": "lights",
+   "title": "Lights",
+   "img": "1555963966-b7ae5404b6ed",
+   "short": "Including outdoor lights.",
+   "long": "Light fittings installed, including outdoor lights.",
+   "points": [
+    "Outdoor lights",
+    "Light fittings",
+    "Tidy install"
+   ]
+  },
+  {
+   "id": "appliances",
+   "title": "Appliance installs",
+   "img": "1635335874521-7987db781153",
+   "short": "New dishwasher? Sorted.",
+   "long": "Bought a new appliance? Daniel can install it, including dishwashers.",
+   "points": [
+    "Dishwashers",
+    "New appliances",
+    "Workspace left clean"
+   ]
+  },
+  {
+   "id": "repairs",
+   "title": "Electrical repairs",
+   "img": "1576446468729-7674e99608f5",
+   "short": "Find it and fix it.",
+   "long": "Something not working? Daniel fixes electrical issues promptly and professionally.",
+   "points": [
+    "Prompt response",
+    "Clear explanation",
+    "Fixed properly"
+   ]
+  },
+  {
+   "id": "odd-jobs",
+   "title": "Odd jobs at home",
+   "img": "1660330589693-99889d60181e",
+   "short": "Save up the list.",
+   "long": "Several small electrical jobs around the house can be done together.",
+   "points": [
+    "Multiple jobs",
+    "Attention to detail",
+    "Repeat customers"
+   ]
+  }
+ ],
+ "whyHead": "Why people keep Daniel's number",
+ "whyText": "Customers have him back for job after job. They mention trust, clear communication and attention to detail.",
+ "why": [
+  "5.0★ from 7 reviews",
+  "Arrives on time",
+  "Trustworthy and professional",
+  "Workspaces left clean and tidy"
+ ],
+ "galleryHead": "On the tools",
+ "gallerySub": "Lights, power and repairs.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "The Rockhampton region and surrounding areas."
+  ],
+  [
+   "Can you install a new appliance?",
+   "Yes, customers have had dishwashers and lights installed. Call with the details."
+  ],
+  [
+   "Do you take small jobs?",
+   "Yes, odd electrical jobs around the house are welcome."
+  ],
+  [
+   "How do I book?",
+   "Call or text Daniel on 0419 761 709, or send the form."
+  ]
+ ],
+ "aboutHead": "About Coastal Electrical Maintenance",
+ "aboutSub": "Daniel, electrician in the Rockhampton region.",
+ "aboutParas": [
+  "Coastal Electrical Maintenance is an electrical business serving the Rockhampton region in Queensland.",
+  "Customers deal with Daniel, who has done multiple jobs for some of the same homes. They describe him as trustworthy, professional, prompt and friendly.",
+  "Call or text Daniel on 0419 761 709 with your job."
+ ],
+ "valuesHead": "How Daniel works",
+ "values": [
+  [
+   "On time",
+   "Arrives when he says."
+  ],
+  [
+   "Clear",
+   "Communicates every step."
+  ],
+  [
+   "Clean",
+   "Leaves the workspace tidy."
+  ]
+ ],
+ "contactHead": "Book an electrician",
+ "contactSub": "Tell Daniel what needs doing and he'll get back to you. Or call 0419 761 709.",
+ "bandText": "Got a list of electrical jobs?",
+ "footerBlurb": "Electrician for homes across the Rockhampton region, QLD.",
+ "hours": [
+  [
+   "Bookings",
+   "Call or text to arrange"
+  ],
+  [
+   "Phone",
+   "0419 761 709"
+  ]
+ ],
+ "rating": 5,
+ "reviewCount": 7,
+ "ratingSource": "SureQuote",
+ "reviews": [
+  {
+   "text": "We are so happy with the quality and attention to detail.",
+   "who": "Tash G",
+   "src": "SureQuote"
+  },
+  {
+   "text": "…trustworthy, professional, communicates clearly…",
+   "who": "Shelley S",
+   "src": "SureQuote"
+  },
+  {
+   "text": "…promptly and professionally fixed our issue…",
+   "who": "Ian M",
+   "src": "SureQuote"
+  },
+  {
+   "text": "…left the workspaces clean and tidy when he finished.",
+   "who": "Bren C",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Highly recommend his services.",
+   "who": "Shaun W",
+   "src": "SureQuote"
+  }
+ ],
+ "theme": {
+  "radius": "14px",
+  "btnRadius": "10px",
+  "h1max": "84px",
+  "logoRadius": 10,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "icon": "bulb",
+  "fontsQuery": "family=Bricolage+Grotesque:wght@500;700;800&family=Albert+Sans:wght@400;500;700",
+  "headFont": "'Bricolage Grotesque',system-ui,sans-serif",
+  "bodyFont": "'Albert Sans',system-ui,sans-serif",
+  "bg": "#F7FAF8",
+  "surface": "#DFEEE8",
+  "ink": "#0E2A26",
+  "muted": "#4B645F",
+  "line": "#C8DDD5",
+  "brand": "#0B6B5B",
+  "brand2": "#074A3F",
+  "accent": "#FF8552",
+  "onAccent": "#1C1009",
+  "headerBg": "#0B3B34",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(6,46,40,.62)",
+  "footBg": "#082B26",
+  "footInk": "#A3C2BA",
+  "footHead": "#FF9C73",
+  "logoBg": "#FF8552",
+  "logoFg": "#082B26",
+  "layout": {
+   "nav": "stripe",
+   "hero": "editorial",
+   "stats": "strip",
+   "services": "side",
+   "why": "split",
+   "gallery": "strip",
+   "reviews": "light",
+   "hours": "cards",
+   "cta": "band",
+   "footer": "bold",
+   "pagehead": "solid",
+   "decor": "none",
+   "btn": "shadow",
+   "order": "D",
+   "eyebrow": true
+  },
+  "hero": "editorial"
+ },
+ "phoneIntl": "+61419761709",
+ "street": ""
+}

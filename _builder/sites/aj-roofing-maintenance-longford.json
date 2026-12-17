@@ -1,0 +1,240 @@
+{
+ "slug": "aj-roofing-maintenance-longford",
+ "name": "A-J Roofing & Maintenance",
+ "schemaType": "RoofingContractor",
+ "tag": "Roofing & gutters · Longford TAS",
+ "ctaLabel": "Get a roofing quote",
+ "formHead": "Roofing quote",
+ "formButton": "Send job details",
+ "formExtra": [
+  [
+   "Roof, gutters or cladding?",
+   "job"
+  ]
+ ],
+ "facebook": "https://www.facebook.com/p/A-J-Roofing-Maintenance-61579954310151/",
+ "reviewsHead": "Reviews",
+ "reviewsSub": "",
+ "suburb": "Longford",
+ "state": "TAS",
+ "postcode": "7301",
+ "phone": "0409 355 150",
+ "topline": "Roofing, gutters, fascia & cladding · Longford TAS · 0409 355 150",
+ "addressLine": "Longford TAS 7301",
+ "area": "Longford and the Launceston area",
+ "areaShort": "Longford",
+ "areaText": "A-J Roofing & Maintenance is a mobile service based in Longford, also working in the Launceston area. Call or text 0409 355 150.",
+ "mapQuery": "Longford TAS 7301",
+ "seoTitle": "Roofer in Longford & Launceston TAS",
+ "metaDesc": "A-J Roofing & Maintenance: roof repairs, re-roofing, gutters, fascia, soffits and cladding for homes and commercial properties in Longford and Launceston TAS. Call 0409 355 150.",
+ "ownerOrUs": "the team",
+ "badge": [
+  "Longford local",
+  "Homes & commercial"
+ ],
+ "hero": {
+  "title": "Roof repairs and re-roofing in Longford.",
+  "titleHtml": "Roofs, gutters<br>&amp; cladding.",
+  "lede": "A-J Roofing & Maintenance looks after homes and commercial properties in Longford and the Launceston area, from a small repair to a full re-roof.",
+  "trust": [
+   "Repairs & re-roofing",
+   "Gutters & fascia",
+   "We come to you"
+  ]
+ },
+ "images": {
+  "hero": "1780445392484-5fb7d5610708",
+  "heroAlt": "Hands fastening metal roofing",
+  "about": "1635424709961-f3a150459ad4",
+  "about2": "1673645652350-6a4c31c1c78f",
+  "aboutAlt": "Roofers working on a house",
+  "gallery": [
+   "1787672357715-46d73872fe79",
+   "1635424824849-1b09bdcc55b1",
+   "1763665814485-a0a1b6f51ed7",
+   "1779941373840-a93f6e0d5db0",
+   "1779941674155-429b26d214c4",
+   "1632759145351-1d592919f522"
+  ]
+ },
+ "servicesHead": "Roofing & maintenance services",
+ "servicesSub": "For homes and commercial properties.",
+ "services": [
+  {
+   "id": "repairs",
+   "title": "Roof repairs",
+   "img": "1635424824849-1b09bdcc55b1",
+   "short": "Fix it before it gets worse.",
+   "long": "Roof repairs for homes and commercial buildings, including metal and tiled roofs.",
+   "points": [
+    "Metal roofs",
+    "Tiled roofs",
+    "Roof vents"
+   ]
+  },
+  {
+   "id": "reroofing",
+   "title": "Re-roofing & metal roofing",
+   "img": "1787672357715-46d73872fe79",
+   "short": "A new roof overhead.",
+   "long": "Re-roofing and metal roofing when a repair is no longer enough.",
+   "points": [
+    "Re-roofing",
+    "Metal roofing",
+    "Homes & commercial"
+   ]
+  },
+  {
+   "id": "restorations",
+   "title": "Roof restorations",
+   "img": "1632759145351-1d592919f522",
+   "short": "New life for a tired roof.",
+   "long": "Restoration work for roofs that are showing their age.",
+   "points": [
+    "Restorations",
+    "Roof tiling",
+    "Maintenance"
+   ]
+  },
+  {
+   "id": "gutters",
+   "title": "Gutters & downpipes",
+   "img": "1763665814485-a0a1b6f51ed7",
+   "short": "Repairs, cleaning and guards.",
+   "long": "Gutter repairs, gutter cleaning, gutter guard installation and downpipe repairs.",
+   "points": [
+    "Gutter repairs & cleaning",
+    "Gutter guard",
+    "Downpipes"
+   ]
+  },
+  {
+   "id": "fascia",
+   "title": "Fascia, soffits & cladding",
+   "img": "1673645652350-6a4c31c1c78f",
+   "short": "The edges and the walls.",
+   "long": "Fascia and soffit installation, plus cladding.",
+   "points": [
+    "Fascia",
+    "Soffits",
+    "Cladding"
+   ]
+  }
+ ],
+ "whyHead": "One call for the whole roofline",
+ "whyText": "Roof, gutters, fascia, soffits and cladding handled by one local business, so you don't have to line up several trades.",
+ "why": [
+  "Based in Longford",
+  "Homes and commercial properties",
+  "Roof, gutters and cladding together",
+  "Cash, card, EFT and direct debit accepted"
+ ],
+ "galleryHead": "Roofing work",
+ "gallerySub": "The kind of jobs we take on.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Longford and the Launceston area. We come to you."
+  ],
+  [
+   "Do you do gutters?",
+   "Yes: gutter repairs, cleaning, gutter guard and downpipe repairs."
+  ],
+  [
+   "Do you work on commercial buildings?",
+   "Yes, both homes and commercial properties."
+  ],
+  [
+   "How can I pay?",
+   "Cash, EFT, EFTPOS, Visa, Mastercard, account or direct debit."
+  ]
+ ],
+ "aboutHead": "About A-J Roofing & Maintenance",
+ "aboutSub": "A Longford roofing business.",
+ "aboutParas": [
+  "A-J Roofing & Maintenance is a roofing business based in Longford, Tasmania, serving homes and commercial properties.",
+  "The work covers roofing, gutters, fascia, soffits and cladding, with a focus on repairs and re-roofing.",
+  "Call or text 0409 355 150, or find us on Facebook."
+ ],
+ "valuesHead": "What to expect",
+ "values": [
+  [
+   "Local",
+   "Based in Longford."
+  ],
+  [
+   "Complete",
+   "Roof, gutters, fascia and cladding."
+  ],
+  [
+   "Easy",
+   "Mobile service with plenty of ways to pay."
+  ]
+ ],
+ "contactHead": "Get a roofing quote",
+ "contactSub": "Tell us about your roof or gutters and we'll get back to you. Or call 0409 355 150.",
+ "bandText": "Leaking roof or tired gutters?",
+ "footerBlurb": "Roofing, gutters, fascia and cladding in Longford and the Launceston area, TAS.",
+ "hours": [
+  [
+   "Mon–Fri",
+   "9:00am – 5:00pm"
+  ],
+  [
+   "Sat–Sun",
+   "Closed"
+  ]
+ ],
+ "reviews": [],
+ "theme": {
+  "radius": "6px",
+  "btnRadius": "4px",
+  "h1max": "96px",
+  "logoRadius": 4,
+  "headTrack": "-0.01em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "icon": "layers",
+  "fontsQuery": "family=Archivo+Narrow:wght@500;700&family=Hanken+Grotesk:wght@400;500;700",
+  "headFont": "'Archivo Narrow',system-ui,sans-serif",
+  "bodyFont": "'Hanken Grotesk',system-ui,sans-serif",
+  "bg": "#F6F7F4",
+  "surface": "#E6EAE1",
+  "ink": "#1C2622",
+  "muted": "#57625C",
+  "line": "#D3DACD",
+  "brand": "#2C4A52",
+  "brand2": "#1D343A",
+  "accent": "#E4572E",
+  "headerBg": "#1D343A",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(20,36,40,.62)",
+  "footBg": "#14252A",
+  "footInk": "#A9B8B6",
+  "footHead": "#FF8A66",
+  "logoBg": "#E4572E",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "bar",
+   "hero": "stack",
+   "stats": "ticker",
+   "services": "tiles",
+   "why": "splitR",
+   "gallery": "grid",
+   "reviews": "light",
+   "hours": "grid",
+   "cta": "band",
+   "footer": "grid",
+   "pagehead": "image",
+   "decor": "grid",
+   "btn": "shadow",
+   "order": "F",
+   "eyebrow": true
+  },
+  "hero": "stack"
+ },
+ "phoneIntl": "+61409355150",
+ "street": "",
+ "short": "A-J Roofing & Maintenance"
+}
