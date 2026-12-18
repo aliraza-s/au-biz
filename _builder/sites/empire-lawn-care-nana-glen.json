@@ -1,0 +1,267 @@
+{
+ "slug": "empire-lawn-care-nana-glen",
+ "name": "Empire Lawn Care & Maintenance",
+ "short": "Empire Lawn Care",
+ "schemaType": "HomeAndConstructionBusiness",
+ "tag": "Lawn care · Nana Glen NSW",
+ "ctaLabel": "Get a free quote",
+ "formHead": "Yard job",
+ "formButton": "Send job details",
+ "formExtra": [
+  [
+   "What needs doing?",
+   "job"
+  ]
+ ],
+ "reviewsHead": "What customers say",
+ "reviewsSub": "Excerpts from Google reviews.",
+ "suburb": "Nana Glen",
+ "state": "NSW",
+ "postcode": "2450",
+ "phone": "0429 073 192",
+ "formEmail": "empirelawncareandmaintenance@gmail.com",
+ "topline": "Lawn care for Coffs Harbour & the Orara Valley · Call Chris 0429 073 192",
+ "addressLine": "Based in Nana Glen NSW 2450",
+ "street": "",
+ "area": "Coffs Harbour & the Orara Valley",
+ "areaShort": "Coffs Coast",
+ "areaText": "Based in Nana Glen, Empire Lawn Care & Maintenance services Coramba, Karangi, Glenreagh, Nana Glen, Upper Orara, Woolgoolga, Moonee Beach, Coffs Harbour, Boambee and Toormina. Call 0429 073 192.",
+ "mapQuery": "Nana Glen NSW 2450",
+ "seoTitle": "Lawn Mowing in Nana Glen & Coffs Harbour",
+ "metaDesc": "Empire Lawn Care & Maintenance: lawn mowing, grass seeding and property maintenance from Nana Glen to Coffs Harbour and Woolgoolga. 4.7★ from 13 Google reviews. Call Chris on 0429 073 192.",
+ "ownerOrUs": "Chris",
+ "badge": [
+  "4.7★ from 13 Google reviews",
+  "Nana Glen based"
+ ],
+ "hero": {
+  "title": "Lawn care from Nana Glen to the Coffs Coast.",
+  "titleHtml": "Lawns that<br>always look great.",
+  "lede": "Mowing, edges, grass seeding and property maintenance for homes across the Orara Valley and Coffs Harbour. Horticulture-qualified, reliable and reasonably priced.",
+  "trust": [
+   "Free quotes",
+   "Horticulture qualified",
+   "Reasonably priced"
+  ]
+ },
+ "images": {
+  "hero": "1734303023491-db8037a21f09",
+  "heroAlt": "Man mowing a lawn",
+  "about": "1689728318937-17d24bc0a65c",
+  "about2": "1764969370921-7c8df49171cd",
+  "aboutAlt": "Edging a lawn with a trimmer",
+  "gallery": [
+   "1458245201577-fc8a130b8829",
+   "1668120089662-42642838cfef",
+   "1738193830098-2d92352a1856",
+   "1779636489740-6077a4198be6",
+   "1623358519330-00f61d89396b",
+   "1621272156568-7306716648df"
+  ]
+ },
+ "servicesHead": "Yard work, sorted",
+ "servicesSub": "More than just lawns.",
+ "services": [
+  {
+   "id": "mowing",
+   "title": "Lawn mowing & maintenance",
+   "img": "1734303023491-db8037a21f09",
+   "short": "Push or zero-turn mower.",
+   "long": "Regular lawn mowing and maintenance with a push mower or zero-turn mower to suit the block.",
+   "points": [
+    "Push & zero-turn mowers",
+    "Regular service",
+    "Tidy finish"
+   ]
+  },
+  {
+   "id": "edges",
+   "title": "Edges, hedges & weeds",
+   "img": "1764969370921-7c8df49171cd",
+   "short": "The finishing touches.",
+   "long": "Whipper snipper, hedge trimmer, leaf blower and weed spray applicator, backed by chemical application qualifications.",
+   "points": [
+    "Whipper snipping",
+    "Hedge trimming",
+    "Weed spraying"
+   ]
+  },
+  {
+   "id": "seeding",
+   "title": "Grass seeding",
+   "img": "1458245201577-fc8a130b8829",
+   "short": "Bring the lawn back.",
+   "long": "Grass seeding to fill bare patches, with horticulture know-how behind it.",
+   "points": [
+    "Grass seeding",
+    "Horticulture qualified",
+    "Lawn advice"
+   ]
+  },
+  {
+   "id": "property",
+   "title": "Property maintenance",
+   "img": "1689728318937-17d24bc0a65c",
+   "short": "All types of homes.",
+   "long": "Maintenance for all types of residential properties, and customers have had old solar panels cleaned to look like new.",
+   "points": [
+    "Residential properties",
+    "Solar panel cleaning",
+    "Free quotes"
+   ]
+  }
+ ],
+ "whyHead": "Why the Coffs Coast calls Empire",
+ "whyText": "Customers describe the team as reliable, reasonably priced and doing quality work, with horticulture knowledge that stands out.",
+ "why": [
+  "4.7★ from 13 Google reviews",
+  "Horticulture & chemical qualifications",
+  "Heavy rigid and excavator licences",
+  "Free quotes"
+ ],
+ "galleryHead": "Fresh cuts",
+ "gallerySub": "Lawns, edges and gardens.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Coramba, Karangi, Glenreagh, Nana Glen, Upper Orara, Woolgoolga, Moonee Beach, Coffs Harbour, Boambee and Toormina."
+  ],
+  [
+   "Is the quote free?",
+   "Yes. Call Chris on 0429 073 192 for a free quote."
+  ],
+  [
+   "Do you only mow lawns?",
+   "No. Empire also does edges, hedges, weed spraying, grass seeding and residential property maintenance."
+  ],
+  [
+   "What are your hours?",
+   "Monday to Friday 8am – 6pm, Saturday 9am – 12pm."
+  ]
+ ],
+ "aboutHead": "About Empire Lawn Care & Maintenance",
+ "aboutSub": "Lawn care and property maintenance from Nana Glen, NSW.",
+ "aboutParas": [
+  "Empire Lawn Care & Maintenance is based in Nana Glen and looks after homes from the Orara Valley to Coffs Harbour and Woolgoolga.",
+  "The business holds horticulture and chemical application qualifications, plus heavy rigid and excavator licences, and works with push and zero-turn mowers, whipper snippers, leaf blowers, hedge trimmers and a weed spray applicator.",
+  "Customers mention Chris, Jacob and Ryan by name for reliable, quality work at a reasonable price. Call Chris on 0429 073 192 for a free quote."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Reliable",
+   "Turns up and gets it done."
+  ],
+  [
+   "Fair",
+   "Reasonably priced."
+  ],
+  [
+   "Qualified",
+   "Horticulture know-how."
+  ]
+ ],
+ "contactHead": "Get a free quote",
+ "contactSub": "Tell Chris about your yard and he'll get back to you. Or call 0429 073 192.",
+ "bandText": "Lawn getting away from you?",
+ "footerBlurb": "Lawn mowing, grass seeding and property maintenance from Nana Glen to Coffs Harbour, NSW.",
+ "hours": [
+  [
+   "Mon – Fri",
+   "8:00 am – 6:00 pm"
+  ],
+  [
+   "Saturday",
+   "9:00 am – 12:00 pm"
+  ],
+  [
+   "Sunday",
+   "Closed"
+  ]
+ ],
+ "rating": 4.7,
+ "reviewCount": 13,
+ "ratingSource": "Google",
+ "reviews": [
+  {
+   "text": "Can't fault their service - reliable, reasonably priced and quality work.",
+   "who": "Nat L",
+   "src": "Google"
+  },
+  {
+   "text": "Chris and Jacob do a wonderful job and are also very reasonably priced.",
+   "who": "L C",
+   "src": "Google"
+  },
+  {
+   "text": "Ryan has done a tremendous job cleaning our old solar panels to look like new.",
+   "who": "Cath K",
+   "src": "Google"
+  },
+  {
+   "text": "The team at Empire Lawn Care and Maintenance takes great care and provides excellent service",
+   "who": "Zita-anne C",
+   "src": "Google"
+  },
+  {
+   "text": "…his knowledge of horticulture is astounding",
+   "who": "Tom D",
+   "src": "Google"
+  },
+  {
+   "text": "…my lawns always look great!",
+   "who": "Briony B",
+   "src": "Google"
+  }
+ ],
+ "theme": {
+  "radius": "20px",
+  "btnRadius": "999px",
+  "h1max": "80px",
+  "logoRadius": 20,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "800",
+  "icon": "turf",
+  "fontsQuery": "family=Bitter:wght@600;700;800&family=Karla:wght@400;500;700",
+  "headFont": "'Bitter',Georgia,serif",
+  "bodyFont": "'Karla',system-ui,sans-serif",
+  "bg": "#F7F9F2",
+  "surface": "#E7F0DA",
+  "ink": "#16240F",
+  "muted": "#4F5E46",
+  "line": "#D3E2C1",
+  "brand": "#2D6A2E",
+  "brand2": "#1D4A1F",
+  "onBrand": "#FFFFFF",
+  "accent": "#B5E655",
+  "onAccent": "#142008",
+  "headerBg": "#1D4A1F",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(16,40,16,.62)",
+  "footBg": "#13301A",
+  "footInk": "#B3C9A8",
+  "footHead": "#B5E655",
+  "logoBg": "#B5E655",
+  "logoFg": "#1D4A1F",
+  "layout": {
+   "nav": "stripe",
+   "hero": "split",
+   "stats": "pills",
+   "services": "cards",
+   "why": "stackimg",
+   "gallery": "grid",
+   "reviews": "slider",
+   "hours": "mapbg",
+   "cta": "card",
+   "footer": "simple",
+   "pagehead": "solid",
+   "decor": "dots",
+   "btn": "flat",
+   "order": "E",
+   "eyebrow": true
+  },
+  "hero": "split"
+ },
+ "phoneIntl": "+61429073192"
+}

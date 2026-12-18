@@ -1,0 +1,245 @@
+{
+ "slug": "silver-city-removals-broken-hill",
+ "name": "Silver City Removals",
+ "short": "Silver City",
+ "schemaType": "MovingCompany",
+ "tag": "Removals & storage · Broken Hill NSW",
+ "ctaLabel": "Get a moving quote",
+ "formHead": "Your move",
+ "formButton": "Send move details",
+ "formExtra": [
+  [
+   "Moving from / to",
+   "job"
+  ]
+ ],
+ "reviewsHead": "Reviews",
+ "reviewsSub": "",
+ "suburb": "Broken Hill",
+ "state": "NSW",
+ "postcode": "2880",
+ "phone": "0439 318 810",
+ "facebook": "https://www.facebook.com/pages/Silver-City-Removals/653263661477967",
+ "topline": "Removals & storage in Broken Hill · Call 0439 318 810",
+ "addressLine": "Broken Hill NSW 2880",
+ "street": "",
+ "area": "Broken Hill & the Far West",
+ "areaShort": "Broken Hill",
+ "areaText": "Silver City Removals is a locally owned, family-run removals business in Broken Hill, covering the Far West region with local, interstate and backloading moves. Call 0439 318 810.",
+ "mapQuery": "Broken Hill NSW 2880",
+ "seoTitle": "Removalist in Broken Hill",
+ "metaDesc": "Silver City Removals: locally owned, family-run removals and storage in Broken Hill. Home and office moves, packing, storage, local and interstate. Free estimates. Call 0439 318 810.",
+ "ownerOrUs": "us",
+ "badge": [
+  "Locally owned",
+  "Family-run"
+ ],
+ "hero": {
+  "title": "Removals and storage in Broken Hill.",
+  "titleHtml": "Moving out of,<br>into or around<br>the Silver City.",
+  "lede": "Locally owned and family-run. Home and office removals, packing, storage and moves local, interstate or by backload, with free estimates.",
+  "trust": [
+   "Free estimates",
+   "Local & interstate",
+   "Storage"
+  ]
+ },
+ "images": {
+  "hero": "1783473007464-1dbf2ff30dec",
+  "heroAlt": "Removal truck and a mover carrying furniture",
+  "about": "1714647211902-bb711d643a17",
+  "about2": "1580674285054-bed31e145f59",
+  "aboutAlt": "Movers loading a truck",
+  "gallery": [
+   "1766040923580-16ad32fae8b4",
+   "1758523670991-ee93bc48d81d",
+   "1694113372786-2553caec0c76",
+   "1773625706534-4cfa0e74f229",
+   "1566576721346-d4a3b4eaeb55",
+   "1758523671893-0ba21cf4260f"
+  ]
+ },
+ "servicesHead": "Every part of the move",
+ "servicesSub": "From packing boxes to storage.",
+ "services": [
+  {
+   "id": "home",
+   "title": "Home removals",
+   "img": "1758523670991-ee93bc48d81d",
+   "short": "House moves in town.",
+   "long": "Home removals in and around Broken Hill.",
+   "points": [
+    "House moves",
+    "Furniture",
+    "Free estimates"
+   ]
+  },
+  {
+   "id": "office",
+   "title": "Office removals",
+   "img": "1620455800201-7f00aeef12ed",
+   "short": "Business moves.",
+   "long": "Office removals for local businesses.",
+   "points": [
+    "Office moves",
+    "Careful loading",
+    "Free estimates"
+   ]
+  },
+  {
+   "id": "interstate",
+   "title": "Interstate & backloading",
+   "img": "1783473007464-1dbf2ff30dec",
+   "short": "Leaving the Far West?",
+   "long": "Local, interstate and backloading moves, plus transport.",
+   "points": [
+    "Interstate moves",
+    "Backloading",
+    "Transport"
+   ]
+  },
+  {
+   "id": "packing",
+   "title": "Packing & materials",
+   "img": "1766040923580-16ad32fae8b4",
+   "short": "Packed and unpacked.",
+   "long": "Packing and unpacking, and packaging materials for your move.",
+   "points": [
+    "Packing",
+    "Unpacking",
+    "Packaging materials"
+   ]
+  },
+  {
+   "id": "storage",
+   "title": "Storage",
+   "img": "1694113372786-2553caec0c76",
+   "short": "Somewhere to keep it.",
+   "long": "Storage for furniture and belongings between moves.",
+   "points": [
+    "Storage",
+    "Moving insurance available",
+    "Ask for details"
+   ]
+  }
+ ],
+ "whyHead": "Why move with Silver City",
+ "whyText": "A locally owned, family-run business that knows Broken Hill, with storage, packing and interstate moves under one roof.",
+ "why": [
+  "Locally owned & family-run",
+  "Free estimates",
+  "Storage available",
+  "Local, interstate & backloading"
+ ],
+ "galleryHead": "Moving day",
+ "gallerySub": "Boxes, trucks and furniture.",
+ "faq": [
+  [
+   "Do you give free estimates?",
+   "Yes. Call 0439 318 810 for a free estimate."
+  ],
+  [
+   "Do you do interstate moves?",
+   "Yes, local, interstate and backloading moves."
+  ],
+  [
+   "Do you offer storage?",
+   "Yes, storage is available, along with packing and packaging materials."
+  ],
+  [
+   "When are you open?",
+   "Monday to Friday 9:30am – 5pm, Saturday 10am – 4pm."
+  ]
+ ],
+ "aboutHead": "About Silver City Removals",
+ "aboutSub": "Locally owned removals in Broken Hill, NSW.",
+ "aboutParas": [
+  "Silver City Removals is a locally owned, family-run removals and storage business in Broken Hill, servicing the Far West region.",
+  "It handles home and office removals, packing and unpacking, packaging materials, storage, transport and moving insurance, with local, interstate and backloading moves.",
+  "Estimates are free. Call 0439 318 810 or message on Facebook to talk about your move."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Local",
+   "Owned and run in Broken Hill."
+  ],
+  [
+   "Family",
+   "A family-run business."
+  ],
+  [
+   "Upfront",
+   "Free estimates."
+  ]
+ ],
+ "contactHead": "Get a moving quote",
+ "contactSub": "Tell us where you're moving and we'll get back to you. Or call 0439 318 810.",
+ "bandText": "Moving soon?",
+ "footerBlurb": "Locally owned, family-run removals and storage in Broken Hill, NSW.",
+ "hours": [
+  [
+   "Mon – Fri",
+   "9:30 am – 5:00 pm"
+  ],
+  [
+   "Saturday",
+   "10:00 am – 4:00 pm"
+  ],
+  [
+   "Sunday",
+   "Closed"
+  ]
+ ],
+ "reviews": [],
+ "theme": {
+  "radius": "18px",
+  "btnRadius": "12px",
+  "h1max": "78px",
+  "logoRadius": 16,
+  "headTrack": "-0.01em",
+  "headExtra": "",
+  "headWeight": "400",
+  "icon": "truck",
+  "fontsQuery": "family=Archivo+Black&family=Work+Sans:wght@400;500;700",
+  "headFont": "'Archivo Black',Impact,sans-serif",
+  "bodyFont": "'Work Sans',system-ui,sans-serif",
+  "bg": "#F4F5F7",
+  "surface": "#E3E6EB",
+  "ink": "#16191F",
+  "muted": "#525a66",
+  "line": "#CDD2DA",
+  "brand": "#4A5568",
+  "brand2": "#2D3440",
+  "onBrand": "#FFFFFF",
+  "accent": "#D62839",
+  "onAccent": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#2D3440",
+  "overlay": "rgba(30,35,45,.66)",
+  "footBg": "#1E232B",
+  "footInk": "#B4BCC8",
+  "footHead": "#E5E9EF",
+  "logoBg": "#D62839",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "split",
+   "hero": "card",
+   "stats": "none",
+   "services": "side",
+   "why": "split",
+   "gallery": "tilt",
+   "reviews": "light",
+   "hours": "grid",
+   "cta": "dark",
+   "footer": "grid",
+   "pagehead": "image",
+   "decor": "blob",
+   "btn": "arrow",
+   "order": "A",
+   "eyebrow": true
+  },
+  "hero": "card"
+ },
+ "phoneIntl": "+61439318810"
+}
