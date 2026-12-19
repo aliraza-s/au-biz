@@ -1,0 +1,276 @@
+{
+ "slug": "tony-brown-plumbing-grafton",
+ "name": "Tony Brown Plumbing & Gas Services",
+ "short": "Tony Brown Plumbing",
+ "schemaType": "Plumber",
+ "tag": "Plumber & gasfitter · Grafton NSW",
+ "ctaLabel": "Book a plumber",
+ "formHead": "Plumbing or gas job",
+ "formButton": "Send job details",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "What needs fixing?",
+   "job"
+  ]
+ ],
+ "reviewsHead": "What Grafton customers say",
+ "reviewsSub": "From Localsearch reviews.",
+ "suburb": "Grafton",
+ "state": "NSW",
+ "postcode": "2460",
+ "phone": "0419 998 068",
+ "phoneIntl": "+61419998068",
+ "topline": "Plumbing & gas for Grafton and surrounds · Call 0419 998 068",
+ "addressLine": "41 MacKay St, Grafton NSW 2460",
+ "street": "41 MacKay St",
+ "area": "Grafton and surrounding areas",
+ "areaShort": "Grafton & South Grafton",
+ "areaText": "Tony Brown Plumbing & Gas Services is based on MacKay St in Grafton and services Grafton, South Grafton and surrounding areas. Call 0419 998 068 to check your area.",
+ "mapQuery": "41 MacKay St, Grafton NSW 2460",
+ "seoTitle": "Plumber & Gasfitter in Grafton",
+ "metaDesc": "Tony Brown Plumbing & Gas Services, Grafton NSW: plumbing, gas fitting, hot water, blocked drains, septic tanks, roofing and guttering. 20+ years in the trade. Call 0419 998 068.",
+ "ownerOrUs": "Tony",
+ "badge": [
+  "20+ years experience",
+  "Grafton & surrounds"
+ ],
+ "hero": {
+  "title": "Plumbing and gas in Grafton.",
+  "titleHtml": "Grafton plumbing<br>and gas, sorted.",
+  "lede": "Domestic, commercial and industrial plumbing and gas fitting across Grafton and surrounding areas. Hot water, blocked drains, burst pipes, septic tanks and roof and guttering repairs, with fast response times.",
+  "trust": [
+   "20+ years experience",
+   "Fully insured",
+   "Free quotes"
+  ]
+ },
+ "images": {
+  "hero": "1749532125405-70950966b0e5",
+  "heroAlt": "Plumber repairing bathroom pipes",
+  "about": "1676210133055-eab6ef033ce3",
+  "about2": "1761758674188-2b8e4c89c5e2",
+  "aboutAlt": "Plumber working under a sink",
+  "gallery": [
+   "1542013936693-884638332954",
+   "1768321913920-d3ac011e0683",
+   "1620653713380-7a34b773fef8",
+   "1676210134190-3f2c0d5cf58d",
+   "1611288875785-f62fb9b044a7",
+   "1763665814485-a0a1b6f51ed7"
+  ]
+ },
+ "servicesHead": "Plumbing and gas services",
+ "servicesSub": "For homes, businesses and industrial sites around Grafton.",
+ "services": [
+  {
+   "id": "plumbing",
+   "title": "Plumbing repairs",
+   "img": "1676210134188-4c05dd172f89",
+   "short": "Leaking taps and burst pipes.",
+   "long": "General plumbing repairs and maintenance, from leaking taps to burst pipes, for homes and businesses.",
+   "points": [
+    "Leaking tap repairs",
+    "Burst pipe repairs",
+    "Plumbing maintenance"
+   ]
+  },
+  {
+   "id": "gas",
+   "title": "Gas fitting",
+   "img": "1761758674188-2b8e4c89c5e2",
+   "short": "Gas work done properly.",
+   "long": "Gas fitting services for homes, businesses and industrial sites around Grafton.",
+   "points": [
+    "Domestic gas",
+    "Commercial gas",
+    "Gas repairs"
+   ]
+  },
+  {
+   "id": "hot-water",
+   "title": "Hot water",
+   "img": "1542013936693-884638332954",
+   "short": "Solar and electric systems.",
+   "long": "Hot water system installation, solar and electric, including Rheem, Dux and Thermann systems.",
+   "points": [
+    "Solar hot water",
+    "Electric hot water",
+    "Rheem, Dux & Thermann"
+   ]
+  },
+  {
+   "id": "drains",
+   "title": "Drains & septic",
+   "img": "1607472586893-edb57bdc0e39",
+   "short": "Blocked drains cleared.",
+   "long": "Blocked drain clearing plus septic tank installation and repair.",
+   "points": [
+    "Blocked drains",
+    "Septic tank installation",
+    "Septic repairs"
+   ]
+  },
+  {
+   "id": "roofing",
+   "title": "Roof & guttering",
+   "img": "1611288875785-f62fb9b044a7",
+   "short": "Repairs and replacements.",
+   "long": "Roof and guttering repairs and replacements.",
+   "points": [
+    "Roof repairs",
+    "Gutter repairs",
+    "Gutter replacement"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Commercial & industrial",
+   "img": "1620653713380-7a34b773fef8",
+   "short": "Plumbing for businesses.",
+   "long": "Commercial and industrial plumbing, including backflow prevention.",
+   "points": [
+    "Commercial plumbing",
+    "Industrial plumbing",
+    "Backflow prevention"
+   ]
+  }
+ ],
+ "whyHead": "Why Grafton calls Tony",
+ "whyText": "More than 20 years in the industry, known for reliable service and fast response times. One customer rang at 11am on a Saturday and had a plumber there within half an hour.",
+ "why": [
+  "20+ years industry experience",
+  "Fast response times",
+  "Fully insured",
+  "Free quotes"
+ ],
+ "galleryHead": "On the job",
+ "gallerySub": "Hot water, drains, gas and roofing.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Grafton, South Grafton and surrounding areas."
+  ],
+  [
+   "Do you do gas fitting?",
+   "Yes. Plumbing and gas fitting for homes, businesses and industrial sites."
+  ],
+  [
+   "Can you install a new hot water system?",
+   "Yes, solar and electric systems, including Rheem, Dux and Thermann."
+  ],
+  [
+   "How can I pay?",
+   "Cash, EFT, EFTPOS, Mastercard and Visa."
+  ]
+ ],
+ "aboutHead": "About Tony Brown Plumbing & Gas",
+ "aboutSub": "Plumbing and gas from MacKay St, Grafton.",
+ "aboutParas": [
+  "Tony Brown Plumbing & Gas Services is a plumbing and gas business on MacKay St in Grafton, servicing Grafton and surrounding areas.",
+  "With more than 20 years of industry experience, the business handles domestic, commercial and industrial plumbing, gas fitting, hot water, blocked drains, septic tanks and roof and guttering work.",
+  "Customers mention fast call-outs, excellent workmanship and easy dealings. Call 0419 998 068 for a free quote."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Reliable",
+   "Turns up and gets it fixed."
+  ],
+  [
+   "Fast",
+   "Quick response when you need help."
+  ],
+  [
+   "Professional",
+   "Excellent workmanship."
+  ]
+ ],
+ "contactHead": "Book a plumber",
+ "contactSub": "Tell us what needs fixing and we'll get back to you. Or call 0419 998 068.",
+ "bandText": "Burst pipe, blocked drain or no hot water?",
+ "footerBlurb": "Plumbing and gas fitting for Grafton and surrounding areas, NSW.",
+ "hours": [
+  [
+   "Quotes",
+   "Free, call or text"
+  ],
+  [
+   "Phone",
+   "0419 998 068"
+  ],
+  [
+   "Area",
+   "Grafton & surrounds"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "I rang at 11am on a Saturday with a broken tap pipe near the meter. They were here within half an hour, had it fixed quickly and did a great job. Highly recommend.",
+   "who": "Pats",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Extremely professional service, excellent workmanship and easy to deal with. Thank you so much.",
+   "who": "Danielle Walker",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Great bloke better tradesman would highly recommend to friends and family",
+   "who": "Daniel Ryan",
+   "src": "Localsearch"
+  }
+ ],
+ "theme": {
+  "radius": "14px",
+  "btnRadius": "10px",
+  "h1max": "84px",
+  "logoRadius": 14,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "700",
+  "icon": "tap",
+  "fontsQuery": "family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600",
+  "headFont": "'Barlow Condensed',Impact,sans-serif",
+  "bodyFont": "'Barlow',system-ui,sans-serif",
+  "bg": "#F4F8F8",
+  "surface": "#E1EEEE",
+  "ink": "#0E2224",
+  "muted": "#4A6062",
+  "line": "#CBDDDD",
+  "brand": "#0F5C63",
+  "brand2": "#0A4045",
+  "onBrand": "#FFFFFF",
+  "accent": "#F28C28",
+  "onAccent": "#1E1205",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#0A4045",
+  "overlay": "rgba(6,40,44,.66)",
+  "footBg": "#082F33",
+  "footInk": "#A9C6C8",
+  "footHead": "#F5A85C",
+  "logoBg": "#0F5C63",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "pill",
+   "hero": "stack",
+   "stats": "strip",
+   "services": "list",
+   "why": "dark",
+   "gallery": "strip",
+   "reviews": "featured",
+   "hours": "cards",
+   "cta": "card",
+   "footer": "bold",
+   "pagehead": "solid",
+   "decor": "blob",
+   "btn": "shadow",
+   "order": "A",
+   "eyebrow": true
+  },
+  "hero": "stack"
+ }
+}

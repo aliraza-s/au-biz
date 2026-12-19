@@ -1,0 +1,235 @@
+{
+ "slug": "troy-knott-painter-birralee",
+ "name": "Troy Knott Painter & Decorator",
+ "short": "Troy Knott",
+ "schemaType": "HousePainter",
+ "tag": "Painter & decorator · Birralee TAS",
+ "ctaLabel": "Ask for a quote",
+ "formHead": "Painting job",
+ "formButton": "Send to Troy",
+ "formExtra": [
+  [
+   "Suburb or town",
+   "suburb"
+  ],
+  [
+   "What needs painting?",
+   "job"
+  ]
+ ],
+ "reviewsHead": "What customers say",
+ "reviewsSub": "From SureQuote reviews.",
+ "suburb": "Birralee",
+ "state": "TAS",
+ "postcode": "7303",
+ "phone": "0476 538 076",
+ "phoneIntl": "+61476538076",
+ "topline": "Painter & decorator in Birralee, northern Tasmania · Call Troy 0476 538 076",
+ "addressLine": "Birralee, TAS 7303",
+ "street": "",
+ "area": "Birralee and northern Tasmania",
+ "areaShort": "Birralee",
+ "areaText": "Troy Knott Painter & Decorator is based in Birralee in Tasmania's Meander Valley. Call or text Troy on 0476 538 076 to check whether he can get to you.",
+ "mapQuery": "Birralee TAS 7303",
+ "seoTitle": "Painter & Decorator in Birralee, Tasmania",
+ "metaDesc": "Troy Knott Painter & Decorator, Birralee TAS: house painting, business repaints and plasterboard repairs. Call Troy on 0476 538 076.",
+ "ownerOrUs": "Troy",
+ "badge": [
+  "Painter & decorator",
+  "Birralee, TAS"
+ ],
+ "hero": {
+  "title": "Painter and decorator in Birralee, Tasmania.",
+  "titleHtml": "A finish your<br>house deserves.",
+  "lede": "House painting, business repaints and plasterboard repairs from Troy Knott, a painter and decorator based in Birralee. Customers call his work professional, reliable and high quality.",
+  "trust": [
+   "Professional",
+   "Reliable",
+   "High quality finish"
+  ]
+ },
+ "images": {
+  "hero": "1742900280861-32bed068938b",
+  "heroAlt": "Painter on a ladder painting a wall",
+  "about": "1717281234297-3def5ae3eee1",
+  "about2": "1674376360445-2996327553e7",
+  "aboutAlt": "Painter rolling a wall",
+  "gallery": [
+   "1776269077163-e26abbc6189d",
+   "1693985120993-e9b203ce7631",
+   "1564078516393-cf04bd966897",
+   "1774199496664-a9690967be5a",
+   "1562259949-e8e7689d7828",
+   "1770941633927-b7a15557e0e1"
+  ]
+ },
+ "servicesHead": "Painting and decorating",
+ "servicesSub": "For homes and businesses.",
+ "services": [
+  {
+   "id": "houses",
+   "title": "House painting",
+   "img": "1693985120993-e9b203ce7631",
+   "short": "Your home, freshly painted.",
+   "long": "House painting with a high quality finish.",
+   "points": [
+    "House painting",
+    "Careful preparation",
+    "High quality finish"
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Business upkeep",
+   "img": "1742900280864-bcc27353ceba",
+   "short": "Keep your premises looking sharp.",
+   "long": "Ongoing painting for businesses, all year round, to keep premises looking their best.",
+   "points": [
+    "Year-round upkeep",
+    "Business premises",
+    "Reliable"
+   ]
+  },
+  {
+   "id": "plaster",
+   "title": "Plasterboard repairs",
+   "img": "1564078516393-cf04bd966897",
+   "short": "Damage fixed before painting.",
+   "long": "Damaged plasterboard repaired as part of the paint job, without needing another tradie.",
+   "points": [
+    "Plasterboard repairs",
+    "Done before painting",
+    "One tradie"
+   ]
+  }
+ ],
+ "whyHead": "Why customers choose Troy",
+ "whyText": "Customers rely on Troy all year round, and say he painted their house and fixed damaged plasterboard without them needing to find another tradie.",
+ "why": [
+  "Painter & decorator",
+  "Plasterboard repairs too",
+  "Homes and businesses",
+  "Based in Birralee"
+ ],
+ "galleryHead": "Paint work",
+ "gallerySub": "Interiors, exteriors and repairs.",
+ "faq": [
+  [
+   "Where are you based?",
+   "Birralee, in Tasmania's Meander Valley."
+  ],
+  [
+   "Do you paint businesses as well as homes?",
+   "Yes. One business customer relies on Troy all year round."
+  ],
+  [
+   "Can you fix damaged plasterboard?",
+   "Yes, plasterboard repairs can be done as part of the paint job."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text Troy on 0476 538 076, or use the contact page."
+  ]
+ ],
+ "aboutHead": "About Troy Knott",
+ "aboutSub": "Painter & decorator in Birralee, TAS.",
+ "aboutParas": [
+  "Troy Knott is a painter and decorator based in Birralee, in Tasmania's Meander Valley.",
+  "He paints homes and keeps business premises looking their best, and can repair damaged plasterboard as part of the job.",
+  "Customers describe him as professional and reliable with a high quality finish. Call or text Troy on 0476 538 076."
+ ],
+ "valuesHead": "How Troy works",
+ "values": [
+  [
+   "Professional",
+   "Treats every job properly."
+  ],
+  [
+   "Reliable",
+   "Customers use him year-round."
+  ],
+  [
+   "Quality",
+   "A high quality finish."
+  ]
+ ],
+ "contactHead": "Ask for a quote",
+ "contactSub": "Tell Troy what needs painting and he'll get back to you. Or call 0476 538 076.",
+ "bandText": "Time for a fresh coat?",
+ "footerBlurb": "Painter & decorator based in Birralee, Tasmania.",
+ "hours": [
+  [
+   "Quotes",
+   "Call or text Troy"
+  ],
+  [
+   "Phone",
+   "0476 538 076"
+  ],
+  [
+   "Based in",
+   "Birralee, TAS"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "We rely on Troy all year around to keep our business looking it's best. Highly recommended. Professional and reliable. High quality finish.",
+   "who": "Penguin C",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Troy did an amazing job painting our house, he also fixed lots of damaged plaster board…",
+   "who": "Marucs",
+   "src": "SureQuote"
+  }
+ ],
+ "theme": {
+  "radius": "2px",
+  "btnRadius": "2px",
+  "h1max": "82px",
+  "logoRadius": 2,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "600",
+  "icon": "paintcan",
+  "fontsQuery": "family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Karla:wght@400;500;700",
+  "headFont": "'Fraunces',Georgia,serif",
+  "bodyFont": "'Karla',system-ui,sans-serif",
+  "bg": "#FAF6EF",
+  "surface": "#EFE7DA",
+  "ink": "#1F2620",
+  "muted": "#5B625A",
+  "line": "#E2D8C7",
+  "brand": "#2F4A3A",
+  "brand2": "#203328",
+  "onBrand": "#FFFFFF",
+  "accent": "#C8673E",
+  "onAccent": "#FFFFFF",
+  "headerBg": "#FAF6EF",
+  "headerInk": "#203328",
+  "overlay": "rgba(24,36,28,.62)",
+  "footBg": "#1C2B22",
+  "footInk": "#B9C3B6",
+  "footHead": "#E08A60",
+  "logoBg": "#C8673E",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "center",
+   "hero": "split",
+   "stats": "none",
+   "services": "side",
+   "why": "splitR",
+   "gallery": "bento",
+   "reviews": "cards",
+   "hours": "mapbg",
+   "cta": "dark",
+   "footer": "grid",
+   "pagehead": "light",
+   "decor": "lines",
+   "btn": "flat",
+   "order": "D",
+   "eyebrow": true
+  },
+  "hero": "split"
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "slug": "tj-fencing-melbourne",
+ "name": "TJ Fencing",
+ "short": "TJ Fencing",
+ "schemaType": "HomeAndConstructionBusiness",
+ "tag": "Fencing · Melbourne VIC",
+ "ctaLabel": "Get a fence quote",
+ "formHead": "Fencing job",
+ "formButton": "Send fence details",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "New fence or repair?",
+   "job"
+  ]
+ ],
+ "reviewsHead": "143 reviews and counting",
+ "reviewsSub": "Excerpts from SureQuote reviews.",
+ "suburb": "Melbourne",
+ "state": "VIC",
+ "postcode": "",
+ "phone": "0407 351 849",
+ "phoneIntl": "+61407351849",
+ "topline": "Fencing across Melbourne · Call Travis 0407 351 849",
+ "addressLine": "Servicing Melbourne, VIC",
+ "street": "",
+ "area": "Melbourne and surrounds",
+ "areaShort": "Melbourne",
+ "areaText": "TJ Fencing builds and repairs fences in Melbourne and surrounding areas. Call or text 0407 351 849 to check your suburb.",
+ "mapQuery": "Melbourne VIC",
+ "seoTitle": "Fencing Contractor in Melbourne",
+ "metaDesc": "TJ Fencing, Melbourne: new fences, old fence removal, fence repairs and replacements. 4.9★ from 143 SureQuote reviews. Call 0407 351 849.",
+ "ownerOrUs": "Travis",
+ "badge": [
+  "4.9★ from 143 reviews",
+  "Melbourne"
+ ],
+ "hero": {
+  "title": "Fencing contractor in Melbourne.",
+  "titleHtml": "Solid fences.<br>Straight answers.",
+  "lede": "New fences, old fence removal, repairs and replacements across Melbourne. Customers say Travis and his team are prompt, honest and fit jobs in fast, with competitive quotes.",
+  "trust": [
+   "4.9★ on SureQuote",
+   "Competitive quotes",
+   "Fast turnaround"
+  ]
+ },
+ "images": {
+  "hero": "1769831190663-95fe8454d8c9",
+  "heroAlt": "Wooden fence with a gate on a sunny day",
+  "about": "1604015641586-6fa03629f976",
+  "about2": "1645791498650-2509fad63992",
+  "aboutAlt": "New timber fence",
+  "gallery": [
+   "1611321525366-49a2e33ccafc",
+   "1586574208875-cd77c2bfb851",
+   "1583805978118-ba9a81ac1399",
+   "1537407034356-b8f5f1ac2aa8",
+   "1783002933106-273634f7b33e",
+   "1761185259302-88d5175c9d42"
+  ]
+ },
+ "servicesHead": "Fencing services",
+ "servicesSub": "From a few new posts to a full new fence.",
+ "services": [
+  {
+   "id": "new-fences",
+   "title": "New fences",
+   "img": "1604015641586-6fa03629f976",
+   "short": "Old fence out, new fence in.",
+   "long": "Old fences removed and new ones built, with trees and level changes worked around.",
+   "points": [
+    "Old fence removal",
+    "New fence builds",
+    "Tricky sites handled"
+   ]
+  },
+  {
+   "id": "repairs",
+   "title": "Fence repairs",
+   "img": "1645791498650-2509fad63992",
+   "short": "Leaning fence? New posts.",
+   "long": "Repairs to leaning or damaged fences, such as adding new posts to straighten a fence line.",
+   "points": [
+    "Leaning fences",
+    "New posts",
+    "Honest advice"
+   ]
+  },
+  {
+   "id": "replacements",
+   "title": "Replacements",
+   "img": "1586574208875-cd77c2bfb851",
+   "short": "Small jobs done within the week.",
+   "long": "Small fence replacement jobs, often fitted in and finished within the week.",
+   "points": [
+    "Small replacements",
+    "Fast turnaround",
+    "Clean site after"
+   ]
+  }
+ ],
+ "whyHead": "Why Melbourne calls Travis",
+ "whyText": "4.9 stars from 143 SureQuote reviews. Customers mention reasonable quotes, prompt replies, honest communication and jobs fitted in and finished within the week.",
+ "why": [
+  "4.9★ from 143 SureQuote reviews",
+  "Competitive quotes",
+  "Prompt communication",
+  "Site left clean"
+ ],
+ "galleryHead": "Fence work",
+ "gallerySub": "Timber fences, posts and gates.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Melbourne and surrounding areas."
+  ],
+  [
+   "Can you remove my old fence?",
+   "Yes. Old fences are removed and the new fence built in its place."
+  ],
+  [
+   "My fence is leaning. Can it be fixed?",
+   "Often, yes. One customer had 10 new posts added to straighten a leaning fence."
+  ],
+  [
+   "How fast can you start?",
+   "Customers say Travis fitted them in and finished within the week. Call to check current availability."
+  ]
+ ],
+ "aboutHead": "About TJ Fencing",
+ "aboutSub": "Melbourne fencing, run by Travis.",
+ "aboutParas": [
+  "TJ Fencing is a Melbourne fencing business. Customers name Travis and his team on the job.",
+  "The team builds new fences, removes old ones, repairs leaning fences and handles smaller replacement jobs, working around trees and level changes where needed.",
+  "With 4.9 stars from 143 SureQuote reviews, customers praise the communication, competitive quotes and clean sites. Call 0407 351 849 for a quote."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Honest",
+   "Clear, honest communication."
+  ],
+  [
+   "Prompt",
+   "Quick replies and fast starts."
+  ],
+  [
+   "Tidy",
+   "Site left clean."
+  ]
+ ],
+ "contactHead": "Get a fence quote",
+ "contactSub": "Tell us about the fence and we'll get back to you. Or call 0407 351 849.",
+ "bandText": "Fence leaning, broken or just old?",
+ "footerBlurb": "Fence builds, repairs and replacements across Melbourne, VIC.",
+ "hours": [
+  [
+   "Quotes",
+   "Call or text Travis"
+  ],
+  [
+   "Phone",
+   "0407 351 849"
+  ],
+  [
+   "Area",
+   "Melbourne & surrounds"
+  ]
+ ],
+ "rating": 4.9,
+ "reviewCount": 143,
+ "ratingSource": "SureQuote",
+ "reviews": [
+  {
+   "text": "Travis and his team are prompt and professional. His quote was more than reasonable…",
+   "who": "Ronnie T",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Great communication, easy to understand, honest & reliable. Highly recommended. 5 Stars!",
+   "who": "Hayley C",
+   "src": "SureQuote"
+  },
+  {
+   "text": "They were able to fit us in and get the job done fast. Very friendly and prompt responses…",
+   "who": "Nick",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Travis managed to fit us in and finish the job within the week. Would definitely recommend.",
+   "who": "Madeleine L",
+   "src": "SureQuote"
+  },
+  {
+   "text": "…His communication was excellent and his quote was competitive.",
+   "who": "Madeleine Y",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Great business to deal with and super friendly. Highly recommended!",
+   "who": "Ryan D",
+   "src": "SureQuote"
+  }
+ ],
+ "theme": {
+  "radius": "0px",
+  "btnRadius": "0px",
+  "h1max": "88px",
+  "logoRadius": 0,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "800",
+  "icon": "picket",
+  "fontsQuery": "family=Archivo:wght@600;800;900&family=Work+Sans:wght@400;500;600",
+  "headFont": "'Archivo',system-ui,sans-serif",
+  "bodyFont": "'Work Sans',system-ui,sans-serif",
+  "bg": "#F8F5F0",
+  "surface": "#EEE6DA",
+  "ink": "#26221E",
+  "muted": "#615950",
+  "line": "#DDD2C3",
+  "brand": "#7A4A22",
+  "brand2": "#573316",
+  "onBrand": "#FFFFFF",
+  "accent": "#E8B04B",
+  "onAccent": "#2A1C06",
+  "headerBg": "#26221E",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(38,30,22,.66)",
+  "footBg": "#1F1B17",
+  "footInk": "#BDB2A4",
+  "footHead": "#E8B04B",
+  "logoBg": "#E8B04B",
+  "logoFg": "#26221E",
+  "layout": {
+   "nav": "split",
+   "hero": "diagonal",
+   "stats": "ticker",
+   "services": "tiles",
+   "why": "split",
+   "gallery": "grid",
+   "reviews": "slider",
+   "hours": "grid",
+   "cta": "dark",
+   "footer": "bold",
+   "pagehead": "image",
+   "decor": "dots",
+   "btn": "shadow",
+   "order": "E",
+   "eyebrow": true
+  },
+  "hero": "diagonal"
+ }
+}
