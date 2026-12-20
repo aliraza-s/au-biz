@@ -1,0 +1,266 @@
+{
+ "slug": "microfinish-painting-halls-head",
+ "name": "Microfinish Painting",
+ "short": "Microfinish Painting",
+ "schemaType": "HousePainter",
+ "tag": "House painter · Mandurah WA",
+ "ctaLabel": "Get a painting quote",
+ "formHead": "Painting job",
+ "formButton": "Send to Sirwan",
+ "formExtra": [
+  [
+   "Inside, outside or both?",
+   "scope"
+  ]
+ ],
+ "reviewsHead": "Kind words",
+ "reviewsSub": "Excerpts from SureQuote reviews.",
+ "suburb": "Halls Head",
+ "state": "WA",
+ "postcode": "",
+ "phone": "0412 997 944",
+ "phoneIntl": "+61412997944",
+ "topline": "House painting in Halls Head & Mandurah · Call Sirwan 0412 997 944",
+ "addressLine": "Halls Head (Mandurah), WA",
+ "street": "",
+ "area": "Halls Head, Mandurah and surrounding areas",
+ "areaShort": "Mandurah & surrounds",
+ "areaText": "Microfinish Painting is based in Halls Head and services Mandurah and the surrounding area. Call or text Sirwan on 0412 997 944.",
+ "mapQuery": "Halls Head WA",
+ "seoTitle": "House Painter in Halls Head & Mandurah",
+ "metaDesc": "Microfinish Painting: interior and exterior house painting with thorough prep in Halls Head and Mandurah WA. 5.0★ from 34 SureQuote reviews. Call Sirwan on 0412 997 944.",
+ "ownerOrUs": "Sirwan",
+ "badge": [
+  "5.0★ from 34 reviews",
+  "Halls Head WA"
+ ],
+ "hero": {
+  "title": "Painting with attention to detail.",
+  "titleHtml": "A finish that<br><em>lasts.</em>",
+  "lede": "Interior and exterior house painting around Halls Head and Mandurah. Sirwan starts with thorough preparation, patching cracks and repairs first, so the paint looks fresh for years.",
+  "trust": [
+   "5.0★ on SureQuote",
+   "Thorough prep",
+   "Interior & exterior"
+  ]
+ },
+ "images": {
+  "hero": "1742900280861-32bed068938b",
+  "heroAlt": "Freshly painted living room",
+  "about": "1717281234297-3def5ae3eee1",
+  "about2": "1525909002-1b05e0c869d8",
+  "aboutAlt": "Painter rolling a wall",
+  "gallery": [
+   "1734475318787-b2b737296469",
+   "1574359411659-15573a27fd0c",
+   "1727786467215-116f0dbb9696",
+   "1652829069862-87874e119527",
+   "1599619585752-c3edb42a414c",
+   "1652829069807-95a2f6d1a601"
+  ]
+ },
+ "servicesHead": "Painting services",
+ "servicesSub": "Inside, outside and the prep in between.",
+ "services": [
+  {
+   "id": "interior",
+   "title": "Interior painting",
+   "img": "1717281234297-3def5ae3eee1",
+   "short": "Rooms, units, whole homes.",
+   "long": "Interior repaints for homes and units, including older houses. Customers praise the attention to detail.",
+   "points": [
+    "Whole-house repaints",
+    "Units",
+    "Older homes"
+   ]
+  },
+  {
+   "id": "exterior",
+   "title": "Exterior painting",
+   "img": "1652829069807-95a2f6d1a601",
+   "short": "A fresh look outside.",
+   "long": "Exterior repaints that hold up. One customer says the house still looks freshly painted 18 months on.",
+   "points": [
+    "Exterior repaints",
+    "Lasting finish",
+    "Careful prep"
+   ]
+  },
+  {
+   "id": "prep",
+   "title": "Prep & repairs",
+   "img": "1574359411659-15573a27fd0c",
+   "short": "Cracks patched first.",
+   "long": "Thorough preparation, finding and repairing cracks and problem areas before painting.",
+   "points": [
+    "Crack patching",
+    "Surface repairs",
+    "Proper prep"
+   ]
+  },
+  {
+   "id": "sale",
+   "title": "Ready-for-sale repaints",
+   "img": "1734475318787-b2b737296469",
+   "short": "Ready for photos.",
+   "long": "Repainting a home before it goes on the market, ready for the sale photos.",
+   "points": [
+    "Pre-sale repaints",
+    "Fast turnaround",
+    "Clean finish"
+   ]
+  }
+ ],
+ "whyHead": "Why Mandurah books Sirwan",
+ "whyText": "All 34 SureQuote reviews add up to 5.0 stars. Customers mention his attention to detail, thorough preparation, good communication, reasonable prices and a finish that lasts. Several call him a gentleman.",
+ "why": [
+  "5.0★ from 34 SureQuote reviews",
+  "Thorough preparation",
+  "Attention to detail",
+  "Friendly & professional"
+ ],
+ "galleryHead": "Fresh walls",
+ "gallerySub": "Interiors and exteriors.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Halls Head, Mandurah and the surrounding area."
+  ],
+  [
+   "Do you paint inside and outside?",
+   "Yes, interior and exterior repaints for houses and units."
+  ],
+  [
+   "Do you fix cracks before painting?",
+   "Yes. Prep includes finding and patching cracks and repairs before any paint goes on."
+  ],
+  [
+   "Can you repaint before we sell?",
+   "Yes. Sirwan has repainted whole homes ready for sale photos."
+  ]
+ ],
+ "aboutHead": "About Microfinish Painting",
+ "aboutSub": "House painting in Halls Head and Mandurah.",
+ "aboutParas": [
+  "Microfinish Painting is a house painting business based in Halls Head, servicing Mandurah and the surrounding area.",
+  "Sirwan paints interiors and exteriors, from units to 100-year-old houses, and starts every job with thorough preparation, patching cracks and repairing problem areas first.",
+  "With 5.0 stars from 34 SureQuote reviews, customers praise his attention to detail and friendly, professional manner. Call or text Sirwan on 0412 997 944."
+ ],
+ "valuesHead": "How Sirwan works",
+ "values": [
+  [
+   "Prepared",
+   "Repairs before paint."
+  ],
+  [
+   "Detailed",
+   "Every edge clean."
+  ],
+  [
+   "Friendly",
+   "A pleasure to work with."
+  ]
+ ],
+ "contactHead": "Get a painting quote",
+ "contactSub": "Tell Sirwan about your place and he'll get back to you. Or call 0412 997 944.",
+ "bandText": "Time for a fresh coat?",
+ "footerBlurb": "Interior and exterior house painting in Halls Head and Mandurah, WA.",
+ "hours": [
+  [
+   "Quotes",
+   "Call or text Sirwan"
+  ],
+  [
+   "Phone",
+   "0412 997 944"
+  ],
+  [
+   "Area",
+   "Mandurah & surrounds"
+  ]
+ ],
+ "rating": 5,
+ "reviewCount": 34,
+ "ratingSource": "SureQuote",
+ "reviews": [
+  {
+   "text": "Absolutely amazing!! …they are fantastic, don't bother with anyone else.",
+   "who": "meads_Adventures",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Absolute gentleman and did a superb job of painting my unit.",
+   "who": "Sue B",
+   "src": "SureQuote"
+  },
+  {
+   "text": "His thorough preparation work identified areas in need of repair…",
+   "who": "David R",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Sirwan did an incredible job painting the interior of our 100 year old house…",
+   "who": "James C",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Couldn't recommend him highly enough with the attention to detail he had.",
+   "who": "Samuel E",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Amazing job done by two truly wonderful and kind people!",
+   "who": "TNT McGlade",
+   "src": "SureQuote"
+  }
+ ],
+ "theme": {
+  "radius": "4px",
+  "btnRadius": "4px",
+  "h1max": "88px",
+  "logoRadius": 4,
+  "headTrack": "-0.01em",
+  "headExtra": "",
+  "headWeight": "700",
+  "icon": "swatch",
+  "fontsQuery": "family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Karla:wght@400;500;700",
+  "headFont": "'Cormorant Garamond',Georgia,serif",
+  "bodyFont": "'Karla',system-ui,sans-serif",
+  "bg": "#FBF7F1",
+  "surface": "#F1E8DC",
+  "ink": "#1B2433",
+  "muted": "#5A6272",
+  "line": "#E5D9C8",
+  "brand": "#1F3A5F",
+  "brand2": "#142843",
+  "onBrand": "#FFFFFF",
+  "accent": "#D9A35B",
+  "onAccent": "#2A1C08",
+  "headerBg": "#FBF7F1",
+  "headerInk": "#142843",
+  "overlay": "rgba(16,28,48,.58)",
+  "footBg": "#142843",
+  "footInk": "#B8C2D3",
+  "footHead": "#E6BA7E",
+  "logoBg": "#1F3A5F",
+  "logoFg": "#F1D3A6",
+  "layout": {
+   "nav": "stripe",
+   "hero": "mosaic",
+   "stats": "pills",
+   "services": "cards",
+   "why": "splitR",
+   "gallery": "bento",
+   "reviews": "slider",
+   "hours": "grid",
+   "cta": "band",
+   "footer": "bold",
+   "pagehead": "light",
+   "decor": "dots",
+   "btn": "arrow",
+   "order": "C",
+   "eyebrow": true
+  },
+  "hero": "mosaic"
+ }
+}

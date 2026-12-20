@@ -1,0 +1,254 @@
+{
+ "slug": "craig-deaton-electrical-goulburn",
+ "name": "Craig Deaton Electrical",
+ "short": "Craig Deaton Electrical",
+ "schemaType": "Electrician",
+ "tag": "Electrician · Goulburn NSW",
+ "ctaLabel": "Get a quote",
+ "formHead": "Electrical job",
+ "formButton": "Send to Craig",
+ "formExtra": [
+  [
+   "House or business?",
+   "property"
+  ]
+ ],
+ "reviewsHead": "What Goulburn says",
+ "reviewsSub": "Excerpts from SureQuote reviews.",
+ "suburb": "Goulburn",
+ "state": "NSW",
+ "postcode": "2580",
+ "phone": "0417 392 273",
+ "phoneIntl": "+61417392273",
+ "topline": "Electrician in Goulburn & surrounds · Call Craig 0417 392 273",
+ "addressLine": "Servicing Goulburn and surrounds, NSW",
+ "street": "",
+ "area": "Goulburn and surrounding areas",
+ "areaShort": "Goulburn & surrounds",
+ "areaText": "Craig Deaton Electrical services Goulburn and the surrounding area. Call or text Craig on 0417 392 273 to check your location.",
+ "mapQuery": "Goulburn NSW 2580",
+ "seoTitle": "Electrician in Goulburn NSW",
+ "metaDesc": "Craig Deaton Electrical: local electrician in Goulburn NSW for rewiring, repairs and urgent callouts. 4.8★ from 23 SureQuote reviews. Call Craig on 0417 392 273.",
+ "ownerOrUs": "Craig",
+ "badge": [
+  "4.8★ from 23 reviews",
+  "Goulburn NSW"
+ ],
+ "hero": {
+  "title": "Your Goulburn electrician.",
+  "titleHtml": "Neat, reliable<br>electrical work.",
+  "lede": "Craig Deaton is a local electrician in Goulburn, from rewiring a house you've just bought to sorting a fault after hours. He explains what needs doing and keeps the job tidy.",
+  "trust": [
+   "4.8★ on SureQuote",
+   "Clear explanations",
+   "Neat & tidy work"
+  ]
+ },
+ "images": {
+  "hero": "1758101755915-462eddc23f57",
+  "heroAlt": "Electrician working on wiring",
+  "about": "1621905251189-08b45d6a269e",
+  "about2": "1576446468729-7674e99608f5",
+  "aboutAlt": "Electrician at work",
+  "gallery": [
+   "1761507320645-b11a00bfcc34",
+   "1780034766312-73825064806c",
+   "1635335874521-7987db781153",
+   "1555963966-b7ae5404b6ed",
+   "1660330589693-99889d60181e",
+   "1783419752280-46a2073ef7dc"
+  ]
+ },
+ "servicesHead": "What Craig does",
+ "servicesSub": "Electrical work for Goulburn homes.",
+ "services": [
+  {
+   "id": "rewiring",
+   "title": "Rewiring",
+   "img": "1635335874521-7987db781153",
+   "short": "Rewiring homes, old and new.",
+   "long": "Rewiring for houses, including homes you've just bought. Craig explains what needs upgrading before he starts.",
+   "points": [
+    "House rewires",
+    "Upgrade advice",
+    "Progress updates"
+   ]
+  },
+  {
+   "id": "repairs",
+   "title": "Repairs & faults",
+   "img": "1555963966-b7ae5404b6ed",
+   "short": "Electrical problems sorted.",
+   "long": "Electrical faults and repairs around the home, including power problems with caravans.",
+   "points": [
+    "Fault repairs",
+    "Caravan power issues",
+    "Honest advice"
+   ]
+  },
+  {
+   "id": "urgent",
+   "title": "Urgent callouts",
+   "img": "1576446468729-7674e99608f5",
+   "short": "Help when it can't wait.",
+   "long": "When something goes wrong out of hours, call Craig. Reviewers mention him arriving quickly for urgent problems.",
+   "points": [
+    "After-hours help",
+    "Quick response",
+    "Call 0417 392 273"
+   ]
+  }
+ ],
+ "whyHead": "Why locals call Craig",
+ "whyText": "Craig has 4.8 stars from 23 SureQuote reviews. Customers say he's reliable and professional, explains what needs doing, keeps them updated and leaves neat, tidy work. Many come back for more jobs.",
+ "why": [
+  "4.8★ from 23 SureQuote reviews",
+  "Explains what you need",
+  "Neat, tidy work",
+  "Comes when it's urgent"
+ ],
+ "galleryHead": "On the tools",
+ "gallerySub": "Switchboards, wiring and lights.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Goulburn and the surrounding area."
+  ],
+  [
+   "Can you rewire an older house?",
+   "Yes. Craig rewires homes, including houses people have just bought, and explains what needs upgrading."
+  ],
+  [
+   "Do you do urgent jobs?",
+   "Yes. Reviewers mention Craig coming out quickly after hours. Call 0417 392 273."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text Craig, or send the form on the contact page."
+  ]
+ ],
+ "aboutHead": "About Craig Deaton Electrical",
+ "aboutSub": "A local electrician in Goulburn.",
+ "aboutParas": [
+  "Craig Deaton Electrical is a local electrician servicing Goulburn and the surrounding area.",
+  "Craig handles everything from full house rewires to fixing faults and urgent after-hours problems. Customers say he explains what needs doing and why, and keeps them updated as the job goes.",
+  "With 4.8 stars from 23 SureQuote reviews, locals describe him as reliable, professional and caring. Call or text Craig on 0417 392 273."
+ ],
+ "valuesHead": "How Craig works",
+ "values": [
+  [
+   "Clear",
+   "Explains what's needed."
+  ],
+  [
+   "Tidy",
+   "Neat work, clean site."
+  ],
+  [
+   "Reliable",
+   "Turns up when needed."
+  ]
+ ],
+ "contactHead": "Get a quote from Craig",
+ "contactSub": "Tell Craig what needs doing and he'll get back to you. Or call 0417 392 273.",
+ "bandText": "Need a sparky in Goulburn?",
+ "footerBlurb": "Local electrician for Goulburn and surrounds, NSW.",
+ "hours": [
+  [
+   "Quotes",
+   "Call or text Craig"
+  ],
+  [
+   "Phone",
+   "0417 392 273"
+  ],
+  [
+   "Area",
+   "Goulburn & surrounds"
+  ]
+ ],
+ "rating": 4.8,
+ "reviewCount": 23,
+ "ratingSource": "SureQuote",
+ "reviews": [
+  {
+   "text": "Craig is currently rewiring our house for us that we recently purchased. He was great at explaining what we needed…",
+   "who": "M. Mackenzie",
+   "src": "SureQuote"
+  },
+  {
+   "text": "His work is neat and tidy.",
+   "who": "Helen B",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Craig was extremely reliable and very professional. It was a particularly arduous job which Craig handled well.",
+   "who": "Kate R",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Craig was truly fantastic. With the current wet weather I found I had problems with my caravan…",
+   "who": "Susan A",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Highly recommend Craig for any electrical work.",
+   "who": "Michelle M",
+   "src": "SureQuote"
+  },
+  {
+   "text": "All these positive reviews of Craig really do tell the story of this amazing man.",
+   "who": "Dyan M",
+   "src": "SureQuote"
+  }
+ ],
+ "theme": {
+  "radius": "6px",
+  "btnRadius": "6px",
+  "h1max": "76px",
+  "logoRadius": 6,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "700",
+  "icon": "gpo",
+  "fontsQuery": "family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600",
+  "headFont": "'Archivo',system-ui,sans-serif",
+  "bodyFont": "'Inter',system-ui,sans-serif",
+  "bg": "#F7F7F4",
+  "surface": "#ECECE6",
+  "ink": "#16181D",
+  "muted": "#565B64",
+  "line": "#DADAD2",
+  "brand": "#1E2733",
+  "brand2": "#121821",
+  "onBrand": "#FFFFFF",
+  "accent": "#F5C518",
+  "onAccent": "#16181D",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#121821",
+  "overlay": "rgba(14,18,26,.66)",
+  "footBg": "#121821",
+  "footInk": "#B3B9C3",
+  "footHead": "#F5C518",
+  "logoBg": "#F5C518",
+  "logoFg": "#16181D",
+  "layout": {
+   "nav": "bar",
+   "hero": "card",
+   "stats": "strip",
+   "services": "tiles",
+   "why": "stackimg",
+   "gallery": "grid",
+   "reviews": "featured",
+   "hours": "cards",
+   "cta": "dark",
+   "footer": "simple",
+   "pagehead": "solid",
+   "decor": "lines",
+   "btn": "shadow",
+   "order": "E",
+   "eyebrow": true
+  },
+  "hero": "card"
+ }
+}

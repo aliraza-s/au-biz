@@ -1,0 +1,280 @@
+{
+ "slug": "steve-williams-plumbing-bowen",
+ "name": "Steve Williams Plumbing",
+ "short": "Steve Williams Plumbing",
+ "schemaType": "Plumber",
+ "tag": "Plumbing & gas · Bowen QLD",
+ "ctaLabel": "Get a quote",
+ "formHead": "Plumbing job",
+ "formButton": "Send to Steve",
+ "formExtra": [
+  [
+   "Is it urgent?",
+   "urgent"
+  ]
+ ],
+ "reviewsHead": "What locals say",
+ "reviewsSub": "Excerpts from Localsearch reviews.",
+ "suburb": "Bowen",
+ "state": "QLD",
+ "postcode": "4805",
+ "phone": "0409 698 519",
+ "phoneIntl": "+61409698519",
+ "topline": "Plumbing, gas & roof plumbing in Bowen & the Whitsundays · 0409 698 519",
+ "addressLine": "Bowen QLD 4805 · servicing the Whitsundays",
+ "street": "",
+ "area": "Bowen, Proserpine, Airlie Beach and the Whitsundays",
+ "areaShort": "Bowen & Whitsundays",
+ "areaText": "Steve Williams Plumbing is based in Bowen and services the Whitsundays, including Proserpine and Airlie Beach. Call or text Steve on 0409 698 519.",
+ "mapQuery": "Bowen QLD 4805",
+ "seoTitle": "Plumber & Gasfitter in Bowen QLD",
+ "metaDesc": "Steve Williams Plumbing: plumbing, gas, roof plumbing, blocked drains and hot water in Bowen and the Whitsundays. QBCC 1233613. 4.9★ from 18 Localsearch reviews. Call 0409 698 519.",
+ "ownerOrUs": "Steve",
+ "badge": [
+  "4.9★ from 18 reviews",
+  "QBCC 1233613"
+ ],
+ "hero": {
+  "title": "Bowen's local plumber.",
+  "titleHtml": "Blocked drain?<br>Same-day help in Bowen.",
+  "lede": "Plumbing, gasfitting and roof plumbing for Bowen and the Whitsundays. Blocked drains cleared with cameras and high-pressure jetters, hot water, rainwater tanks, septic and more.",
+  "trust": [
+   "4.9★ on Localsearch",
+   "17 years trading",
+   "QBCC licensed"
+  ]
+ },
+ "images": {
+  "hero": "1676210134188-4c05dd172f89",
+  "heroAlt": "Plumber working under a sink",
+  "about": "1749532125405-70950966b0e5",
+  "about2": "1676210133055-eab6ef033ce3",
+  "aboutAlt": "Plumbing tools and pipes",
+  "gallery": [
+   "1585704032915-c3400ca199e7",
+   "1768321913920-d3ac011e0683",
+   "1542013936693-884638332954",
+   "1607472586893-edb57bdc0e39",
+   "1694827893591-af9b80361599",
+   "1760546120487-ccb54df9838c"
+  ]
+ },
+ "servicesHead": "Plumbing services",
+ "servicesSub": "From blocked drains to roof plumbing.",
+ "services": [
+  {
+   "id": "drains",
+   "title": "Blocked drains",
+   "img": "1676210134190-3f2c0d5cf58d",
+   "short": "Cleared the same day.",
+   "long": "Same-day blocked drain clearing using drain cameras and high-pressure hoses, plus drainage repairs.",
+   "points": [
+    "Drain cameras",
+    "High-pressure jetting",
+    "Drainage repairs"
+   ]
+  },
+  {
+   "id": "general",
+   "title": "General plumbing & gas",
+   "img": "1768321913920-d3ac011e0683",
+   "short": "Leaks, bursts and gas.",
+   "long": "General plumbing and gasfitting: leak detection, burst pipes, emergency repairs, renovations, new homes and re-working existing plumbing.",
+   "points": [
+    "Leak detection",
+    "Burst pipes",
+    "Gas plumbing"
+   ]
+  },
+  {
+   "id": "roof",
+   "title": "Roof plumbing",
+   "img": "1760546120487-ccb54df9838c",
+   "short": "Roofs and gutters.",
+   "long": "Roof plumbing and gutter installation, including BlueScope Lysaght products.",
+   "points": [
+    "Roof plumbing",
+    "Gutter installation",
+    "Repairs"
+   ]
+  },
+  {
+   "id": "hotwater",
+   "title": "Hot water",
+   "img": "1542013936693-884638332954",
+   "short": "Electric, gas and solar.",
+   "long": "Hot water system and solar hot water installation.",
+   "points": [
+    "Hot water installs",
+    "Solar hot water",
+    "Replacements"
+   ]
+  },
+  {
+   "id": "tanks",
+   "title": "Tanks, septic & backflow",
+   "img": "1694827893591-af9b80361599",
+   "short": "Rural and town systems.",
+   "long": "Rainwater tanks, septic system repairs (including BioCycle), and backflow testing and repair.",
+   "points": [
+    "Rainwater tanks",
+    "Septic repairs",
+    "Backflow testing"
+   ]
+  },
+  {
+   "id": "inspections",
+   "title": "Plumbing inspections",
+   "img": "1676210134050-6f12c6898395",
+   "short": "With a written report.",
+   "long": "New-home and pre-purchase plumbing inspections with a written report.",
+   "points": [
+    "Pre-purchase",
+    "New homes",
+    "Written report"
+   ]
+  }
+ ],
+ "whyHead": "Why Bowen calls Steve",
+ "whyText": "Steve has 4.9 stars from 18 Localsearch reviews and has been trading for 17 years. Locals call him helpful, down to earth and a very good tradesman, doing quality work at a good price.",
+ "why": [
+  "4.9★ from 18 Localsearch reviews",
+  "17 years trading",
+  "QBCC licence 1233613",
+  "Same-day blocked drains"
+ ],
+ "galleryHead": "Pipes, drains and roofs",
+ "gallerySub": "Plumbing work around the Whitsundays.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Bowen and the Whitsundays, including Proserpine and Airlie Beach."
+  ],
+  [
+   "Can you clear a blocked drain today?",
+   "Steve offers same-day blocked drain clearing with drain cameras and high-pressure hoses."
+  ],
+  [
+   "Are you licensed?",
+   "Yes. QBCC Licence No. 1233613."
+  ],
+  [
+   "How can I pay?",
+   "Cash, cheque, EFT, EFTPOS, Mastercard and Visa."
+  ]
+ ],
+ "aboutHead": "About Steve Williams Plumbing",
+ "aboutSub": "A local plumber in Bowen for 17 years.",
+ "aboutParas": [
+  "Steve Williams Plumbing is based in Bowen and has been trading for 17 years, servicing Bowen and the Whitsundays.",
+  "Steve covers general plumbing and gasfitting, roof plumbing and gutters, blocked drains, hot water, rainwater tanks, septic systems, backflow testing and pre-purchase inspections. He holds QBCC Licence No. 1233613.",
+  "With 4.9 stars from 18 Localsearch reviews, locals describe Steve as helpful, down to earth and a very good tradesman. Call or text him on 0409 698 519."
+ ],
+ "valuesHead": "How Steve works",
+ "values": [
+  [
+   "Local",
+   "Bowen-based, 17 years."
+  ],
+  [
+   "Quick",
+   "Same-day blocked drains."
+  ],
+  [
+   "Fair",
+   "Quality work, good price."
+  ]
+ ],
+ "contactHead": "Get a quote from Steve",
+ "contactSub": "Tell Steve about the job and he'll get back to you. Or call 0409 698 519.",
+ "bandText": "Plumbing problem in Bowen?",
+ "footerBlurb": "Plumbing, gas and roof plumbing in Bowen and the Whitsundays. QBCC 1233613.",
+ "hours": [
+  [
+   "Quotes",
+   "Call or text Steve"
+  ],
+  [
+   "Phone",
+   "0409 698 519"
+  ],
+  [
+   "Payment",
+   "Cash, EFTPOS, card, EFT"
+  ]
+ ],
+ "rating": 4.9,
+ "reviewCount": 18,
+ "ratingSource": "Localsearch",
+ "reviews": [
+  {
+   "text": "Steve is excellent. Always willing to help and does a great job.",
+   "who": "Paul McLaughlin",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Highly recommend Steve for any of your plumbing needs.",
+   "who": "Mal",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Highly recommend this business for all your roofing and plumbing needs.",
+   "who": "Leanne Dyson",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Steve is not only a very down to earth guy, but a very good tradesman.",
+   "who": "Megan Roberts",
+   "src": "Localsearch"
+  }
+ ],
+ "theme": {
+  "radius": "16px",
+  "btnRadius": "999px",
+  "h1max": "76px",
+  "logoRadius": 999,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "800",
+  "icon": "wrench",
+  "fontsQuery": "family=Manrope:wght@600;700;800&family=Source+Sans+3:wght@400;600;700",
+  "headFont": "'Manrope',system-ui,sans-serif",
+  "bodyFont": "'Source Sans 3',system-ui,sans-serif",
+  "bg": "#F3FAF9",
+  "surface": "#DDF0EE",
+  "ink": "#0E2A2E",
+  "muted": "#4A6366",
+  "line": "#C6E2DF",
+  "brand": "#0B7A75",
+  "brand2": "#075652",
+  "onBrand": "#FFFFFF",
+  "accent": "#FF7A59",
+  "onAccent": "#2A0E05",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#075652",
+  "overlay": "rgba(4,48,46,.62)",
+  "footBg": "#06403D",
+  "footInk": "#A9CFCB",
+  "footHead": "#FF9C82",
+  "logoBg": "#0B7A75",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "split",
+   "hero": "editorial",
+   "stats": "ticker",
+   "services": "side",
+   "why": "band",
+   "gallery": "tilt",
+   "reviews": "light",
+   "hours": "mapbg",
+   "cta": "card",
+   "footer": "grid",
+   "pagehead": "image",
+   "decor": "blob",
+   "btn": "flat",
+   "order": "D",
+   "eyebrow": false
+  },
+  "hero": "editorial"
+ }
+}
