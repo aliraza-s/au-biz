@@ -1,0 +1,257 @@
+{
+ "slug": "boutique-gardening-hervey-bay",
+ "name": "Boutique Gardening and Maintenance",
+ "short": "Boutique Gardening",
+ "schemaType": "LocalBusiness",
+ "tag": "Lawns & gardens · Hervey Bay QLD",
+ "ctaLabel": "Get a quote",
+ "formHead": "Your lawn or garden",
+ "formButton": "Send to Brock",
+ "formExtra": [
+  [
+   "One-off or regular?",
+   "frequency"
+  ]
+ ],
+ "reviewsHead": "Gardens people love coming home to",
+ "reviewsSub": "Excerpts from SureQuote reviews.",
+ "suburb": "Hervey Bay",
+ "state": "QLD",
+ "postcode": "4655",
+ "phone": "0439 886 653",
+ "phoneIntl": "+61439886653",
+ "topline": "Lawn care & garden maintenance in the Hervey Bay region · 0439 886 653",
+ "addressLine": "Hervey Bay region, QLD",
+ "street": "",
+ "area": "The Hervey Bay region",
+ "areaShort": "Hervey Bay region",
+ "areaText": "Boutique Gardening and Maintenance looks after lawns and gardens in the Hervey Bay region. Call or text Brock on 0439 886 653.",
+ "mapQuery": "Hervey Bay QLD 4655",
+ "seoTitle": "Gardening & Lawn Care in Hervey Bay QLD",
+ "metaDesc": "Boutique Gardening and Maintenance: lawn care, garden maintenance and landscaping in the Hervey Bay region. 4.9★ from 88 SureQuote reviews. Call Brock on 0439 886 653.",
+ "ownerOrUs": "Brock",
+ "badge": [
+  "4.9★ from 88 reviews",
+  "Hervey Bay region"
+ ],
+ "hero": {
+  "title": "Lawns and gardens, kept immaculate.",
+  "titleHtml": "Lawns and gardens,<br>kept immaculate.",
+  "lede": "Brock and his crew look after lawns and gardens across the Hervey Bay region, with regular visits customers can count on.",
+  "trust": [
+   "4.9★ on SureQuote",
+   "88 reviews",
+   "Regular visits"
+  ]
+ },
+ "images": {
+  "hero": "1668120089662-42642838cfef",
+  "heroAlt": "Green lawn and garden beds",
+  "about": "1734303023491-db8037a21f09",
+  "about2": "1738193830098-2d92352a1856",
+  "aboutAlt": "Man mowing a lawn",
+  "gallery": [
+   "1761637822930-fb1c1a3df94d",
+   "1764969370921-7c8df49171cd",
+   "1761637823622-eaaaee0660db",
+   "1623358519330-00f61d89396b",
+   "1779636489740-6077a4198be6",
+   "1689728318937-17d24bc0a65c"
+  ]
+ },
+ "servicesHead": "Looking after your patch",
+ "servicesSub": "Lawns, gardens and landscaping.",
+ "services": [
+  {
+   "id": "lawns",
+   "title": "Lawn care",
+   "img": "1734303023491-db8037a21f09",
+   "short": "A lawn that stays neat.",
+   "long": "Ongoing lawn care. One customer says Brock and his crew have looked after their lawn for the last year.",
+   "points": [
+    "Regular lawn care",
+    "Neat finish",
+    "Hervey Bay region"
+   ]
+  },
+  {
+   "id": "gardens",
+   "title": "Garden maintenance",
+   "img": "1738193830098-2d92352a1856",
+   "short": "Beds and borders, tidied.",
+   "long": "Garden maintenance that leaves the place spotless, as a one-off or an ongoing visit.",
+   "points": [
+    "Garden upkeep",
+    "Tidy finish",
+    "Ongoing care"
+   ]
+  },
+  {
+   "id": "regular",
+   "title": "Regular visits",
+   "img": "1764969370921-7c8df49171cd",
+   "short": "On time, every time.",
+   "long": "Regular visits so you don't have to think about it. One customer has Brock turn up every fortnight.",
+   "points": [
+    "Fortnightly visits",
+    "Good communication",
+    "Reliable crew"
+   ]
+  },
+  {
+   "id": "landscaping",
+   "title": "Landscaping",
+   "img": "1761637822930-fb1c1a3df94d",
+   "short": "Freshen up outside.",
+   "long": "Landscaping for homes in the Hervey Bay region. Call Brock to talk through your ideas.",
+   "points": [
+    "Landscaping",
+    "Home gardens",
+    "Talk it over first"
+   ]
+  }
+ ],
+ "whyHead": "Why Hervey Bay calls Brock",
+ "whyText": "Brock and his crew have 4.9 stars from 88 SureQuote reviews. Customers mention great communication, reliability and lawns that look immaculate.",
+ "why": [
+  "4.9★ from 88 SureQuote reviews",
+  "Turns up on time",
+  "Great communication",
+  "Friendly local crew"
+ ],
+ "galleryHead": "Green, neat and cared for",
+ "gallerySub": "Lawns and gardens at their best.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "The Hervey Bay region. Call to check your suburb."
+  ],
+  [
+   "Can you come regularly?",
+   "Yes. Customers have Brock's crew visit regularly, including every fortnight."
+  ],
+  [
+   "What work do you do?",
+   "Lawn care, garden maintenance and landscaping."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text Brock on 0439 886 653, or use the form."
+  ]
+ ],
+ "aboutHead": "About Boutique Gardening",
+ "aboutSub": "Lawns and gardens in the Hervey Bay region.",
+ "aboutParas": [
+  "Boutique Gardening and Maintenance looks after lawns and gardens for customers in the Hervey Bay region.",
+  "Brock and his crew are known for turning up on time, communicating well and leaving the place spotless.",
+  "The business holds 4.9 stars from 88 SureQuote reviews. Call or text Brock on 0439 886 653."
+ ],
+ "valuesHead": "What customers notice",
+ "values": [
+  [
+   "On time",
+   "Visits you can count on."
+  ],
+  [
+   "Clear",
+   "Great communication."
+  ],
+  [
+   "Spotless",
+   "Everything left tidy."
+  ]
+ ],
+ "contactHead": "Talk to Brock",
+ "contactSub": "Tell Brock about your lawn or garden and he'll get back to you. Or call 0439 886 653.",
+ "bandText": "Want your weekends back?",
+ "footerBlurb": "Lawn care, garden maintenance and landscaping in the Hervey Bay region.",
+ "hours": [
+  [
+   "Quotes",
+   "Call or text Brock"
+  ],
+  [
+   "Phone",
+   "0439 886 653"
+  ]
+ ],
+ "rating": 4.9,
+ "reviewCount": 88,
+ "ratingSource": "SureQuote",
+ "reviews": [
+  {
+   "text": "always leave my lawns and gardens looking immaculate.",
+   "who": "Sharon",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Brock and his friendly crew have looked after our lawn for the last year and done a great job.",
+   "who": "John C",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Brock has great communication, is very reliable and in fact has become quite dependable.",
+   "who": "Donna N",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Customer service was amazing. They were timely and professional.",
+   "who": "Roger C",
+   "src": "SureQuote"
+  },
+  {
+   "text": "we found him trust worthy and did a great job.",
+   "who": "Wayne A",
+   "src": "SureQuote"
+  }
+ ],
+ "theme": {
+  "radius": "28px",
+  "btnRadius": "999px",
+  "h1max": "80px",
+  "logoRadius": 999,
+  "headTrack": "-0.01em",
+  "headExtra": "",
+  "headWeight": "400",
+  "icon": "sprout",
+  "fontsQuery": "family=Gloock&family=Mulish:wght@400;600;700",
+  "headFont": "'Gloock',Georgia,serif",
+  "bodyFont": "'Mulish',system-ui,sans-serif",
+  "bg": "#F6F8F1",
+  "surface": "#E3EBD6",
+  "ink": "#1C2B1E",
+  "muted": "#56644F",
+  "line": "#CFDBBF",
+  "brand": "#3E6B35",
+  "brand2": "#27471F",
+  "onBrand": "#FFFFFF",
+  "accent": "#F2A7A0",
+  "onAccent": "#3A1512",
+  "headerBg": "#F6F8F1",
+  "headerInk": "#1C2B1E",
+  "overlay": "rgba(24,48,20,.55)",
+  "footBg": "#1B2F18",
+  "footInk": "#B5C7AB",
+  "footHead": "#F2A7A0",
+  "logoBg": "#3E6B35",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "center",
+   "hero": "arch",
+   "stats": "ticker",
+   "services": "list",
+   "why": "splitR",
+   "gallery": "bento",
+   "reviews": "slider",
+   "hours": "mapbg",
+   "cta": "card",
+   "footer": "simple",
+   "pagehead": "image",
+   "decor": "blob",
+   "btn": "flat",
+   "order": "F",
+   "eyebrow": true
+  },
+  "hero": "arch"
+ }
+}

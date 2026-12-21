@@ -1,0 +1,286 @@
+{
+ "slug": "ajs-pro-handyman-devonport",
+ "name": "Aj's Pro Handyman Services",
+ "short": "Aj's Pro Handyman",
+ "schemaType": "HomeAndConstructionBusiness",
+ "tag": "Handyman · Devonport TAS",
+ "ctaLabel": "Request a quote",
+ "formHead": "What needs fixing?",
+ "formButton": "Send the job to Anton",
+ "formExtra": [
+  [
+   "What's the job?",
+   "job"
+  ]
+ ],
+ "reviewsHead": "Happy customers in Devonport",
+ "reviewsSub": "Excerpts from SureQuote reviews.",
+ "suburb": "Devonport",
+ "state": "TAS",
+ "postcode": "7310",
+ "phone": "0493 294 075",
+ "phoneIntl": "+61493294075",
+ "facebook": "https://www.facebook.com/profile.php?id=61568929324285",
+ "topline": "Painting, plastering, carpentry & repairs in Devonport · 0493 294 075",
+ "addressLine": "Devonport TAS 7310 · and surrounding locations",
+ "street": "",
+ "area": "Devonport and surrounding locations",
+ "areaShort": "Devonport & around",
+ "areaText": "Aj's Pro Handyman Services works in Devonport and surrounding locations. Call or text 0493 294 075.",
+ "mapQuery": "Devonport TAS 7310",
+ "seoTitle": "Handyman in Devonport TAS",
+ "metaDesc": "Aj's Pro Handyman Services: painting, plastering, wall and ceiling repairs, carpentry, decking, fencing and flooring in Devonport. 5.0★ from 9 SureQuote reviews. Call 0493 294 075.",
+ "ownerOrUs": "Anton",
+ "badge": [
+  "5.0★ from 9 reviews",
+  "Open Mon – Sat"
+ ],
+ "hero": {
+  "title": "The fix-it list, finally done.",
+  "titleHtml": "The fix-it list,<br>finally done.",
+  "lede": "Painting, plastering, carpentry and property upgrades around Devonport. Small to medium jobs for homeowners and property investors.",
+  "trust": [
+   "5.0★ on SureQuote",
+   "Small to medium jobs",
+   "Open six days"
+  ]
+ },
+ "images": {
+  "hero": "1606676539940-12768ce0e762",
+  "heroAlt": "Tools ready for a job",
+  "about": "1631396326838-de37e5f8bcbc",
+  "about2": "1717281234297-3def5ae3eee1",
+  "aboutAlt": "Carpenter working with timber",
+  "gallery": [
+   "1773430273188-bd58cb3aaabf",
+   "1581166397057-235af2b3c6dd",
+   "1745665777586-09381ba528d6",
+   "1567361808960-dec9cb578182",
+   "1595844730289-b248c919d6f9",
+   "1562259949-e8e7689d7828"
+  ]
+ },
+ "servicesHead": "One call, many jobs",
+ "servicesSub": "From a patch of plaster to a full property refresh.",
+ "services": [
+  {
+   "id": "painting",
+   "title": "Interior & exterior painting",
+   "img": "1717281234297-3def5ae3eee1",
+   "short": "Inside and out.",
+   "long": "Residential painting, interior and exterior, for homes and investment properties.",
+   "points": [
+    "Interior painting",
+    "Exterior painting",
+    "Homes and rentals"
+   ]
+  },
+  {
+   "id": "plastering",
+   "title": "Plastering, walls & ceilings",
+   "img": "1581166397057-235af2b3c6dd",
+   "short": "Repairs you won't notice.",
+   "long": "Plastering plus wall and ceiling repairs. Reviewers also mention cornice work.",
+   "points": [
+    "Plastering",
+    "Wall repairs",
+    "Ceiling repairs"
+   ]
+  },
+  {
+   "id": "carpentry",
+   "title": "Carpentry repairs",
+   "img": "1631396326838-de37e5f8bcbc",
+   "short": "Skirtings, doors and more.",
+   "long": "Carpentry around the home. Past jobs include a skirting repair and fitting a pet door.",
+   "points": [
+    "Carpentry",
+    "Skirting repairs",
+    "Pet door installation"
+   ]
+  },
+  {
+   "id": "decks",
+   "title": "Decking & fencing",
+   "img": "1773430273188-bd58cb3aaabf",
+   "short": "Outdoor upgrades.",
+   "long": "Decking and fencing for homes in Devonport and nearby.",
+   "points": [
+    "Decking",
+    "Fencing",
+    "Property upgrades"
+   ]
+  },
+  {
+   "id": "flooring",
+   "title": "Flooring",
+   "img": "1600489000022-c2086d79f9d4",
+   "short": "A better base.",
+   "long": "Flooring as a job of its own or as part of a wider property upgrade.",
+   "points": [
+    "Flooring",
+    "Room upgrades",
+    "Small to medium jobs"
+   ]
+  },
+  {
+   "id": "projects",
+   "title": "Renovation project management",
+   "img": "1595844730289-b248c919d6f9",
+   "short": "For property investors.",
+   "long": "Project management for renovations, for investors who need someone on the ground.",
+   "points": [
+    "Renovation projects",
+    "Investment properties",
+    "Property upgrades"
+   ]
+  }
+ ],
+ "whyHead": "Why people pick Aj's",
+ "whyText": "With 5.0 stars from 9 SureQuote reviews, customers mention prompt quotes, professional work and jobs done quickly.",
+ "why": [
+  "5.0★ from 9 SureQuote reviews",
+  "Prompt quotes",
+  "Many trades, one contact",
+  "Open Monday to Saturday"
+ ],
+ "galleryHead": "Paint, plaster, timber",
+ "gallerySub": "The sort of work we take on.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Devonport and surrounding locations."
+  ],
+  [
+   "Do you take small jobs?",
+   "Yes. The focus is on small to medium projects."
+  ],
+  [
+   "What do you do?",
+   "Painting, plastering, wall and ceiling repairs, carpentry, decking, fencing and flooring."
+  ],
+  [
+   "Do you work for property investors?",
+   "Yes, including project management for renovations."
+  ]
+ ],
+ "aboutHead": "About Aj's Pro Handyman",
+ "aboutSub": "Property repairs and upgrades in Devonport.",
+ "aboutParas": [
+  "Aj's Pro Handyman Services looks after homes and investment properties in Devonport and surrounding locations.",
+  "The work covers interior and exterior painting, plastering, wall and ceiling repairs, carpentry, decking, fencing and flooring, with a focus on small to medium projects.",
+  "Customers rate the business 5.0 stars from 9 SureQuote reviews. One says Anton provided prompt, professional and quality service. Call or text 0493 294 075."
+ ],
+ "valuesHead": "What to expect",
+ "values": [
+  [
+   "Prompt",
+   "Quick quotes and starts."
+  ],
+  [
+   "Professional",
+   "A high standard of work."
+  ],
+  [
+   "Versatile",
+   "Paint, plaster and timber."
+  ]
+ ],
+ "contactHead": "Tell us about the job",
+ "contactSub": "Send the details and Anton will get back to you. Or call 0493 294 075.",
+ "bandText": "Something around the house need doing?",
+ "footerBlurb": "Painting, plastering, carpentry and property upgrades in Devonport and surrounds.",
+ "hours": [
+  [
+   "Mon – Fri",
+   "7:00am – 6:30pm"
+  ],
+  [
+   "Saturday",
+   "7:00am – 5:00pm"
+  ],
+  [
+   "Sunday",
+   "Closed"
+  ]
+ ],
+ "rating": 5.0,
+ "reviewCount": 9,
+ "ratingSource": "SureQuote",
+ "reviews": [
+  {
+   "text": "Within a week of inquiring - the job was already done!",
+   "who": "Hannah P",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Anton provided prompt, professional and quality service",
+   "who": "Dianne H",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Excellent service, amazing repair and results.",
+   "who": "Maureen F",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Great job installing a pet door, very prompt receiving quote and start of job.",
+   "who": "Helen H",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Highly professional standard of work.",
+   "who": "Georgia H",
+   "src": "SureQuote"
+  }
+ ],
+ "theme": {
+  "radius": "20px",
+  "btnRadius": "14px",
+  "h1max": "82px",
+  "logoRadius": 14,
+  "headTrack": "-0.03em",
+  "headExtra": "",
+  "headWeight": "700",
+  "icon": "hammer",
+  "fontsQuery": "family=Familjen+Grotesk:wght@600;700&family=Karla:wght@400;500;700",
+  "headFont": "'Familjen Grotesk',system-ui,sans-serif",
+  "bodyFont": "'Karla',system-ui,sans-serif",
+  "bg": "#F5F7FC",
+  "surface": "#E4EAF7",
+  "ink": "#131A33",
+  "muted": "#545D7A",
+  "line": "#CFD8EC",
+  "brand": "#2743B8",
+  "brand2": "#182C80",
+  "onBrand": "#FFFFFF",
+  "accent": "#FFC53D",
+  "onAccent": "#2A1D00",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#131A33",
+  "overlay": "rgba(16,28,82,.66)",
+  "footBg": "#0F1840",
+  "footInk": "#B2BCDC",
+  "footHead": "#FFC53D",
+  "logoBg": "#2743B8",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "pill",
+   "hero": "card",
+   "stats": "pills",
+   "services": "bento",
+   "why": "stackimg",
+   "gallery": "tilt",
+   "reviews": "cards",
+   "hours": "grid",
+   "cta": "dark",
+   "footer": "bold",
+   "pagehead": "solid",
+   "decor": "dots",
+   "btn": "shadow",
+   "order": "D",
+   "eyebrow": false
+  },
+  "hero": "card"
+ }
+}

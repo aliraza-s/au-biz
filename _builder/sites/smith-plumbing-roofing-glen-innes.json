@@ -1,0 +1,216 @@
+{
+ "slug": "smith-plumbing-roofing-glen-innes",
+ "name": "Smith Plumbing and Roofing",
+ "short": "Smith Plumbing & Roofing",
+ "schemaType": "Plumber",
+ "tag": "Plumbing & roofing · Glen Innes NSW",
+ "ctaLabel": "Request a quote",
+ "formHead": "Plumbing or roofing job",
+ "formButton": "Send enquiry",
+ "formExtra": [
+  [
+   "Plumbing, gas or roofing?",
+   "type"
+  ]
+ ],
+ "reviewsHead": "Reviews",
+ "reviewsSub": "",
+ "suburb": "Glen Innes",
+ "state": "NSW",
+ "postcode": "2370",
+ "phone": "0427 557 843",
+ "phoneIntl": "+61427557843",
+ "topline": "Plumbing, gasfitting & roofing in Glen Innes · 0427 557 843",
+ "addressLine": "Glasson Street, Glen Innes NSW 2370",
+ "street": "11 Glasson Street",
+ "area": "Glen Innes",
+ "areaShort": "Glen Innes",
+ "areaText": "Smith Plumbing and Roofing is based in Glasson Street, Glen Innes. Call 0427 557 843 to ask about your property.",
+ "mapQuery": "Glasson Street, Glen Innes NSW 2370",
+ "seoTitle": "Plumber & Roofer in Glen Innes NSW",
+ "metaDesc": "Smith Plumbing and Roofing: a local plumbing, gasfitting and roofing business in Glen Innes NSW. Call 0427 557 843.",
+ "ownerOrUs": "us",
+ "badge": [
+  "Glen Innes based",
+  "0427 557 843"
+ ],
+ "hero": {
+  "title": "Pipes below. Roof above.",
+  "titleHtml": "Pipes below.<br>Roof above.",
+  "lede": "A Glen Innes business for plumbing, gasfitting and roofing. One local number for the job, from the ground up.",
+  "trust": [
+   "Based in Glen Innes",
+   "Plumbing & gasfitting",
+   "Roofing"
+  ]
+ },
+ "images": {
+  "hero": "1632759145351-1d592919f522",
+  "heroAlt": "Roofer standing on a house roof",
+  "about": "1749532125405-70950966b0e5",
+  "about2": "1673645652350-6a4c31c1c78f",
+  "aboutAlt": "Plumber repairing pipes",
+  "gallery": [
+   "1787672357715-46d73872fe79",
+   "1676210133055-eab6ef033ce3",
+   "1763665814485-a0a1b6f51ed7",
+   "1542013936693-884638332954",
+   "1635424709961-f3a150459ad4",
+   "1768321913920-d3ac011e0683"
+  ]
+ },
+ "servicesHead": "What we do",
+ "servicesSub": "Three trades, one local number.",
+ "services": [
+  {
+   "id": "plumbing",
+   "title": "Plumbing",
+   "img": "1676210134188-4c05dd172f89",
+   "short": "For your home or property.",
+   "long": "Plumbing in Glen Innes. Call and describe the problem, and we'll talk through what it needs.",
+   "points": [
+    "Local plumber",
+    "Call to discuss",
+    "Ask for a quote"
+   ]
+  },
+  {
+   "id": "gas",
+   "title": "Gasfitting",
+   "img": "1761758674188-2b8e4c89c5e2",
+   "short": "Gas work, handled locally.",
+   "long": "Gasfitting in Glen Innes. Ring to talk about your gas job.",
+   "points": [
+    "Local gasfitter",
+    "Call to discuss",
+    "Ask for a quote"
+   ]
+  },
+  {
+   "id": "roofing",
+   "title": "Roofing",
+   "img": "1787672357715-46d73872fe79",
+   "short": "Overhead, under control.",
+   "long": "Roofing for Glen Innes properties, from the same business that does your plumbing.",
+   "points": [
+    "Local roofer",
+    "Plumbing and roofing together",
+    "Ask for a quote"
+   ]
+  }
+ ],
+ "whyHead": "Why keep it local",
+ "whyText": "When plumbing and roofing sit with one Glen Innes business, there's one number to call and one conversation to have.",
+ "why": [
+  "Based in Glen Innes",
+  "Plumbing and roofing together",
+  "Gasfitting too",
+  "One local number"
+ ],
+ "galleryHead": "Roofs and pipework",
+ "gallerySub": "The trades we cover.",
+ "faq": [
+  [
+   "Where are you based?",
+   "Glasson Street, Glen Innes NSW 2370."
+  ],
+  [
+   "What trades do you cover?",
+   "Plumbing, gasfitting and roofing."
+  ],
+  [
+   "Do you travel outside Glen Innes?",
+   "Call 0427 557 843 and tell us where you are."
+  ],
+  [
+   "How do I get a quote?",
+   "Call 0427 557 843 or send the details through the form."
+  ]
+ ],
+ "aboutHead": "About Smith Plumbing and Roofing",
+ "aboutSub": "A Glen Innes plumbing and roofing business.",
+ "aboutParas": [
+  "Smith Plumbing and Roofing is based in Glasson Street, Glen Innes, in the New England region of NSW.",
+  "The business covers plumbing, gasfitting and roofing.",
+  "To talk about a job, call 0427 557 843 or send the details through the contact page."
+ ],
+ "valuesHead": "Simple to deal with",
+ "values": [
+  [
+   "Local",
+   "Glen Innes based."
+  ],
+  [
+   "Combined",
+   "Plumbing and roofing."
+  ],
+  [
+   "Direct",
+   "One number to call."
+  ]
+ ],
+ "contactHead": "Tell us about the job",
+ "contactSub": "Send the details and we'll get back to you. Or call 0427 557 843.",
+ "bandText": "Plumbing or roofing job in Glen Innes?",
+ "footerBlurb": "Plumbing, gasfitting and roofing in Glen Innes NSW.",
+ "hours": [
+  [
+   "Quotes",
+   "Call or send the form"
+  ],
+  [
+   "Phone",
+   "0427 557 843"
+  ]
+ ],
+ "reviews": [],
+ "theme": {
+  "radius": "2px",
+  "btnRadius": "2px",
+  "h1max": "84px",
+  "logoRadius": 2,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "700",
+  "icon": "gutter",
+  "fontsQuery": "family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;500;700",
+  "headFont": "'Chakra Petch',system-ui,sans-serif",
+  "bodyFont": "'IBM Plex Sans',system-ui,sans-serif",
+  "bg": "#F6F7F8",
+  "surface": "#E6E9EC",
+  "ink": "#171C21",
+  "muted": "#56606A",
+  "line": "#D2D8DD",
+  "brand": "#33424F",
+  "brand2": "#1F2A34",
+  "onBrand": "#FFFFFF",
+  "accent": "#F26B21",
+  "onAccent": "#1E0B00",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#1F2A34",
+  "overlay": "rgba(20,28,36,.68)",
+  "footBg": "#141B21",
+  "footInk": "#AAB5BF",
+  "footHead": "#F26B21",
+  "logoBg": "#F26B21",
+  "logoFg": "#1E0B00",
+  "layout": {
+   "nav": "split",
+   "hero": "diagonal",
+   "stats": "strip",
+   "services": "cards",
+   "why": "split",
+   "gallery": "grid",
+   "reviews": "light",
+   "hours": "cards",
+   "cta": "band",
+   "footer": "grid",
+   "pagehead": "solid",
+   "decor": "lines",
+   "btn": "arrow",
+   "order": "E",
+   "eyebrow": false
+  },
+  "hero": "diagonal"
+ }
+}
