@@ -1,0 +1,246 @@
+{
+ "slug": "total-proactive-painting-aldinga",
+ "name": "Total Proactive Painting Solutions",
+ "short": "Total Proactive",
+ "schemaType": "HousePainter",
+ "tag": "Painting, plastering & renovations · Fleurieu SA",
+ "ctaLabel": "Get a quote",
+ "formHead": "Painting job",
+ "formButton": "Send to Elijah",
+ "formExtra": [
+  [
+   "Inside, outside or both?",
+   "area"
+  ]
+ ],
+ "facebook": "https://www.facebook.com/total.proactive.painting",
+ "reviewsHead": "What customers say",
+ "reviewsSub": "Excerpts from SureQuote reviews.",
+ "suburb": "Aldinga Beach",
+ "state": "SA",
+ "postcode": "5173",
+ "phone": "0411 834 550",
+ "phoneIntl": "+61411834550",
+ "topline": "Painting, plastering & renovations on the Fleurieu · 0411 834 550",
+ "addressLine": "Aldinga Beach SA 5173 · Fleurieu Peninsula",
+ "street": "",
+ "area": "Aldinga Beach, Hindmarsh Tiers and the Fleurieu Peninsula",
+ "areaShort": "Fleurieu Peninsula",
+ "areaText": "Total Proactive Painting Solutions is listed in Aldinga Beach and Hindmarsh Tiers on the Fleurieu Peninsula. Call or text Elijah on 0411 834 550.",
+ "mapQuery": "Aldinga Beach SA 5173",
+ "seoTitle": "Painter in Aldinga Beach & the Fleurieu SA",
+ "metaDesc": "Total Proactive Painting Solutions: painting, plastering and renovations on the Fleurieu Peninsula, SA. 5.0★ from 8 SureQuote reviews. Call 0411 834 550.",
+ "ownerOrUs": "Elijah",
+ "badge": [
+  "5.0★ from 8 reviews",
+  "Fleurieu Peninsula"
+ ],
+ "hero": {
+  "title": "Fresh paint, Fleurieu style.",
+  "titleHtml": "Fresh paint,<br>Fleurieu style.",
+  "lede": "Painting, plastering and renovation work for homes and workplaces on the Fleurieu Peninsula. Customers call it tidy, professional and hassle-free.",
+  "trust": [
+   "5.0★ on SureQuote",
+   "Painting & plastering",
+   "Homes & offices"
+  ]
+ },
+ "images": {
+  "hero": "1774199496664-a9690967be5a",
+  "heroAlt": "Freshly painted living room",
+  "about": "1742900280864-bcc27353ceba",
+  "about2": "1581166397057-235af2b3c6dd",
+  "aboutAlt": "Painter at work on a building",
+  "gallery": [
+   "1745665777586-09381ba528d6",
+   "1776269077163-e26abbc6189d",
+   "1693985120993-e9b203ce7631",
+   "1770941633927-b7a15557e0e1",
+   "1564078516393-cf04bd966897",
+   "1562259949-e8e7689d7828"
+  ]
+ },
+ "servicesHead": "Painting, plastering, renovations",
+ "servicesSub": "The three things in our name.",
+ "services": [
+  {
+   "id": "painting",
+   "title": "Painting",
+   "img": "1717281234297-3def5ae3eee1",
+   "short": "Homes and workplaces.",
+   "long": "Interior and exterior painting. One past job was an office colour change from a yellowy tone to a fresh, washable white that made the space feel bigger.",
+   "points": [
+    "Interior painting",
+    "Exterior painting",
+    "Office repaints"
+   ]
+  },
+  {
+   "id": "plastering",
+   "title": "Plastering",
+   "img": "1581166397057-235af2b3c6dd",
+   "short": "Walls ready for paint.",
+   "long": "Plastering as part of a paint job or on its own, so the walls are right before the colour goes on.",
+   "points": [
+    "Plaster repairs",
+    "Smooth finish",
+    "Paint-ready walls"
+   ]
+  },
+  {
+   "id": "renovations",
+   "title": "Renovations",
+   "img": "1770941633927-b7a15557e0e1",
+   "short": "Refresh a whole space.",
+   "long": "Renovation work to bring tired rooms back to life, from prep through to the final coat.",
+   "points": [
+    "Room refreshes",
+    "Prep to finish",
+    "Advice on colour"
+   ]
+  }
+ ],
+ "whyHead": "Why customers recommend Elijah",
+ "whyText": "Total Proactive Painting Solutions has 5.0 stars from 8 SureQuote reviews. Customers mention a can-do attitude, attention to detail, honest advice and a very tidy worksite.",
+ "why": [
+  "5.0★ from 8 SureQuote reviews",
+  "Can-do attitude",
+  "Tidy on site",
+  "Professional advice"
+ ],
+ "galleryHead": "Colour that lifts a room",
+ "gallerySub": "The kind of finish we aim for.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Aldinga Beach, Hindmarsh Tiers and around the Fleurieu Peninsula. Call to check your area."
+  ],
+  [
+   "What do you do?",
+   "Painting, plastering and renovations."
+  ],
+  [
+   "Do you paint offices too?",
+   "Yes. Past work includes an office colour change."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text 0411 834 550, or send the form."
+  ]
+ ],
+ "aboutHead": "About Total Proactive Painting",
+ "aboutSub": "Painting, plastering and renovations on the Fleurieu.",
+ "aboutParas": [
+  "Total Proactive Painting Solutions is a painting, plastering and renovation business on South Australia's Fleurieu Peninsula, listed in Aldinga Beach and Hindmarsh Tiers.",
+  "Customers describe Elijah as prompt and extremely professional, with a can-do attitude and attention to detail. Several say he tackled difficult jobs and kept the site tidy.",
+  "The business has 5.0 stars from 8 SureQuote reviews. Call or text 0411 834 550."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Proactive",
+   "A can-do attitude."
+  ],
+  [
+   "Tidy",
+   "A clean site every day."
+  ],
+  [
+   "Honest",
+   "Professional advice."
+  ]
+ ],
+ "contactHead": "Get a quote from Elijah",
+ "contactSub": "Tell us about the job and Elijah will get back to you. Or call 0411 834 550.",
+ "bandText": "Ready for a fresh coat?",
+ "footerBlurb": "Painting, plastering and renovations on the Fleurieu Peninsula, SA.",
+ "hours": [
+  [
+   "Quotes",
+   "Call or text Elijah"
+  ],
+  [
+   "Phone",
+   "0411 834 550"
+  ]
+ ],
+ "rating": 5.0,
+ "reviewCount": 8,
+ "ratingSource": "SureQuote",
+ "reviews": [
+  {
+   "text": "His \"can do\" attitude and attention to detail surpassed my expectations.",
+   "who": "Catherine B",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Prompt and extremely professional he tackled a particularly difficult job",
+   "who": "Karen H",
+   "src": "SureQuote"
+  },
+  {
+   "text": "I Could not be happier - great job, great staff and always approachable.",
+   "who": "Nick L",
+   "src": "SureQuote"
+  },
+  {
+   "text": "the most tidy tradesmans I have encountered",
+   "who": "Shane C",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Always gives professional advice and will exceed your expectations.",
+   "who": "Dilesh C",
+   "src": "SureQuote"
+  }
+ ],
+ "theme": {
+  "radius": "12px",
+  "btnRadius": "999px",
+  "h1max": "70px",
+  "logoRadius": 12,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "700",
+  "icon": "spray",
+  "fontsQuery": "family=Unbounded:wght@500;700&family=Work+Sans:wght@400;500;600",
+  "headFont": "'Unbounded',system-ui,sans-serif",
+  "bodyFont": "'Work Sans',system-ui,sans-serif",
+  "bg": "#F4F9F9",
+  "surface": "#DFEEEF",
+  "ink": "#0F2A30",
+  "muted": "#4C6469",
+  "line": "#C9E0E2",
+  "brand": "#0E5C6B",
+  "brand2": "#093E48",
+  "onBrand": "#FFFFFF",
+  "accent": "#FFB703",
+  "onAccent": "#2A1E00",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#0F2A30",
+  "overlay": "rgba(6,44,52,.62)",
+  "footBg": "#08323A",
+  "footInk": "#A7C6CB",
+  "footHead": "#FFB703",
+  "logoBg": "#0E5C6B",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "stripe",
+   "hero": "frame",
+   "stats": "pills",
+   "services": "side",
+   "why": "dark",
+   "gallery": "strip",
+   "reviews": "cards",
+   "hours": "grid",
+   "cta": "card",
+   "footer": "bold",
+   "pagehead": "image",
+   "decor": "grid",
+   "btn": "shadow",
+   "order": "C",
+   "eyebrow": true
+  },
+  "hero": "frame"
+ }
+}
