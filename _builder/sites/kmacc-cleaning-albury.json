@@ -1,0 +1,246 @@
+{
+ "slug": "kmacc-cleaning-albury",
+ "name": "Kmacc Cleaning",
+ "short": "Kmacc",
+ "schemaType": "HomeAndConstructionBusiness",
+ "tag": "House cleaning · Albury NSW",
+ "ctaLabel": "Book a clean",
+ "formHead": "Your clean",
+ "formButton": "Send to Kristen",
+ "formExtra": [
+  [
+   "How often?",
+   "frequency"
+  ]
+ ],
+ "facebook": "https://www.facebook.com/KMACC.cleaningservices",
+ "reviewsHead": "Homes that sparkle",
+ "reviewsSub": "Excerpts from SureQuote reviews.",
+ "suburb": "North Albury",
+ "state": "NSW",
+ "postcode": "2640",
+ "phone": "0439 464 202",
+ "topline": "House cleaning in Albury · Call or text Kristen on 0439 464 202",
+ "addressLine": "North Albury NSW 2640",
+ "street": "",
+ "area": "North Albury and Albury",
+ "areaShort": "Albury",
+ "areaText": "Kmacc Cleaning is based in North Albury and cleans homes around Albury. Call or text 0439 464 202.",
+ "mapQuery": "North Albury NSW 2640",
+ "seoTitle": "House Cleaner in Albury NSW | Kmacc Cleaning",
+ "metaDesc": "Kmacc Cleaning: friendly, reliable house cleaning in North Albury and Albury. 5.0★ from 15 SureQuote reviews. Call 0439 464 202.",
+ "ownerOrUs": "Kristen and the team",
+ "badge": [
+  "5.0★ from 15 reviews",
+  "Albury NSW"
+ ],
+ "hero": {
+  "title": "Come home to a clean house.",
+  "titleHtml": "Come home to a<br><em>clean house.</em>",
+  "lede": "Friendly, reliable house cleaning in Albury from Kristen and her team. Customers talk about attention to detail and someone they completely trust in their home.",
+  "trust": [
+   "5.0★ on SureQuote",
+   "Regular cleans",
+   "Trusted in your home"
+  ]
+ },
+ "images": {
+  "hero": "1758273238415-01ec03d9ef27",
+  "heroAlt": "Cleaner mopping a bright living room",
+  "about": "1646980241033-cd7abda2ee88",
+  "about2": "1628177142898-93e36e4e3a50",
+  "aboutAlt": "Cleaner carrying a cleaning caddy",
+  "gallery": [
+   "1757387240036-d7eb9b096c40",
+   "1581578949510-fa7315c4c350",
+   "1686178827149-6d55c72d81df",
+   "1585421514284-efb74c2b69ba",
+   "1740657254989-42fe9c3b8cce",
+   "1581578731548-c64695cc6952"
+  ]
+ },
+ "servicesHead": "Cleaning that fits your week",
+ "servicesSub": "House cleaning around Albury.",
+ "services": [
+  {
+   "id": "regular",
+   "title": "Regular house cleans",
+   "img": "1757387240036-d7eb9b096c40",
+   "short": "Week in, week out.",
+   "long": "Regular cleans of your home, done efficiently and professionally every time.",
+   "points": [
+    "Regular visits",
+    "Whole-house clean",
+    "Same high standard"
+   ]
+  },
+  {
+   "id": "bathrooms",
+   "title": "Bathrooms & kitchens",
+   "img": "1686178827149-6d55c72d81df",
+   "short": "Sparkling like new.",
+   "long": "Bathrooms and kitchens cleaned with real attention to detail. One customer said their bathroom sparkled like it was brand new.",
+   "points": [
+    "Bathrooms",
+    "Kitchens",
+    "Attention to detail"
+   ]
+  },
+  {
+   "id": "extras",
+   "title": "The little extras",
+   "img": "1581578949510-fa7315c4c350",
+   "short": "Going the extra step.",
+   "long": "Thoughtful extras, like taking the rubbish out to the bins, mentioned by one regular customer.",
+   "points": [
+    "Friendly, prompt service",
+    "Trusted while you're out",
+    "Value for money"
+   ]
+  }
+ ],
+ "whyHead": "Why Albury trusts Kmacc",
+ "whyText": "Kmacc Cleaning has 5.0 stars from 15 SureQuote reviews and 5.0 from 18 Google reviews. Customers mention attention to detail, reliability and complete trust in their home.",
+ "why": [
+  "5.0★ from 15 SureQuote reviews",
+  "Attention to detail",
+  "Reliable",
+  "Trusted in your home"
+ ],
+ "galleryHead": "Fresh, clean spaces",
+ "gallerySub": "The feeling we leave behind.",
+ "faq": [
+  [
+   "Where do you clean?",
+   "North Albury and around Albury. Call to check your street."
+  ],
+  [
+   "Do you do regular cleans?",
+   "Yes, regular house cleans."
+  ],
+  [
+   "Can I be out while you clean?",
+   "Yes. Customers say they completely trust Kristen's team in their home."
+  ],
+  [
+   "How do I book?",
+   "Call or text 0439 464 202, or send the form."
+  ]
+ ],
+ "aboutHead": "About Kmacc Cleaning",
+ "aboutSub": "House cleaning from North Albury.",
+ "aboutParas": [
+  "Kmacc Cleaning is a house cleaning business in North Albury, NSW.",
+  "Customers name Kristen and her team, praising friendly, prompt service, a high level of quality in every clean and value for money.",
+  "The business has 5.0 stars from 15 SureQuote reviews. Call or text 0439 464 202."
+ ],
+ "valuesHead": "How we clean",
+ "values": [
+  [
+   "Detail",
+   "Every corner, every time."
+  ],
+  [
+   "Trust",
+   "Safe hands in your home."
+  ],
+  [
+   "Reliable",
+   "Turn up, clean well."
+  ]
+ ],
+ "contactHead": "Book a clean with Kristen",
+ "contactSub": "Tell us about your home and how often you'd like a clean. Or call 0439 464 202.",
+ "bandText": "Ready for a cleaner home?",
+ "footerBlurb": "Friendly, reliable house cleaning in Albury, NSW.",
+ "hours": [
+  [
+   "Bookings",
+   "Call or text Kristen"
+  ],
+  [
+   "Phone",
+   "0439 464 202"
+  ]
+ ],
+ "rating": 5,
+ "reviewCount": 15,
+ "ratingSource": "SureQuote",
+ "reviews": [
+  {
+   "text": "Fantastic friendly and prompt service - bathroom sparkled like it was brand new.",
+   "who": "Beth M",
+   "src": "SureQuote"
+  },
+  {
+   "text": "The attention to detail and the high level of quality in every single clean is truly impressive.",
+   "who": "Emily J",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Value for money, reliability and exceptional quality are features you will find when engaging KMACC.",
+   "who": "Briallen D",
+   "src": "SureQuote"
+  },
+  {
+   "text": "it's nice to have someone we completely trust in our home when we aren't there.",
+   "who": "Jayde T",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Can't rate Kristen & her team highly enough.",
+   "who": "Donna M",
+   "src": "SureQuote"
+  }
+ ],
+ "theme": {
+  "radius": "22px",
+  "btnRadius": "999px",
+  "h1max": "72px",
+  "logoRadius": 999,
+  "headTrack": "-0.01em",
+  "headExtra": "",
+  "headWeight": "600",
+  "icon": "bubbles",
+  "fontsQuery": "family=Fraunces:ital,wght@0,600;1,600&family=DM+Sans:wght@400;500;700",
+  "headFont": "'Fraunces',Georgia,serif",
+  "bodyFont": "'DM Sans',system-ui,sans-serif",
+  "bg": "#FFF9F7",
+  "surface": "#E6F4EF",
+  "ink": "#20312C",
+  "muted": "#5C6E68",
+  "line": "#E3E9E5",
+  "brand": "#2F8F75",
+  "brand2": "#226B58",
+  "onBrand": "#FFFFFF",
+  "accent": "#F7A9B8",
+  "onAccent": "#3A0E18",
+  "headerBg": "#FFF9F7",
+  "headerInk": "#20312C",
+  "overlay": "rgba(22,64,53,.55)",
+  "footBg": "#1D3B33",
+  "footInk": "#AFCBC2",
+  "footHead": "#F7A9B8",
+  "logoBg": "#2F8F75",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "eyebrow": true,
+   "nav": "split",
+   "hero": "arch",
+   "stats": "strip",
+   "services": "cards",
+   "why": "splitR",
+   "gallery": "tilt",
+   "reviews": "featured",
+   "hours": "mapbg",
+   "cta": "card",
+   "footer": "simple",
+   "pagehead": "light",
+   "decor": "blob",
+   "btn": "arrow",
+   "order": "A"
+  },
+  "hero": "arch"
+ },
+ "phoneIntl": "+61439464202"
+}

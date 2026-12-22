@@ -1,0 +1,258 @@
+{
+ "slug": "move-it-removals-albury",
+ "name": "#Move-It",
+ "short": "Move-It",
+ "schemaType": "MovingCompany",
+ "tag": "Removals · Albury-Wodonga",
+ "ctaLabel": "Get a moving quote",
+ "formHead": "Your move",
+ "formButton": "Send to Move-It",
+ "formExtra": [
+  [
+   "Moving from / to",
+   "route"
+  ]
+ ],
+ "facebook": "https://www.facebook.com/Move-It-732001357201751",
+ "reviewsHead": "85 reviews and counting",
+ "reviewsSub": "Excerpts from SureQuote reviews.",
+ "suburb": "East Albury",
+ "state": "NSW",
+ "postcode": "2640",
+ "phone": "0458 848 383",
+ "topline": "Local removals in Albury-Wodonga · Melbourne runs on demand · 0458 848 383",
+ "addressLine": "East Albury NSW 2640 · Albury-Wodonga",
+ "street": "",
+ "area": "Albury-Wodonga and surrounds (within about 200 km), plus Melbourne runs on demand",
+ "areaShort": "Albury-Wodonga",
+ "areaText": "#Move-It is a local owner-operated removalist in East Albury, moving people around Albury-Wodonga and surrounding regions, with Melbourne runs on demand. Call or text 0458 848 383.",
+ "mapQuery": "East Albury NSW 2640",
+ "seoTitle": "Removalist in Albury-Wodonga | #Move-It",
+ "metaDesc": "#Move-It: local owner-operated removalist in East Albury. Home moves, pick-ups and Melbourne runs. 4.9★ from 85 SureQuote reviews. Call 0458 848 383.",
+ "ownerOrUs": "the Move-It crew",
+ "badge": [
+  "4.9★ from 85 reviews",
+  "Albury-Wodonga"
+ ],
+ "hero": {
+  "title": "Moving? Let's Move-It.",
+  "titleHtml": "Moving?<br>Let's Move-It.",
+  "lede": "Local owner-operated removals around Albury-Wodonga, with Melbourne runs on demand. Your things padded, strapped and handled with care.",
+  "trust": [
+   "4.9★ from 85 reviews",
+   "Local & Melbourne",
+   "Owner operated"
+  ]
+ },
+ "images": {
+  "hero": "1783473007464-1dbf2ff30dec",
+  "heroAlt": "Removal truck and a mover carrying furniture",
+  "about": "1580674285054-bed31e145f59",
+  "about2": "1766040923580-16ad32fae8b4",
+  "aboutAlt": "Movers loading a truck",
+  "gallery": [
+   "1758523670991-ee93bc48d81d",
+   "1769972557854-7eae6f95585b",
+   "1620455800201-7f00aeef12ed",
+   "1714647211902-bb711d643a17",
+   "1694113372786-2553caec0c76",
+   "1766040923580-16ad32fae8b4"
+  ]
+ },
+ "servicesHead": "How we can help",
+ "servicesSub": "From a full house to a single pick-up.",
+ "services": [
+  {
+   "id": "home",
+   "title": "House moves",
+   "img": "1758523670991-ee93bc48d81d",
+   "short": "Local moves made easy.",
+   "long": "Home removals around Albury-Wodonga, including last-minute moves handled with ease.",
+   "points": [
+    "Local house moves",
+    "Last-minute moves",
+    "Loading & unloading"
+   ]
+  },
+  {
+   "id": "melbourne",
+   "title": "Melbourne runs",
+   "img": "1783473007464-1dbf2ff30dec",
+   "short": "On demand.",
+   "long": "Moves between Albury-Wodonga and Melbourne, run on demand. One customer moved both locally and to Melbourne with Move-It.",
+   "points": [
+    "Albury to Melbourne",
+    "On-demand runs",
+    "Within 200 km of Albury"
+   ]
+  },
+  {
+   "id": "pickups",
+   "title": "Pick-ups",
+   "img": "1769972557854-7eae6f95585b",
+   "short": "Single items too.",
+   "long": "Furniture pick-ups and deliveries, including IKEA pick-ups from Melbourne.",
+   "points": [
+    "Furniture pick-ups",
+    "IKEA runs",
+    "Single items"
+   ]
+  },
+  {
+   "id": "care",
+   "title": "Careful handling",
+   "img": "1766040923580-16ad32fae8b4",
+   "short": "Padded and strapped.",
+   "long": "Upmost care and respect for your items, padding and strapping used to secure contents.",
+   "points": [
+    "Padding",
+    "Strapping",
+    "Clean, well kept truck"
+   ]
+  }
+ ],
+ "whyHead": "Why Albury-Wodonga moves with us",
+ "whyText": "#Move-It has 4.9 stars from 85 SureQuote reviews. Customers mention great communication, care with their belongings and easy last-minute moves.",
+ "why": [
+  "4.9★ from 85 SureQuote reviews",
+  "Local owner operated",
+  "Care with your things",
+  "Great communication"
+ ],
+ "galleryHead": "Moves big and small",
+ "gallerySub": "The kind of jobs we do every week.",
+ "faq": [
+  [
+   "Where do you move?",
+   "Around Albury-Wodonga and surrounding regions (within about 200 km), plus Melbourne runs on demand."
+  ],
+  [
+   "Do you do single items?",
+   "Yes, pick-ups including IKEA runs."
+  ],
+  [
+   "How do I pay?",
+   "Cash, card, EFTPOS or direct deposit, paid on delivery."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text 0458 848 383, or send the form."
+  ]
+ ],
+ "aboutHead": "About #Move-It",
+ "aboutSub": "A local removalist in East Albury.",
+ "aboutParas": [
+  "#Move-It is a local owner-operated removalist based in East Albury, serving Albury-Wodonga and surrounding regions since 2018, with Melbourne runs on demand.",
+  "Customers describe a fantastic local company that takes pride in its work, communicates well and makes sure nothing gets damaged.",
+  "The business has 4.9 stars from 85 SureQuote reviews. Call or text 0458 848 383."
+ ],
+ "valuesHead": "How we move you",
+ "values": [
+  [
+   "Care",
+   "Padded, strapped, secured."
+  ],
+  [
+   "Local",
+   "Owner operated in Albury."
+  ],
+  [
+   "Flexible",
+   "Last minute? We'll try."
+  ]
+ ],
+ "contactHead": "Get a moving quote",
+ "contactSub": "Tell us where you're moving from and to. Or call 0458 848 383.",
+ "bandText": "Got a move coming up?",
+ "footerBlurb": "Local removals around Albury-Wodonga, plus Melbourne runs on demand.",
+ "hours": [
+  [
+   "Quotes",
+   "Call or text 0458 848 383"
+  ],
+  [
+   "Payment",
+   "Cash, card, EFTPOS or direct deposit"
+  ]
+ ],
+ "rating": 4.9,
+ "reviewCount": 85,
+ "ratingSource": "SureQuote",
+ "reviews": [
+  {
+   "text": "We really appreciated all the communication - would highly recommend for your moving needs.",
+   "who": "Georgia G",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Fantastic local company that dealt with our last minute move with ease when we moved locally and to Melbourne.",
+   "who": "Alison E",
+   "src": "SureQuote"
+  },
+  {
+   "text": "they take pride in there work and make sure nothing gets damaged",
+   "who": "Kelly-lee B",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Very pleased with the efficiency and care of all the staff from booking to pickup to download.",
+   "who": "Cornelia S",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Move It did an excellent job moving us into our new home!",
+   "who": "Jason",
+   "src": "SureQuote"
+  }
+ ],
+ "theme": {
+  "radius": "14px",
+  "btnRadius": "10px",
+  "h1max": "78px",
+  "logoRadius": 14,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "800",
+  "icon": "cube",
+  "fontsQuery": "family=Rubik:wght@500;700;800&family=Nunito+Sans:wght@400;600;700",
+  "headFont": "'Rubik',system-ui,sans-serif",
+  "bodyFont": "'Nunito Sans',system-ui,sans-serif",
+  "bg": "#FBFAFF",
+  "surface": "#EFEAFB",
+  "ink": "#1D1238",
+  "muted": "#5A5076",
+  "line": "#DDD4F2",
+  "brand": "#5B2EBC",
+  "brand2": "#40208A",
+  "onBrand": "#FFFFFF",
+  "accent": "#B6F23A",
+  "onAccent": "#172300",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#1D1238",
+  "overlay": "rgba(34,14,78,.62)",
+  "footBg": "#1E1140",
+  "footInk": "#B9AEDB",
+  "footHead": "#B6F23A",
+  "logoBg": "#5B2EBC",
+  "logoFg": "#B6F23A",
+  "layout": {
+   "eyebrow": true,
+   "nav": "center",
+   "hero": "mosaic",
+   "stats": "pills",
+   "services": "tiles",
+   "why": "stackimg",
+   "gallery": "bento",
+   "reviews": "light",
+   "hours": "grid",
+   "cta": "card",
+   "footer": "bold",
+   "pagehead": "light",
+   "decor": "blob",
+   "btn": "flat",
+   "order": "E"
+  },
+  "hero": "mosaic"
+ },
+ "phoneIntl": "+61458848383"
+}

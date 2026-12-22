@@ -1,0 +1,257 @@
+{
+ "slug": "cohens-plumbing-gas-geraldton",
+ "name": "Cohen's Plumbing and Gas",
+ "short": "Cohen's",
+ "schemaType": "Plumber",
+ "tag": "Plumbing & gas · Geraldton WA",
+ "ctaLabel": "Book Luke",
+ "formHead": "Plumbing job",
+ "formButton": "Send to Luke",
+ "formExtra": [
+  [
+   "Is it urgent?",
+   "urgent"
+  ]
+ ],
+ "reviewsHead": "What Geraldton says about Luke",
+ "reviewsSub": "Excerpts from SureQuote reviews.",
+ "suburb": "Beachlands",
+ "state": "WA",
+ "postcode": "6530",
+ "phone": "0419 944 431",
+ "topline": "Plumbing & gas in Geraldton · Call or text Luke on 0419 944 431",
+ "addressLine": "Beachlands, Geraldton WA 6530",
+ "street": "",
+ "area": "Beachlands, Geraldton and surrounds, including Bluff Point and Chapman Valley",
+ "areaShort": "Geraldton & surrounds",
+ "areaText": "Cohen's Plumbing and Gas is based in Beachlands and works around Geraldton, with past jobs in Bluff Point and Chapman Valley. Call or text Luke on 0419 944 431.",
+ "mapQuery": "Beachlands WA 6530",
+ "seoTitle": "Plumber & Gas Fitter in Geraldton WA | Cohen's Plumbing and Gas",
+ "metaDesc": "Cohen's Plumbing and Gas, Geraldton WA: leaks, hot water, gas hook-ups, taps and fit-outs. 5.0★ from 13 SureQuote reviews. Call 0419 944 431.",
+ "ownerOrUs": "Luke",
+ "badge": [
+  "5.0★ from 13 reviews",
+  "Geraldton WA"
+ ],
+ "hero": {
+  "title": "Leaks fixed. Hot water back.",
+  "titleHtml": "Leaks fixed.<br>Hot water back.",
+  "lede": "Plumbing and gas work around Geraldton. Customers say Luke is punctual, solution-minded and saves the day when something goes wrong.",
+  "trust": [
+   "5.0★ on SureQuote",
+   "Plumbing & gas",
+   "Urgent leaks"
+  ]
+ },
+ "images": {
+  "hero": "1676210134188-4c05dd172f89",
+  "heroAlt": "Plumber fixing a pipe",
+  "about": "1761758674188-2b8e4c89c5e2",
+  "about2": "1542013936693-884638332954",
+  "aboutAlt": "Plumber working under a sink",
+  "gallery": [
+   "1775359924006-557dba8c862b",
+   "1650551182991-b07558247564",
+   "1607472586893-edb57bdc0e39",
+   "1620653713380-7a34b773fef8",
+   "1676210133055-eab6ef033ce3",
+   "1784790601912-b30717b805b8"
+  ]
+ },
+ "servicesHead": "Plumbing and gas, done right",
+ "servicesSub": "The jobs Geraldton customers call Luke for.",
+ "services": [
+  {
+   "id": "leaks",
+   "title": "Leaks & re-piping",
+   "img": "1676210133055-eab6ef033ce3",
+   "short": "Found and fixed properly.",
+   "long": "Shower leaks, leaking pipes and urgent leaks. One customer had their shower leak fixed with new piping installed before the wall was repaired.",
+   "points": [
+    "Shower leaks",
+    "Leaking pipes",
+    "New piping"
+   ]
+  },
+  {
+   "id": "hotwater",
+   "title": "Hot water",
+   "img": "1650551182991-b07558247564",
+   "short": "Back up and running.",
+   "long": "Hot water unit replacements and installs. One customer was back up and running with hot water the same day their unit died.",
+   "points": [
+    "Hot water units",
+    "Replacement units",
+    "Water heater installs"
+   ]
+  },
+  {
+   "id": "gas",
+   "title": "Gas fitting",
+   "img": "1620653713380-7a34b773fef8",
+   "short": "Hook-ups and gas work.",
+   "long": "Gas work including stovetop gas hook-ups.",
+   "points": [
+    "Stovetop hook-ups",
+    "Gas appliances",
+    "Gas fitting"
+   ]
+  },
+  {
+   "id": "fitouts",
+   "title": "Taps, sinks & fit-outs",
+   "img": "1775359924006-557dba8c862b",
+   "short": "Even the non-standard ones.",
+   "long": "Sink, tap and water filter installs and servicing, including fit-outs that aren't standard by any means.",
+   "points": [
+    "Tap servicing",
+    "Sink installs",
+    "Water filters"
+   ]
+  }
+ ],
+ "whyHead": "Why customers call Luke",
+ "whyText": "Cohen's Plumbing and Gas has 5.0 stars from 13 SureQuote reviews. Customers mention punctuality, fantastic communication and same-day fixes.",
+ "why": [
+  "5.0★ from 13 SureQuote reviews",
+  "Punctual",
+  "Solution-minded",
+  "Great communication"
+ ],
+ "galleryHead": "Tidy plumbing work",
+ "gallerySub": "The kind of finish we aim for.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Beachlands, Geraldton and surrounds, including Bluff Point and Chapman Valley. Call to check your area."
+  ],
+  [
+   "Do you do gas?",
+   "Yes, plumbing and gas, including stovetop hook-ups."
+  ],
+  [
+   "My hot water has died. Can you help?",
+   "Call or text Luke on 0419 944 431."
+  ],
+  [
+   "How do I book?",
+   "Call, text or send the form."
+  ]
+ ],
+ "aboutHead": "About Cohen's Plumbing and Gas",
+ "aboutSub": "Plumbing and gas from Beachlands, Geraldton.",
+ "aboutParas": [
+  "Cohen's Plumbing and Gas is a plumbing and gas business based in Beachlands, Geraldton.",
+  "Customers say Luke is extremely punctual, lovely to deal with and solution-minded on jobs that aren't standard. Several mention urgent leaks fixed and hot water back on the same day.",
+  "The business has 5.0 stars from 13 SureQuote reviews. Call or text Luke on 0419 944 431."
+ ],
+ "valuesHead": "How Luke works",
+ "values": [
+  [
+   "On time",
+   "Punctual, every time."
+  ],
+  [
+   "Solutions",
+   "Sorts the tricky jobs."
+  ],
+  [
+   "Clear",
+   "Fantastic communication."
+  ]
+ ],
+ "contactHead": "Book Luke",
+ "contactSub": "Tell Luke what's going on and he'll get back to you. Or call 0419 944 431.",
+ "bandText": "Leak, drip or no hot water?",
+ "footerBlurb": "Plumbing and gas around Geraldton, WA.",
+ "hours": [
+  [
+   "Bookings",
+   "Call or text Luke"
+  ],
+  [
+   "Phone",
+   "0419 944 431"
+  ]
+ ],
+ "rating": 5,
+ "reviewCount": 13,
+ "ratingSource": "SureQuote",
+ "reviews": [
+  {
+   "text": "Luke fixed our shower leak issues and made sure we had new piping installed before the hole in the wall was repaired.",
+   "who": "Bryan B",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Fantastic communication, extremely punctual and lovely to deal with. Couldn't recommend this company more highly.",
+   "who": "Amy M",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Not a standard fit out by any means but Luke was solution minded and worked really efficiently.",
+   "who": "Alex B",
+   "src": "SureQuote"
+  },
+  {
+   "text": "He had us up and running with hot water the same day our hot water unit died!",
+   "who": "Michael H",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Luke was so punctual and saved the day with an urgent leaking pipe and also serviced taps",
+   "who": "Vivien L",
+   "src": "SureQuote"
+  }
+ ],
+ "theme": {
+  "radius": "18px",
+  "btnRadius": "999px",
+  "h1max": "66px",
+  "logoRadius": 999,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "700",
+  "icon": "drop",
+  "fontsQuery": "family=Outfit:wght@600;800&family=Source+Sans+3:wght@400;600;700",
+  "headFont": "'Outfit',system-ui,sans-serif",
+  "bodyFont": "'Source Sans 3',system-ui,sans-serif",
+  "bg": "#FFFFFF",
+  "surface": "#EAF5F8",
+  "ink": "#0C2833",
+  "muted": "#4B6670",
+  "line": "#D2E6EC",
+  "brand": "#0A7A93",
+  "brand2": "#075A6D",
+  "onBrand": "#FFFFFF",
+  "accent": "#FF7A59",
+  "onAccent": "#2B0E05",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#0C2833",
+  "overlay": "rgba(4,46,58,.6)",
+  "footBg": "#06303B",
+  "footInk": "#A3C4CC",
+  "footHead": "#FF9C82",
+  "logoBg": "#0A7A93",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "eyebrow": true,
+   "nav": "bar",
+   "hero": "overlay",
+   "stats": "strip",
+   "services": "list",
+   "why": "split",
+   "gallery": "strip",
+   "reviews": "featured",
+   "hours": "mapbg",
+   "cta": "band",
+   "footer": "simple",
+   "pagehead": "image",
+   "decor": "dots",
+   "btn": "shadow",
+   "order": "D"
+  },
+  "hero": "overlay"
+ },
+ "phoneIntl": "+61419944431"
+}

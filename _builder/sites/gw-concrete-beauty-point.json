@@ -1,0 +1,258 @@
+{
+ "slug": "gw-concrete-beauty-point",
+ "name": "GW Concrete Contractors",
+ "short": "GW Concrete",
+ "schemaType": "HomeAndConstructionBusiness",
+ "tag": "Concreting · Tamar Valley & Launceston TAS",
+ "ctaLabel": "Get a quote",
+ "formHead": "Concrete job",
+ "formButton": "Send to GW Concrete",
+ "formExtra": [
+  [
+   "Driveway, slab, path or other?",
+   "type"
+  ]
+ ],
+ "facebook": "https://facebook.com/gwconcretetas",
+ "reviewsHead": "Straight from customers",
+ "reviewsSub": "Excerpts from SureQuote reviews.",
+ "suburb": "Beauty Point",
+ "state": "TAS",
+ "postcode": "7270",
+ "phone": "0499 977 004",
+ "topline": "Driveways, slabs & paths · Tamar Valley & Launceston · 0499 977 004",
+ "addressLine": "Beauty Point TAS 7270 · Tamar Valley",
+ "street": "",
+ "area": "Beauty Point, the Tamar Valley and Launceston",
+ "areaShort": "Tamar Valley & Launceston",
+ "areaText": "GW Concrete Contractors is listed in Beauty Point and takes jobs around the Tamar Valley and Launceston. Call or text 0499 977 004.",
+ "mapQuery": "Beauty Point TAS 7270",
+ "seoTitle": "Concreter in Beauty Point, Tamar Valley & Launceston | GW Concrete Contractors",
+ "metaDesc": "GW Concrete Contractors: concrete driveways, exposed aggregate, shed slabs and paths in the Tamar Valley and Launceston. 5.0★ from 21 SureQuote reviews. Call 0499 977 004.",
+ "ownerOrUs": "Nathan and the team",
+ "badge": [
+  "5.0★ from 21 reviews",
+  "Tamar Valley TAS"
+ ],
+ "hero": {
+  "title": "Concrete done right.",
+  "titleHtml": "Concrete<br>done right.",
+  "lede": "Driveways, exposed aggregate, shed slabs and paths around the Tamar Valley and Launceston. Customers call it a smooth, hassle-free job from start to finish.",
+  "trust": [
+   "5.0★ from 21 reviews",
+   "Driveways & slabs",
+   "Exposed aggregate"
+  ]
+ },
+ "images": {
+  "hero": "1738193830098-2d92352a1856",
+  "heroAlt": "New concrete driveway",
+  "about": "1621272156568-7306716648df",
+  "about2": "1605117882932-f9e32b03fea9",
+  "aboutAlt": "Concreter at work",
+  "gallery": [
+   "1652829069807-95a2f6d1a601",
+   "1623358519330-00f61d89396b",
+   "1700689807667-82630348b301",
+   "1579724175242-0204ecac28cb",
+   "1565626424178-c699f6601afd",
+   "1621272156568-7306716648df"
+  ]
+ },
+ "servicesHead": "Concreting services",
+ "servicesSub": "Residential concrete around the Tamar.",
+ "services": [
+  {
+   "id": "driveways",
+   "title": "Concrete driveways",
+   "img": "1738193830098-2d92352a1856",
+   "short": "Built to last.",
+   "long": "New concrete driveways, planned with you and finished neatly.",
+   "points": [
+    "New driveways",
+    "Clear quotes",
+    "Neat finish"
+   ]
+  },
+  {
+   "id": "aggregate",
+   "title": "Exposed aggregate",
+   "img": "1652829069807-95a2f6d1a601",
+   "short": "A decorative finish.",
+   "long": "Exposed aggregate driveways and decorative finishes.",
+   "points": [
+    "Exposed aggregate driveways",
+    "Decorative finishes",
+    "Colour and texture"
+   ]
+  },
+  {
+   "id": "slabs",
+   "title": "Shed slabs",
+   "img": "1623358519330-00f61d89396b",
+   "short": "Solid bases.",
+   "long": "Concrete slabs for sheds.",
+   "points": [
+    "Shed slabs",
+    "Level base",
+    "Ready to build on"
+   ]
+  },
+  {
+   "id": "paths",
+   "title": "Paths",
+   "img": "1700689807667-82630348b301",
+   "short": "Around the home.",
+   "long": "Concrete paths around the house and garden.",
+   "points": [
+    "Paths",
+    "Around the home",
+    "Tidy edges"
+   ]
+  }
+ ],
+ "whyHead": "Why customers recommend GW",
+ "whyText": "GW Concrete Contractors has 5.0 stars from 21 SureQuote reviews. Customers mention reliability, great communication and quotes done when promised.",
+ "why": [
+  "5.0★ from 21 SureQuote reviews",
+  "Reliable",
+  "Great communication",
+  "On time for quotes"
+ ],
+ "galleryHead": "Driveways, slabs and paths",
+ "gallerySub": "The kind of finish we aim for.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Beauty Point, the Tamar Valley and Launceston. Call to check your area."
+  ],
+  [
+   "Do you do exposed aggregate?",
+   "Yes, exposed aggregate driveways and decorative finishes."
+  ],
+  [
+   "Can you pour a shed slab?",
+   "Yes, concrete slabs for sheds."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text 0499 977 004, or send the form."
+  ]
+ ],
+ "aboutHead": "About GW Concrete Contractors",
+ "aboutSub": "Concreting in the Tamar Valley, Tasmania.",
+ "aboutParas": [
+  "GW Concrete Contractors is a concreting business listed in Beauty Point, taking jobs around the Tamar Valley and Launceston: driveways, exposed aggregate, shed slabs and paths.",
+  "Customers name Nathan and Brendan, saying Nathan turns up to quote when he says he will, is easy to deal with and communicates well before, during and after the job.",
+  "The business has 5.0 stars from 21 SureQuote reviews. Call or text 0499 977 004."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Reliable",
+   "There when we say."
+  ],
+  [
+   "Clear",
+   "Talk before, during, after."
+  ],
+  [
+   "Professional",
+   "A job you'll recommend."
+  ]
+ ],
+ "contactHead": "Get a concrete quote",
+ "contactSub": "Tell us about the job and we'll get back to you. Or call 0499 977 004.",
+ "bandText": "Planning a driveway or slab?",
+ "footerBlurb": "Concrete driveways, slabs and paths around the Tamar Valley and Launceston.",
+ "hours": [
+  [
+   "Quotes",
+   "Call or text GW Concrete"
+  ],
+  [
+   "Phone",
+   "0499 977 004"
+  ]
+ ],
+ "rating": 5,
+ "reviewCount": 21,
+ "ratingSource": "SureQuote",
+ "reviews": [
+  {
+   "text": "Nathan was always reliable and communicated well with me before, during and after the job.",
+   "who": "John M",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Overall, it was a smooth and hassle-free experience from start to finish.",
+   "who": "Sanil G",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Great professional job by Nathan and his team.",
+   "who": "Justus H",
+   "src": "SureQuote"
+  },
+  {
+   "text": "We give Brendan and Nathan and the GW Concreting team a five star rating and have no hesitancy in recommending them.",
+   "who": "Brian D",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Always timely with great communication.",
+   "who": "Kate W",
+   "src": "SureQuote"
+  }
+ ],
+ "theme": {
+  "radius": "2px",
+  "btnRadius": "2px",
+  "h1max": "84px",
+  "logoRadius": 2,
+  "headTrack": "0.01em",
+  "headExtra": "text-transform:uppercase;",
+  "headWeight": "700",
+  "icon": "mixer",
+  "fontsQuery": "family=Oswald:wght@500;700&family=Barlow:wght@400;500;600",
+  "headFont": "'Oswald',Impact,sans-serif",
+  "bodyFont": "'Barlow',system-ui,sans-serif",
+  "bg": "#F3F2EF",
+  "surface": "#E4E2DD",
+  "ink": "#1C1C1A",
+  "muted": "#5C5B57",
+  "line": "#D2CFC8",
+  "brand": "#2E2E2C",
+  "brand2": "#1A1A19",
+  "onBrand": "#FFFFFF",
+  "accent": "#F26B1D",
+  "onAccent": "#FFFFFF",
+  "headerBg": "#1C1C1A",
+  "headerInk": "#F3F2EF",
+  "overlay": "rgba(20,20,18,.62)",
+  "footBg": "#151514",
+  "footInk": "#AAA8A2",
+  "footHead": "#F26B1D",
+  "logoBg": "#F26B1D",
+  "logoFg": "#1C1C1A",
+  "layout": {
+   "eyebrow": false,
+   "nav": "stripe",
+   "hero": "editorial",
+   "stats": "none",
+   "services": "alt",
+   "why": "dark",
+   "gallery": "grid",
+   "reviews": "cards",
+   "hours": "cards",
+   "cta": "band",
+   "footer": "grid",
+   "pagehead": "solid",
+   "decor": "grid",
+   "btn": "shadow",
+   "order": "F"
+  },
+  "hero": "editorial"
+ },
+ "phoneIntl": "+61499977004"
+}

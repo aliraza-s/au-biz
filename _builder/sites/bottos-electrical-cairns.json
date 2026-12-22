@@ -1,0 +1,281 @@
+{
+ "slug": "bottos-electrical-cairns",
+ "name": "Botto's Electrical",
+ "short": "Botto's",
+ "schemaType": "Electrician",
+ "tag": "Electrical, air-con & solar · Cairns QLD",
+ "ctaLabel": "Get a quote",
+ "formHead": "Electrical job",
+ "formButton": "Send to Botto's",
+ "formExtra": [
+  [
+   "What do you need done?",
+   "job"
+  ]
+ ],
+ "reviewsHead": "Cairns locals rate Botto's",
+ "reviewsSub": "Excerpts from SureQuote and Google reviews.",
+ "suburb": "Cairns",
+ "state": "QLD",
+ "postcode": "4870",
+ "phone": "0459 597 087",
+ "topline": "Electrical, air-con & solar across Cairns · 0459 597 087",
+ "addressLine": "Cairns QLD · Manunda to Gordonvale",
+ "street": "",
+ "area": "Cairns, from Smithfield and Trinity Beach down to Edmonton and Gordonvale",
+ "areaShort": "Cairns region",
+ "areaText": "Botto's Electrical works across Cairns, including Bentley Park, White Rock, Edmonton, Woree, Earlville, Mooroobool, Redlynch, Smithfield, Trinity Beach, Kewarra Beach and Gordonvale. Call or text 0459 597 087.",
+ "mapQuery": "Cairns QLD",
+ "seoTitle": "Electrician in Cairns QLD | Botto's Electrical",
+ "metaDesc": "Botto's Electrical: electrical work, air-con installs, EV chargers, lighting and security across Cairns. 5.0★ from 41 SureQuote reviews. Call 0459 597 087.",
+ "ownerOrUs": "Nick and the team",
+ "badge": [
+  "5.0★ from 41 reviews",
+  "Cairns region"
+ ],
+ "hero": {
+  "title": "Cairns power, sorted properly.",
+  "titleHtml": "Cairns power,<br>sorted properly.",
+  "lede": "Wiring, lighting, air-con, EV chargers and security for Cairns homes and businesses. Customers call Botto's efficient, honest and professional.",
+  "trust": [
+   "5.0★ on SureQuote",
+   "Air-con installs",
+   "EV chargers"
+  ]
+ },
+ "images": {
+  "hero": "1621905251189-08b45d6a269e",
+  "heroAlt": "Electrician installing wiring",
+  "about": "1555963966-b7ae5404b6ed",
+  "about2": "1682345262055-8f95f3c513ea",
+  "aboutAlt": "Electrician at work",
+  "gallery": [
+   "1761507320645-b11a00bfcc34",
+   "1783419752280-46a2073ef7dc",
+   "1635335874521-7987db781153",
+   "1544724569-5f546fd6f2b5",
+   "1682345262055-8f95f3c513ea",
+   "1660330589693-99889d60181e"
+  ]
+ },
+ "servicesHead": "What Botto's does",
+ "servicesSub": "Electrical work for homes, units and warehouses around Cairns.",
+ "services": [
+  {
+   "id": "electrical",
+   "title": "General electrical",
+   "img": "1660330589693-99889d60181e",
+   "short": "Fixtures, wiring and repairs.",
+   "long": "Installing and repairing electrical fixtures, wiring and fuse boxes, including new bathroom installs and extra wiring for warehouses.",
+   "points": [
+    "Fixture installs & repairs",
+    "Fuse boxes",
+    "Wiring & cabling"
+   ]
+  },
+  {
+   "id": "aircon",
+   "title": "Air conditioning",
+   "img": "1682345262055-8f95f3c513ea",
+   "short": "Homes and warehouses.",
+   "long": "Air conditioning and heating installs for homes and work spaces. One customer had Botto's fit the air-con in their warehouse.",
+   "points": [
+    "Split systems",
+    "Warehouses & homes",
+    "Heating"
+   ]
+  },
+  {
+   "id": "ev",
+   "title": "EV chargers",
+   "img": "1783419752280-46a2073ef7dc",
+   "short": "Charge at home.",
+   "long": "EV charger installation with great communication from start to finish, as one recent customer put it.",
+   "points": [
+    "Home EV chargers",
+    "Clean install",
+    "Clear advice"
+   ]
+  },
+  {
+   "id": "lighting",
+   "title": "Lighting",
+   "img": "1761507320645-b11a00bfcc34",
+   "short": "Indoor and outdoor.",
+   "long": "Lighting installs including motion sensor lighting.",
+   "points": [
+    "Indoor lighting",
+    "Motion sensor lights",
+    "Outdoor lighting"
+   ]
+  },
+  {
+   "id": "security",
+   "title": "Security & intercoms",
+   "img": "1635335874521-7987db781153",
+   "short": "Keep an eye on things.",
+   "long": "CCTV cameras, home alarm and security systems, video intercoms and access control.",
+   "points": [
+    "CCTV cameras",
+    "Alarm systems",
+    "Video intercom & access"
+   ]
+  },
+  {
+   "id": "safety",
+   "title": "Smoke alarms & solar",
+   "img": "1544724569-5f546fd6f2b5",
+   "short": "Safe and efficient.",
+   "long": "Smoke alarms, electrical inspections, solar panels and solar water heaters.",
+   "points": [
+    "Smoke alarms",
+    "Electrical inspections",
+    "Solar & solar hot water"
+   ]
+  }
+ ],
+ "whyHead": "Why Cairns calls Botto's",
+ "whyText": "Botto's Electrical has 5.0 stars from 41 SureQuote reviews and 5.0 from 49 Google reviews. Customers keep mentioning efficient work, honest advice and great communication.",
+ "why": [
+  "5.0★ from 41 SureQuote reviews",
+  "Efficient and honest",
+  "Great communication",
+  "Repeat customers"
+ ],
+ "galleryHead": "Clean, neat installs",
+ "gallerySub": "The kind of work we do around Cairns.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Across Cairns, from Smithfield and Trinity Beach down to Edmonton and Gordonvale. Call to check your suburb."
+  ],
+  [
+   "Do you install air-con?",
+   "Yes, air conditioning installs for homes and warehouses."
+  ],
+  [
+   "Can you put in an EV charger?",
+   "Yes. Call or text to talk about your setup."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text 0459 597 087, or send the form."
+  ]
+ ],
+ "aboutHead": "About Botto's Electrical",
+ "aboutSub": "A Cairns electrical team customers come back to.",
+ "aboutParas": [
+  "Botto's Electrical offers a wide range of electrical services to customers around Cairns, from fixtures and fuse boxes to air-con, solar, security systems and EV chargers.",
+  "Customers name Nick, Ethan and the team as efficient, honest and easy to deal with. One says nothing is too much trouble for Nick, and another says it was the third time they had used Botto's.",
+  "The business has 5.0 stars from 41 SureQuote reviews. Call or text 0459 597 087."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Efficient",
+   "In, done, tidied up."
+  ],
+  [
+   "Honest",
+   "Straight advice on what you need."
+  ],
+  [
+   "Communicative",
+   "You know what's happening."
+  ]
+ ],
+ "contactHead": "Get a quote from Botto's",
+ "contactSub": "Tell us about the job and we'll get back to you. Or call 0459 597 087.",
+ "bandText": "Need a sparky in Cairns?",
+ "footerBlurb": "Electrical, air-con, solar and security across the Cairns region.",
+ "hours": [
+  [
+   "Quotes",
+   "Call or text Botto's"
+  ],
+  [
+   "Phone",
+   "0459 597 087"
+  ]
+ ],
+ "rating": 5,
+ "reviewCount": 41,
+ "ratingSource": "SureQuote",
+ "reviews": [
+  {
+   "text": "Nick and Ethan were efficient, honest and they provided great customer service.",
+   "who": "Isiah Q",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Nick did a very professional installation in our unit's new bathroom.",
+   "who": "Caroline F",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Nothing is too much trouble for Nick, I highly recommend his service if you need a professional, efficient electrician.",
+   "who": "Jan H",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Great communication and efficiency on install of EV charger.",
+   "who": "Cindy M",
+   "src": "SureQuote"
+  },
+  {
+   "text": "This is the third time I have used this service . And as usual very high standard of work.",
+   "who": "Darren C",
+   "src": "Google"
+  }
+ ],
+ "theme": {
+  "radius": "6px",
+  "btnRadius": "6px",
+  "h1max": "74px",
+  "logoRadius": 8,
+  "headTrack": "-0.03em",
+  "headExtra": "",
+  "headWeight": "800",
+  "icon": "snowbolt",
+  "fontsQuery": "family=Bricolage+Grotesque:wght@600;800&family=Inter:wght@400;500;600",
+  "headFont": "'Bricolage Grotesque',system-ui,sans-serif",
+  "bodyFont": "'Inter',system-ui,sans-serif",
+  "bg": "#F6F7FB",
+  "surface": "#E8ECF6",
+  "ink": "#0B1530",
+  "muted": "#4A5674",
+  "line": "#D3DAEA",
+  "brand": "#13235B",
+  "brand2": "#0A1640",
+  "onBrand": "#FFFFFF",
+  "accent": "#FFD23F",
+  "onAccent": "#1A1400",
+  "headerBg": "#0B1530",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(8,16,44,.66)",
+  "footBg": "#070F2A",
+  "footInk": "#A9B4D3",
+  "footHead": "#FFD23F",
+  "logoBg": "#FFD23F",
+  "logoFg": "#0B1530",
+  "layout": {
+   "eyebrow": true,
+   "nav": "pill",
+   "hero": "diagonal",
+   "stats": "ticker",
+   "services": "bento",
+   "why": "band",
+   "gallery": "tilt",
+   "reviews": "slider",
+   "hours": "cards",
+   "cta": "dark",
+   "footer": "grid",
+   "pagehead": "solid",
+   "decor": "lines",
+   "btn": "arrow",
+   "order": "B"
+  },
+  "hero": "diagonal"
+ },
+ "phoneIntl": "+61459597087"
+}
