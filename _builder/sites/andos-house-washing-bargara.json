@@ -1,0 +1,262 @@
+{
+ "slug": "andos-house-washing-bargara",
+ "name": "Ando's House Washing",
+ "short": "Ando's",
+ "schemaType": "HomeAndConstructionBusiness",
+ "tag": "House washing · Bargara QLD",
+ "ctaLabel": "Get a quote",
+ "formHead": "What needs a wash?",
+ "formButton": "Send to Ando's",
+ "formExtra": [
+  [
+   "House, roof, driveway or other?",
+   "surface"
+  ]
+ ],
+ "facebook": "https://www.facebook.com/AndosHouseWashing/",
+ "reviewsHead": "Happy customers",
+ "reviewsSub": "From Yellow Pages and Localsearch reviews.",
+ "suburb": "Bargara",
+ "state": "QLD",
+ "postcode": "4670",
+ "phone": "0428 048 759",
+ "topline": "House washing in Bargara & Bundaberg · 18 years trading · 0428 048 759",
+ "addressLine": "Bargara QLD 4670",
+ "street": "",
+ "area": "Bargara and the Bundaberg region",
+ "areaShort": "Bargara",
+ "areaText": "Ando's House Washing is based in Bargara near Bundaberg. Call 0428 048 759 to check your area.",
+ "mapQuery": "Bargara QLD 4670",
+ "seoTitle": "House Washing in Bargara & Bundaberg | Ando's House Washing",
+ "metaDesc": "Ando's House Washing: house washing, roof, gutter, window, solar panel and driveway cleaning in Bargara and Bundaberg. 18 years trading. Call 0428 048 759.",
+ "ownerOrUs": "the Ando's team",
+ "badge": [
+  "18 years trading",
+  "Bargara QLD"
+ ],
+ "hero": {
+  "title": "Bring your house back to clean.",
+  "titleHtml": "Bring your house<br><em>back to clean.</em>",
+  "lede": "House washing, roof and gutter cleaning, windows, solar panels, driveways and pressure cleaning in Bargara and around Bundaberg. Trading for 18 years with the proper equipment for a real good job.",
+  "trust": [
+   "18 years trading",
+   "Homes & shops",
+   "Proper equipment"
+  ]
+ },
+ "images": {
+  "hero": "1677956787377-a0f32c0974af",
+  "heroAlt": "Man using a pressure washer",
+  "about": "1581883579507-019c44b711cb",
+  "about2": "1610891170442-79392fc76493",
+  "aboutAlt": "Pressure cleaning a surface",
+  "gallery": [
+   "1718152521364-b9655b8a7926",
+   "1611288875785-f62fb9b044a7",
+   "1718152470408-cfeebeb6b9fc",
+   "1763026227930-ec2c91d4e7f2",
+   "1652829069807-95a2f6d1a601",
+   "1734475318787-b2b737296469"
+  ]
+ },
+ "servicesHead": "Washing & cleaning",
+ "servicesSub": "Exterior cleaning around Bargara and Bundaberg.",
+ "services": [
+  {
+   "id": "house",
+   "title": "House washing",
+   "img": "1677956787377-a0f32c0974af",
+   "short": "Full exterior clean.",
+   "long": "Full exterior house washing, including wall and brick cleaning.",
+   "points": [
+    "House washing",
+    "Wall cleaning",
+    "Brick cleaning"
+   ]
+  },
+  {
+   "id": "roof",
+   "title": "Roofs & gutters",
+   "img": "1611288875785-f62fb9b044a7",
+   "short": "From the top down.",
+   "long": "Roof cleaning and gutter cleaning.",
+   "points": [
+    "Roof cleaning",
+    "Gutter cleaning",
+    "Free quotes"
+   ]
+  },
+  {
+   "id": "glass",
+   "title": "Windows & solar panels",
+   "img": "1718152470408-cfeebeb6b9fc",
+   "short": "Clear glass, better output.",
+   "long": "Window and glass cleaning, plus solar panel cleaning.",
+   "points": [
+    "Window cleaning",
+    "Glass cleaning",
+    "Solar panels"
+   ]
+  },
+  {
+   "id": "pressure",
+   "title": "Driveways & patios",
+   "img": "1718152521364-b9655b8a7926",
+   "short": "Pressure cleaned.",
+   "long": "Pressure cleaning for driveways, patios and car parks.",
+   "points": [
+    "Driveways",
+    "Patios",
+    "Car parks"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Shops & buildings",
+   "img": "1763026227930-ec2c91d4e7f2",
+   "short": "Commercial cleans.",
+   "long": "Shop cleaning and building cleaning for businesses.",
+   "points": [
+    "Shop cleaning",
+    "Building cleaning",
+    "Cash, EFT, card"
+   ]
+  }
+ ],
+ "whyHead": "Why Bargara calls Ando's",
+ "whyText": "Ando's House Washing has been trading for 18 years. Customers mention the proper equipment for a real good job, skill and attention to detail, and great value.",
+ "why": [
+  "18 years trading",
+  "Proper equipment",
+  "Attention to detail",
+  "Great value"
+ ],
+ "galleryHead": "Clean again",
+ "gallerySub": "Walls, roofs, paths and glass.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Bargara and around Bundaberg. Call to check your street."
+  ],
+  [
+   "What do you clean?",
+   "Houses, roofs, gutters, windows, solar panels, driveways, patios, shops and buildings."
+  ],
+  [
+   "How can I pay?",
+   "Cash, EFT, EFTPOS, Mastercard and Visa."
+  ],
+  [
+   "How do I book?",
+   "Call 0428 048 759 or send the form."
+  ]
+ ],
+ "aboutHead": "About Ando's House Washing",
+ "aboutSub": "Exterior cleaning from Bargara.",
+ "aboutParas": [
+  "Ando's House Washing is a Bargara business that has been trading for 18 years.",
+  "It handles house washing, roof, gutter, window, glass and solar panel cleaning, plus pressure cleaning for driveways, patios, walls, bricks, shops and buildings.",
+  "Customers praise the proper equipment, skill and attention to detail. Call 0428 048 759."
+ ],
+ "valuesHead": "How we wash",
+ "values": [
+  [
+   "Equipment",
+   "The right gear for the job."
+  ],
+  [
+   "Detail",
+   "Skill and attention to detail."
+  ],
+  [
+   "Value",
+   "Worth every dollar."
+  ]
+ ],
+ "contactHead": "Get a washing quote",
+ "contactSub": "Tell us what needs cleaning. Or call 0428 048 759.",
+ "bandText": "Ready for a cleaner home?",
+ "footerBlurb": "House washing and pressure cleaning in Bargara, QLD.",
+ "hours": [
+  [
+   "Quotes",
+   "Call 0428 048 759"
+  ],
+  [
+   "Payment",
+   "Cash, EFT, card"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Fantastic!!! We got a full exterior house cleaning today.",
+   "who": "Kathy G.",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Great value and worth every dollar!",
+   "who": "Kathy Gordon",
+   "src": "Localsearch"
+  },
+  {
+   "text": "has the proper equipment for a real good job and the skill and attention to detail",
+   "who": "John S.",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "a great bloke",
+   "who": "Peter Heath",
+   "src": "Localsearch"
+  }
+ ],
+ "theme": {
+  "radius": "28px",
+  "btnRadius": "999px",
+  "h1max": "76px",
+  "logoRadius": 999,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "800",
+  "onBrand": "#FFFFFF",
+  "icon": "spraygun",
+  "fontsQuery": "family=Baloo+2:wght@600;800&family=Karla:wght@400;500;700",
+  "headFont": "'Baloo 2',system-ui,sans-serif",
+  "bodyFont": "'Karla',system-ui,sans-serif",
+  "bg": "#F2FBFB",
+  "surface": "#D9F2F1",
+  "ink": "#0D2B2E",
+  "muted": "#466467",
+  "line": "#C6E6E4",
+  "brand": "#0B9AA0",
+  "brand2": "#087479",
+  "accent": "#FFCB47",
+  "onAccent": "#2B1E00",
+  "headerBg": "#0B9AA0",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(5,60,64,.55)",
+  "footBg": "#08292B",
+  "footInk": "#A3C8C9",
+  "footHead": "#FFCB47",
+  "logoBg": "#FFCB47",
+  "logoFg": "#0D2B2E",
+  "layout": {
+   "nav": "stripe",
+   "hero": "center",
+   "stats": "pills",
+   "services": "side",
+   "why": "band",
+   "gallery": "strip",
+   "reviews": "cards",
+   "hours": "cards",
+   "cta": "band",
+   "footer": "bold",
+   "pagehead": "solid",
+   "decor": "dots",
+   "btn": "arrow",
+   "order": "B",
+   "eyebrow": false
+  },
+  "hero": "center"
+ },
+ "phoneIntl": "+61428048759"
+}

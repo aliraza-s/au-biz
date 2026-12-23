@@ -1,0 +1,231 @@
+{
+ "slug": "saunders-electrics-woombye",
+ "name": "Saunders Electrics",
+ "short": "Saunders",
+ "schemaType": "Electrician",
+ "tag": "Electrician · Woombye QLD",
+ "ctaLabel": "Get a quote",
+ "formHead": "Your electrical job",
+ "formButton": "Send to Shane",
+ "formExtra": [
+  [
+   "What needs doing?",
+   "jobtype"
+  ]
+ ],
+ "reviewsHead": "What locals say",
+ "reviewsSub": "From Google reviews.",
+ "suburb": "Woombye",
+ "state": "QLD",
+ "postcode": "4559",
+ "phone": "0428 743 728",
+ "topline": "Electrician in Woombye · Mon–Sat 8am–5pm · 0428 743 728",
+ "addressLine": "Woombye QLD 4559",
+ "street": "",
+ "area": "Woombye and the Sunshine Coast hinterland",
+ "areaShort": "Woombye",
+ "areaText": "Saunders Electrics is an electrician based in Woombye on the Sunshine Coast. Call 0428 743 728 to check if we cover your area.",
+ "mapQuery": "Woombye QLD 4559",
+ "seoTitle": "Electrician in Woombye, Sunshine Coast | Saunders Electrics",
+ "metaDesc": "Saunders Electrics: responsive, professional electrician in Woombye on the Sunshine Coast. 5.0★ from 29 Google reviews. Open Mon–Sat 8am–5pm. Call 0428 743 728.",
+ "ownerOrUs": "Shane and the team",
+ "badge": [
+  "5.0★ from 29 reviews",
+  "Woombye QLD"
+ ],
+ "hero": {
+  "title": "Quality electrical work in Woombye.",
+  "titleHtml": "Quality electrical<br>work in <em>Woombye.</em>",
+  "lede": "A local Woombye electrician with 5.0 stars from 29 Google reviews. Customers call Shane responsive, solutions focused and professional — great work at a great price.",
+  "trust": [
+   "5.0★ on Google",
+   "Mon–Sat 8am–5pm",
+   "Upfront and honest"
+  ]
+ },
+ "images": {
+  "hero": "1758101755915-462eddc23f57",
+  "heroAlt": "Electrician testing a switchboard",
+  "about": "1787672357491-d43acdf974cb",
+  "about2": "1645651964715-d200ce0939cc",
+  "aboutAlt": "Tradesman in work uniform",
+  "gallery": [
+   "1635335874521-7987db781153",
+   "1761507320645-b11a00bfcc34",
+   "1780034766312-73825064806c",
+   "1783419752280-46a2073ef7dc",
+   "1576446468729-7674e99608f5",
+   "1783419482520-2f8b80a40369"
+  ]
+ },
+ "servicesHead": "How we help",
+ "servicesSub": "Electrical work around Woombye.",
+ "services": [
+  {
+   "id": "electrical",
+   "title": "Electrical work",
+   "img": "1780034766312-73825064806c",
+   "short": "Done properly.",
+   "long": "Electrical work for homes around Woombye from a responsive, solutions-focused electrician.",
+   "points": [
+    "Responsive",
+    "Solutions focused",
+    "Professional"
+   ]
+  },
+  {
+   "id": "assess",
+   "title": "Honest assessments",
+   "img": "1758101755915-462eddc23f57",
+   "short": "Upfront advice.",
+   "long": "Customers say Saunders Electrics is upfront and honest in assessing the work before it starts.",
+   "points": [
+    "Upfront",
+    "Honest",
+    "Clear advice"
+   ]
+  },
+  {
+   "id": "quotes",
+   "title": "Fair quotes",
+   "img": "1635335874521-7987db781153",
+   "short": "Great work, great price.",
+   "long": "Call to talk through your job and get a quote. One customer summed it up: great work at a great price.",
+   "points": [
+    "Call to quote",
+    "Great value",
+    "Mon–Sat"
+   ]
+  }
+ ],
+ "whyHead": "Why Woombye calls Saunders",
+ "whyText": "Saunders Electrics has 5.0 stars from 29 Google reviews. Customers describe a quality electrician who is responsive, solutions focused, professional and honest.",
+ "why": [
+  "5.0★ from 29 Google reviews",
+  "Responsive",
+  "Upfront & honest",
+  "Open Mon–Sat"
+ ],
+ "galleryHead": "On the job",
+ "gallerySub": "Switchboards, wiring and fit-offs.",
+ "faq": [
+  [
+   "Where are you based?",
+   "Woombye, on the Sunshine Coast, QLD 4559."
+  ],
+  [
+   "When are you open?",
+   "Monday to Saturday, 8am to 5pm. Closed Sunday."
+  ],
+  [
+   "How do I get a quote?",
+   "Call 0428 743 728 or send the form with a few details."
+  ]
+ ],
+ "aboutHead": "About Saunders Electrics",
+ "aboutSub": "A local electrician in Woombye.",
+ "aboutParas": [
+  "Saunders Electrics is an electrician based in Woombye on the Sunshine Coast.",
+  "Customers name Shane, describing him as a quality electrician who is responsive, solutions focused and professional.",
+  "Rated 5.0 from 29 Google reviews. Open Monday to Saturday, 8am to 5pm."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Responsive",
+   "We get back to you."
+  ],
+  [
+   "Honest",
+   "Upfront assessments."
+  ],
+  [
+   "Quality",
+   "Work done right."
+  ]
+ ],
+ "contactHead": "Get a quote from Saunders",
+ "contactSub": "Tell us about the job. Or call 0428 743 728, Mon–Sat 8am–5pm.",
+ "bandText": "Need an electrician in Woombye?",
+ "footerBlurb": "Local electrician in Woombye, Sunshine Coast QLD.",
+ "hours": [
+  [
+   "Monday – Saturday",
+   "8:00am – 5:00pm"
+  ],
+  [
+   "Sunday",
+   "Closed"
+  ]
+ ],
+ "rating": 5,
+ "reviewCount": 29,
+ "ratingSource": "Google",
+ "reviews": [
+  {
+   "text": "Shane's an absolute legend! Great work at a great price.",
+   "who": "Ben Dale",
+   "src": "Google"
+  },
+  {
+   "text": "Shane is a quality electrician - responsive, solutions focused and professional.",
+   "who": "Athan Stone",
+   "src": "Google"
+  },
+  {
+   "text": "Matt was extremely professional and upfront and honest in his assessment of the works",
+   "who": "Stephen Morrissey",
+   "src": "Google"
+  }
+ ],
+ "theme": {
+  "radius": "14px",
+  "btnRadius": "10px",
+  "h1max": "76px",
+  "logoRadius": 10,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "icon": "gpo",
+  "fontsQuery": "family=Kanit:wght@500;700&family=Nunito+Sans:wght@400;600;700",
+  "headFont": "'Kanit',system-ui,sans-serif",
+  "bodyFont": "'Nunito Sans',system-ui,sans-serif",
+  "bg": "#F4F5F7",
+  "surface": "#E3E6EC",
+  "ink": "#16181D",
+  "muted": "#545A66",
+  "line": "#D4D8E0",
+  "brand": "#2B2F38",
+  "brand2": "#1A1D23",
+  "accent": "#00B4D8",
+  "onAccent": "#02232B",
+  "headerBg": "#16181D",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(16,18,24,.6)",
+  "footBg": "#101216",
+  "footInk": "#A3A9B5",
+  "footHead": "#00B4D8",
+  "logoBg": "#00B4D8",
+  "logoFg": "#16181D",
+  "layout": {
+   "nav": "split",
+   "hero": "mosaic",
+   "stats": "strip",
+   "services": "cards",
+   "why": "splitR",
+   "gallery": "tilt",
+   "reviews": "featured",
+   "hours": "grid",
+   "cta": "dark",
+   "footer": "grid",
+   "pagehead": "image",
+   "decor": "grid",
+   "btn": "shadow",
+   "order": "E",
+   "eyebrow": true
+  },
+  "hero": "mosaic"
+ },
+ "phoneIntl": "+61428743728"
+}

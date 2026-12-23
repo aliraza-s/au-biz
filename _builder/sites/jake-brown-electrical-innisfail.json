@@ -1,0 +1,269 @@
+{
+ "slug": "jake-brown-electrical-innisfail",
+ "name": "Jake Brown Electrical",
+ "short": "Jake Brown",
+ "schemaType": "Electrician",
+ "tag": "Electrician · Innisfail QLD",
+ "ctaLabel": "Book Jake",
+ "formHead": "Your electrical job",
+ "formButton": "Send to Jake",
+ "formExtra": [
+  [
+   "Home, farm or business?",
+   "property"
+  ]
+ ],
+ "reviewsHead": "Straight from customers",
+ "reviewsSub": "Excerpts from SureQuote and Localsearch reviews.",
+ "suburb": "Innisfail",
+ "state": "QLD",
+ "postcode": "4860",
+ "phone": "0409 469 159",
+ "topline": "Electrician in Innisfail & the Cassowary Coast · Ring Jake on 0409 469 159",
+ "addressLine": "Innisfail QLD 4860",
+ "street": "",
+ "area": "Innisfail and surrounding areas, including remote areas",
+ "areaShort": "Innisfail",
+ "areaText": "Jake Brown Electrical is based in Innisfail and services the surrounding areas, including remote and agricultural properties. Ring Jake directly on 0409 469 159.",
+ "mapQuery": "Innisfail QLD 4860",
+ "seoTitle": "Electrician in Innisfail QLD | Jake Brown Electrical",
+ "metaDesc": "Jake Brown Electrical: domestic, commercial, industrial and agricultural electrical work, air conditioning installs and switchboard upgrades in Innisfail. 5.0★ from 27 Localsearch reviews. Call 0409 469 159.",
+ "ownerOrUs": "Jake and the team",
+ "badge": [
+  "5.0★ from 27 reviews",
+  "ECL 81254"
+ ],
+ "hero": {
+  "title": "Your local sparky in Innisfail.",
+  "titleHtml": "Your local sparky<br>in <em>Innisfail.</em>",
+  "lede": "Domestic, commercial, industrial and agricultural electrical work, air conditioning installs and switchboard upgrades. Ring Jake directly — customers call it neat, tidy, quick and competitively priced.",
+  "trust": [
+   "Licensed ECL 81254",
+   "ARCtick L137163",
+   "Remote areas"
+  ]
+ },
+ "images": {
+  "hero": "1621905251189-08b45d6a269e",
+  "heroAlt": "Electrician installing wiring",
+  "about": "1758101755915-462eddc23f57",
+  "about2": "1544724569-5f546fd6f2b5",
+  "aboutAlt": "Electrician testing a switchboard",
+  "gallery": [
+   "1660330589693-99889d60181e",
+   "1635335874521-7987db781153",
+   "1682345262055-8f95f3c513ea",
+   "1780034766312-73825064806c",
+   "1646640381839-02748ae8ddf0",
+   "1555963966-b7ae5404b6ed"
+  ]
+ },
+ "servicesHead": "Electrical services",
+ "servicesSub": "Homes, farms and businesses around Innisfail.",
+ "services": [
+  {
+   "id": "domestic",
+   "title": "Domestic electrical",
+   "img": "1660330589693-99889d60181e",
+   "short": "Lights, fans, power.",
+   "long": "Domestic electrical work including lighting, ceiling fan and smoke alarm installations, plus power point and switch changes.",
+   "points": [
+    "Lighting installations",
+    "Ceiling fans",
+    "Smoke alarms"
+   ]
+  },
+  {
+   "id": "aircon",
+   "title": "Air conditioning installs",
+   "img": "1682345262055-8f95f3c513ea",
+   "short": "Cool, done properly.",
+   "long": "Air conditioning installations, including urgent replacements. Holds ARCtick licence L137163.",
+   "points": [
+    "Air conditioning installs",
+    "ARCtick L137163",
+    "Urgent replacements"
+   ]
+  },
+  {
+   "id": "switchboards",
+   "title": "Switchboard upgrades",
+   "img": "1758101755915-462eddc23f57",
+   "short": "Safer, modern boards.",
+   "long": "Switchboard upgrades plus inspection and testing services.",
+   "points": [
+    "Switchboard upgrades",
+    "Inspection & testing",
+    "Electrical maintenance"
+   ]
+  },
+  {
+   "id": "appliances",
+   "title": "Ovens, cooktops & hot water",
+   "img": "1635335874521-7987db781153",
+   "short": "Installs and repairs.",
+   "long": "Oven and cooktop installations and repairs, and hot water system installations.",
+   "points": [
+    "Oven installs & repairs",
+    "Cooktops",
+    "Hot water systems"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Commercial, industrial & agricultural",
+   "img": "1555963966-b7ae5404b6ed",
+   "short": "Beyond the house.",
+   "long": "Commercial, industrial and agricultural electrical work, including remote areas.",
+   "points": [
+    "Commercial",
+    "Industrial",
+    "Agricultural & remote"
+   ]
+  }
+ ],
+ "whyHead": "Why Innisfail rings Jake",
+ "whyText": "Jake Brown Electrical has 5.0 stars from 27 Localsearch reviews. Customers mention neat, tidy work done quickly, competitive prices and help at short notice.",
+ "why": [
+  "5.0★ from 27 Localsearch reviews",
+  "Ring Jake directly",
+  "Licensed ECL 81254",
+  "Remote & agricultural work"
+ ],
+ "galleryHead": "On the tools",
+ "gallerySub": "The kind of work we do every week.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Innisfail and surrounding areas, including remote areas."
+  ],
+  [
+   "Do you install air conditioners?",
+   "Yes. Air conditioning installations, with ARCtick licence L137163."
+  ],
+  [
+   "Are you licensed?",
+   "Yes, electrical contractor licence ECL 81254."
+  ],
+  [
+   "How do I book?",
+   "Ring Jake directly on 0409 469 159, or send the form."
+  ]
+ ],
+ "aboutHead": "About Jake Brown Electrical",
+ "aboutSub": "Local electrical work from Innisfail.",
+ "aboutParas": [
+  "Jake Brown Electrical is an Innisfail electrician doing domestic, commercial, industrial and agricultural work, including remote areas.",
+  "Jobs include air conditioning installs, switchboard upgrades, lighting, ceiling fans, smoke alarms, ovens, cooktops and hot water systems.",
+  "Licensed under ECL 81254 and ARCtick L137163. Jake asks customers to ring him directly on 0409 469 159."
+ ],
+ "valuesHead": "How Jake works",
+ "values": [
+  [
+   "Prompt",
+   "Quick, even at short notice."
+  ],
+  [
+   "Tidy",
+   "Neat work, clean site."
+  ],
+  [
+   "Fair",
+   "Competitive rates."
+  ]
+ ],
+ "contactHead": "Ring Jake or send a job",
+ "contactSub": "Tell us what needs doing and where. Or ring Jake directly on 0409 469 159.",
+ "bandText": "Need a sparky in Innisfail?",
+ "footerBlurb": "Licensed electrician in Innisfail, QLD. ECL 81254.",
+ "hours": [
+  [
+   "Bookings",
+   "Ring Jake directly"
+  ],
+  [
+   "Phone",
+   "0409 469 159"
+  ]
+ ],
+ "rating": 5,
+ "reviewCount": 27,
+ "ratingSource": "Localsearch",
+ "reviews": [
+  {
+   "text": "Top notch work, neat and tidy and done very quickly. Can't praise him enough!",
+   "who": "Manda M",
+   "src": "SureQuote"
+  },
+  {
+   "text": "The work he completed was very professional and at a very competitive rate.",
+   "who": "Ryland S",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Jake installed our new oven and moved light and fan switch, awesome job will definitely be using him again",
+   "who": "Steven M",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Fixed the hot water system at short notice, very competitive price and great service. Thanks",
+   "who": "Glenn B",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Great friendly, fast, affordable and clean service. Will definitely use again.",
+   "who": "Roslyn Rhoden",
+   "src": "Localsearch"
+  }
+ ],
+ "theme": {
+  "radius": "6px",
+  "btnRadius": "6px",
+  "h1max": "76px",
+  "logoRadius": 6,
+  "headTrack": "0.01em",
+  "headExtra": "",
+  "headWeight": "400",
+  "onBrand": "#FFFFFF",
+  "icon": "bolt",
+  "fontsQuery": "family=Anton&family=Work+Sans:wght@400;500;700",
+  "headFont": "'Anton',Impact,sans-serif",
+  "bodyFont": "'Work Sans',system-ui,sans-serif",
+  "bg": "#F6F8F3",
+  "surface": "#E3EBDD",
+  "ink": "#14201A",
+  "muted": "#4E5E55",
+  "line": "#D3DECC",
+  "brand": "#1F6B45",
+  "brand2": "#154D31",
+  "accent": "#FFD23F",
+  "onAccent": "#1E1A05",
+  "headerBg": "#14201A",
+  "headerInk": "#F6F8F3",
+  "overlay": "rgba(12,36,24,.6)",
+  "footBg": "#0E1913",
+  "footInk": "#A6BDB0",
+  "footHead": "#FFD23F",
+  "logoBg": "#FFD23F",
+  "logoFg": "#14201A",
+  "layout": {
+   "nav": "center",
+   "hero": "split",
+   "stats": "strip",
+   "services": "list",
+   "why": "stackimg",
+   "gallery": "strip",
+   "reviews": "light",
+   "hours": "grid",
+   "cta": "band",
+   "footer": "grid",
+   "pagehead": "solid",
+   "decor": "dots",
+   "btn": "flat",
+   "order": "A",
+   "eyebrow": false
+  },
+  "hero": "split"
+ },
+ "phoneIntl": "+61409469159"
+}
