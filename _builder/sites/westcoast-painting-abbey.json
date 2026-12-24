@@ -1,0 +1,269 @@
+{
+ "slug": "westcoast-painting-abbey",
+ "name": "Westcoast Painting Contractors",
+ "short": "Westcoast",
+ "schemaType": "HousePainter",
+ "tag": "Painter · Busselton WA",
+ "ctaLabel": "Get a painting quote",
+ "formHead": "Tell Glen about the job",
+ "formButton": "Send to Westcoast",
+ "formExtra": [
+  [
+   "Interior, exterior or roof?",
+   "surface"
+  ]
+ ],
+ "reviewsHead": "What Busselton says",
+ "reviewsSub": "Excerpts from SureQuote reviews.",
+ "suburb": "Abbey",
+ "state": "WA",
+ "postcode": "6280",
+ "phone": "0457 071 985",
+ "topline": "Painting contractors in Abbey & Busselton · 5.0★ from 32 reviews · 0457 071 985",
+ "addressLine": "Abbey WA 6280",
+ "street": "",
+ "area": "Abbey, Vasse, Busselton and surrounds",
+ "areaShort": "Busselton",
+ "areaText": "Westcoast Painting Contractors is based in Abbey and works across Vasse, Busselton and surrounds. Call 0457 071 985 to check your area.",
+ "mapQuery": "Abbey WA 6280",
+ "seoTitle": "Painters in Busselton & Abbey | Westcoast Painting Contractors",
+ "metaDesc": "Westcoast Painting Contractors: interior, exterior and roof painting for homes and commercial properties in Abbey, Vasse and Busselton. 5.0★ from 32 reviews. Call 0457 071 985.",
+ "ownerOrUs": "Glen and the team",
+ "badge": [
+  "5.0★ from 32 reviews",
+  "Homes & commercial"
+ ],
+ "hero": {
+  "title": "A fresh coat for the South West coast.",
+  "titleHtml": "A fresh coat for<br><em>the South West coast.</em>",
+  "lede": "Interior and exterior painting for homes and commercial properties around Abbey, Vasse and Busselton, from weatherboards and render to full roof restorations. Customers say the team are prompt, professional and very attentive.",
+  "trust": [
+   "5.0★ from 32 reviews",
+   "Homes & commercial",
+   "Roofs, walls & gutters"
+  ]
+ },
+ "images": {
+  "hero": "1562259949-e8e7689d7828",
+  "heroAlt": "Painter rolling a fresh coat on a wall",
+  "about": "1652829069862-87874e119527",
+  "about2": "1574359411659-15573a27fd0c",
+  "aboutAlt": "Painting work in progress",
+  "gallery": [
+   "1525909002-1b05e0c869d8",
+   "1564078516393-cf04bd966897",
+   "1599619585752-c3edb42a414c",
+   "1580587771525-78b9dba3b914",
+   "1595844730289-b248c919d6f9",
+   "1567361808960-dec9cb578182"
+  ]
+ },
+ "servicesHead": "Painting services",
+ "servicesSub": "Residential and commercial painting around Busselton.",
+ "services": [
+  {
+   "id": "exterior",
+   "title": "Exterior repaints",
+   "img": "1580587771525-78b9dba3b914",
+   "short": "Weatherboards, render and trims.",
+   "long": "Full exterior repaints for single and two-storey homes, including weatherboards, render and roofs.",
+   "points": [
+    "Weatherboards",
+    "Render",
+    "Two-storey homes"
+   ]
+  },
+  {
+   "id": "interior",
+   "title": "Interior painting",
+   "img": "1562259949-e8e7689d7828",
+   "short": "Rooms that feel new.",
+   "long": "Interior painting for homes and commercial properties, with a tidy, careful finish.",
+   "points": [
+    "Walls & ceilings",
+    "Homes",
+    "Commercial spaces"
+   ]
+  },
+  {
+   "id": "roof",
+   "title": "Roof restoration & painting",
+   "img": "1599619585752-c3edb42a414c",
+   "short": "Tile and metal roofs.",
+   "long": "Roof repainting and tile roof restoration, including replacing roof screws and treating lichen before painting.",
+   "points": [
+    "Tile roof restoration",
+    "Lichen treatment",
+    "Roof screws replaced"
+   ]
+  },
+  {
+   "id": "gutters",
+   "title": "Gutters & pavers",
+   "img": "1525909002-1b05e0c869d8",
+   "short": "The finishing touches.",
+   "long": "Sanding and recoating gutters, plus cleaning and sealing pavers.",
+   "points": [
+    "Gutter recoating",
+    "Paver cleaning",
+    "Paver sealing"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Commercial repaints",
+   "img": "1564078516393-cf04bd966897",
+   "short": "Planned and on time.",
+   "long": "Commercial repaints run by a well-planned crew that turns up on time.",
+   "points": [
+    "Well planned",
+    "On time",
+    "Local crew"
+   ]
+  }
+ ],
+ "whyHead": "Why Busselton picks Westcoast",
+ "whyText": "Westcoast Painting Contractors has 5.0 stars from 32 SureQuote reviews. Customers mention prompt, professional work, attention to what they wanted, superior workmanship on tile roofs and a crew that plans the job well.",
+ "why": [
+  "5.0★ from 32 reviews",
+  "Prompt & professional",
+  "Superior workmanship",
+  "Well-planned crew"
+ ],
+ "galleryHead": "Fresh paint, coast to roof",
+ "gallerySub": "Walls, roofs, trims and gutters.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Abbey, Vasse, Busselton and surrounds. Call to check your area."
+  ],
+  [
+   "Do you paint roofs?",
+   "Yes. Roof repainting and tile roof restoration, including lichen treatment."
+  ],
+  [
+   "Do you do commercial jobs?",
+   "Yes, homes and commercial properties."
+  ],
+  [
+   "How do I get a quote?",
+   "Call 0457 071 985 or send the form."
+  ]
+ ],
+ "aboutHead": "About Westcoast Painting Contractors",
+ "aboutSub": "Painting contractors in Abbey, WA.",
+ "aboutParas": [
+  "Westcoast Painting Contractors is a painting business based in Abbey, near Busselton in WA's South West.",
+  "The team handles interior and exterior painting for homes and commercial properties, roof repainting and tile roof restoration, gutter recoating and paver sealing.",
+  "Customers describe Glen as someone who loves what he does, and the crew as prompt, professional and attentive. Call 0457 071 985."
+ ],
+ "valuesHead": "How we paint",
+ "values": [
+  [
+   "Prep first",
+   "Roofs treated and fixed before painting."
+  ],
+  [
+   "Listen",
+   "Attentive to what you want to achieve."
+  ],
+  [
+   "Plan",
+   "Jobs planned and finished on time."
+  ]
+ ],
+ "contactHead": "Get a painting quote",
+ "contactSub": "Tell us about the job. Or call 0457 071 985.",
+ "bandText": "Ready for a fresh coat?",
+ "footerBlurb": "Interior, exterior and roof painting in Abbey and Busselton, WA.",
+ "hours": [
+  [
+   "Quotes",
+   "Call 0457 071 985"
+  ],
+  [
+   "Area",
+   "Abbey, Vasse & Busselton"
+  ]
+ ],
+ "rating": 5.0,
+ "reviewCount": 32,
+ "ratingSource": "SureQuote",
+ "reviews": [
+  {
+   "text": "To say that I was happy with his work would be a gross understatement.",
+   "who": "Angie H.",
+   "src": "SureQuote"
+  },
+  {
+   "text": "transformed our home ... prompt, professional and very attentive to what we wanted to achieve.",
+   "who": "Johnston A.",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Glen loves what he does and he does it more than well!!!",
+   "who": "Maren K.",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Highly recommended!",
+   "who": "Jono F.",
+   "src": "SureQuote"
+  },
+  {
+   "text": "very happy with the finished result.",
+   "who": "L N.",
+   "src": "SureQuote"
+  }
+ ],
+ "theme": {
+  "radius": "6px",
+  "btnRadius": "6px",
+  "h1max": "72px",
+  "logoRadius": 8,
+  "headTrack": "-0.01em",
+  "headExtra": "",
+  "headWeight": "400",
+  "icon": "brush",
+  "fontsQuery": "family=DM+Serif+Display&family=Manrope:wght@400;500;700",
+  "headFont": "'DM Serif Display',Georgia,serif",
+  "bodyFont": "'Manrope',system-ui,sans-serif",
+  "bg": "#FBF8F2",
+  "surface": "#F1E9DA",
+  "ink": "#14283A",
+  "muted": "#566676",
+  "line": "#E2D7C3",
+  "brand": "#1D5F8A",
+  "brand2": "#154766",
+  "accent": "#E9A23B",
+  "onAccent": "#2A1A00",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FBF8F2",
+  "headerInk": "#14283A",
+  "overlay": "rgba(10,32,50,.55)",
+  "footBg": "#0F2233",
+  "footInk": "#A9BCCB",
+  "footHead": "#E9A23B",
+  "logoBg": "#1D5F8A",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "split",
+   "hero": "frame",
+   "stats": "ticker",
+   "services": "bento",
+   "why": "stackimg",
+   "gallery": "tilt",
+   "reviews": "featured",
+   "hours": "mapbg",
+   "cta": "card",
+   "footer": "grid",
+   "pagehead": "image",
+   "decor": "lines",
+   "btn": "shadow",
+   "order": "A",
+   "eyebrow": true
+  },
+  "hero": "frame"
+ },
+ "phoneIntl": "+61457071985"
+}

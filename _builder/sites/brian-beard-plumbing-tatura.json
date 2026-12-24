@@ -1,0 +1,239 @@
+{
+ "slug": "brian-beard-plumbing-tatura",
+ "name": "Brian Beard Plumbing",
+ "short": "Brian Beard",
+ "schemaType": "Plumber",
+ "tag": "Plumber · Tatura VIC",
+ "ctaLabel": "Call a plumber",
+ "formHead": "Your plumbing job",
+ "formButton": "Send to Brian Beard Plumbing",
+ "formExtra": [
+  [
+   "Is it urgent?",
+   "urgency"
+  ]
+ ],
+ "reviewsHead": "What customers say",
+ "reviewsSub": "From Yellow Pages reviews.",
+ "suburb": "Tatura",
+ "state": "VIC",
+ "postcode": "3616",
+ "phone": "0408 996 926",
+ "topline": "Your plumbing specialists in Tatura, Shepparton & the Goulburn Valley · 0408 996 926",
+ "addressLine": "Unit 2, 1 Maskell Lane, Tatura VIC 3616",
+ "street": "Unit 2, 1 Maskell Lane",
+ "area": "Tatura, Shepparton and the Goulburn Valley",
+ "areaShort": "Goulburn Valley",
+ "areaText": "Brian Beard Plumbing is based in Tatura and services Shepparton and surrounding areas, including the Goulburn Valley district. Call 0408 996 926.",
+ "mapQuery": "1 Maskell Lane, Tatura VIC 3616",
+ "seoTitle": "Plumber in Tatura & Shepparton | Brian Beard Plumbing",
+ "metaDesc": "Brian Beard Plumbing: Tatura plumbers and gasfitters for blocked toilets, sewer blockages and commercial plumbing across Shepparton and the Goulburn Valley. Call 0408 996 926.",
+ "ownerOrUs": "the Brian Beard Plumbing team",
+ "badge": [
+  "Plumbers & gasfitters",
+  "Tatura VIC"
+ ],
+ "hero": {
+  "title": "Prompt, reliable plumbing in the Goulburn Valley.",
+  "titleHtml": "Prompt, reliable plumbing<br><em>in the Goulburn Valley.</em>",
+  "lede": "Your plumbing specialists in Tatura. Blocked toilets, sewer blockages and commercial plumbing across Shepparton and the Goulburn Valley, with prompt and reliable service that is affordable.",
+  "trust": [
+   "Plumbers & gasfitters",
+   "Homes & commercial",
+   "Short-notice jobs"
+  ]
+ },
+ "images": {
+  "hero": "1607472586893-edb57bdc0e39",
+  "heroAlt": "Plumber working under a sink",
+  "about": "1585704032915-c3400ca199e7",
+  "about2": "1620653713380-7a34b773fef8",
+  "aboutAlt": "Plumbing tools and pipes",
+  "gallery": [
+   "1542013936693-884638332954",
+   "1676210133055-eab6ef033ce3",
+   "1584622650111-993a426fbf0a",
+   "1650551182991-b07558247564",
+   "1561361398-d1f7b6cfee79",
+   "1517646287270-a5a9ca602e5c"
+  ]
+ },
+ "servicesHead": "Plumbing services",
+ "servicesSub": "Plumbing and gasfitting around Tatura and Shepparton.",
+ "services": [
+  {
+   "id": "toilets",
+   "title": "Blocked toilets",
+   "img": "1584622650111-993a426fbf0a",
+   "short": "Cleared promptly.",
+   "long": "Blocked toilets and toilet plumbing, sorted promptly.",
+   "points": [
+    "Blocked toilets",
+    "Toilet repairs",
+    "Short notice"
+   ]
+  },
+  {
+   "id": "sewer",
+   "title": "Sewer blockages",
+   "img": "1542013936693-884638332954",
+   "short": "Lines flowing again.",
+   "long": "Clearing sewer blockages for homes and businesses.",
+   "points": [
+    "Sewer blockages",
+    "Homes",
+    "Businesses"
+   ]
+  },
+  {
+   "id": "gas",
+   "title": "Plumbing & gasfitting",
+   "img": "1607472586893-edb57bdc0e39",
+   "short": "General plumbing.",
+   "long": "Plumbers and gasfitters for everyday plumbing jobs around the Goulburn Valley.",
+   "points": [
+    "Plumbing",
+    "Gasfitting",
+    "Reasonably priced"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Commercial plumbing",
+   "img": "1676210133055-eab6ef033ce3",
+   "short": "For local businesses.",
+   "long": "Commercial plumbing work around Tatura, Shepparton and the Goulburn Valley.",
+   "points": [
+    "Commercial work",
+    "Prompt",
+    "Reliable"
+   ]
+  }
+ ],
+ "whyHead": "Why the Goulburn Valley calls Brian Beard",
+ "whyText": "Customers describe Brian Beard Plumbing as prompt, reliable and efficient, with 100% service and workmanship. One customer has used them since about 2005.",
+ "why": [
+  "Prompt & reliable",
+  "Short-notice jobs",
+  "Reasonably priced",
+  "Locals since 2005"
+ ],
+ "galleryHead": "Pipes, drains & toilets",
+ "gallerySub": "Everyday plumbing, done properly.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Tatura, Shepparton and surrounding areas including the Goulburn Valley district."
+  ],
+  [
+   "Can you come at short notice?",
+   "Customers say jobs have been done at short notice. Call to check."
+  ],
+  [
+   "Do you do commercial work?",
+   "Yes."
+  ],
+  [
+   "How can I pay?",
+   "Cash, debit, cheque or money order."
+  ]
+ ],
+ "aboutHead": "About Brian Beard Plumbing",
+ "aboutSub": "Plumbers and gasfitters in Tatura.",
+ "aboutParas": [
+  "Brian Beard Plumbing is a plumbing business based on Maskell Lane in Tatura, servicing Shepparton and the Goulburn Valley.",
+  "It handles blocked toilets, sewer blockages, general plumbing and gasfitting, and commercial work.",
+  "Customers call the service prompt, reliable and efficient, and one has used them since about 2005. Call 0408 996 926."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Prompt",
+   "Quick to respond."
+  ],
+  [
+   "Reliable",
+   "Customers come back for years."
+  ],
+  [
+   "Affordable",
+   "Reasonably priced work."
+  ]
+ ],
+ "contactHead": "Book a plumber",
+ "contactSub": "Tell us about the job. Or call 0408 996 926.",
+ "bandText": "Plumbing problem in the Goulburn Valley?",
+ "footerBlurb": "Plumbers and gasfitters in Tatura, servicing Shepparton and the Goulburn Valley.",
+ "hours": [
+  [
+   "Bookings",
+   "Call 0408 996 926"
+  ],
+  [
+   "Payment",
+   "Cash, debit, cheque"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Prompt, reliable,efficient. Have used this service since approx 2005 ,could not ask for better",
+   "who": "Roger G.",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Service, workmanship 100%. Did a job for me at short notice. Very professional, reasonably priced. Very happy will use again.",
+   "who": "Rosemart T.",
+   "src": "Yellow Pages"
+  }
+ ],
+ "theme": {
+  "radius": "10px",
+  "btnRadius": "8px",
+  "h1max": "68px",
+  "logoRadius": 10,
+  "headTrack": "-0.01em",
+  "headExtra": "",
+  "headWeight": "800",
+  "icon": "drop",
+  "fontsQuery": "family=Roboto+Slab:wght@600;800&family=Source+Sans+3:wght@400;600;700",
+  "headFont": "'Roboto Slab',Georgia,serif",
+  "bodyFont": "'Source Sans 3',system-ui,sans-serif",
+  "bg": "#F7F5F2",
+  "surface": "#ECE6DE",
+  "ink": "#16202E",
+  "muted": "#59616D",
+  "line": "#DDD4C8",
+  "brand": "#1B3A5C",
+  "brand2": "#122A44",
+  "accent": "#C8742E",
+  "onAccent": "#FFFFFF",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#16202E",
+  "overlay": "rgba(14,28,46,.55)",
+  "footBg": "#122A44",
+  "footInk": "#A8B6C6",
+  "footHead": "#E5A066",
+  "logoBg": "#C8742E",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "bar",
+   "hero": "split",
+   "stats": "none",
+   "services": "list",
+   "why": "dark",
+   "gallery": "strip",
+   "reviews": "cards",
+   "hours": "cards",
+   "cta": "card",
+   "footer": "grid",
+   "pagehead": "solid",
+   "decor": "dots",
+   "btn": "shadow",
+   "order": "B",
+   "eyebrow": true
+  },
+  "hero": "split"
+ },
+ "phoneIntl": "+61408996926"
+}

@@ -1,0 +1,262 @@
+{
+ "slug": "bathurst-coatings-painting-bathurst",
+ "name": "Bathurst Coatings - Painting Services",
+ "short": "Bathurst Coatings",
+ "schemaType": "HousePainter",
+ "tag": "Painter · Bathurst NSW",
+ "ctaLabel": "Request a quote",
+ "formHead": "What are we painting?",
+ "formButton": "Send to Bathurst Coatings",
+ "formExtra": [
+  [
+   "Roof, interior or exterior?",
+   "surface"
+  ]
+ ],
+ "reviewsHead": "Customer reviews",
+ "reviewsSub": "Excerpts from SureQuote reviews.",
+ "suburb": "Bathurst",
+ "state": "NSW",
+ "postcode": "2795",
+ "phone": "0466 972 737",
+ "topline": "Painting services in Bathurst · 4.9★ from 15 reviews · 0466 972 737",
+ "addressLine": "Bathurst NSW 2795",
+ "street": "",
+ "area": "Bathurst and surrounds",
+ "areaShort": "Bathurst",
+ "areaText": "Bathurst Coatings is a painting business in Bathurst. Call 0466 972 737 to check your area.",
+ "mapQuery": "Bathurst NSW 2795",
+ "seoTitle": "Painter in Bathurst | Bathurst Coatings - Painting Services",
+ "metaDesc": "Bathurst Coatings: roof painting, interior painting and patch-and-paint work in Bathurst. 4.9★ from 15 reviews. Call 0466 972 737.",
+ "ownerOrUs": "Albert",
+ "badge": [
+  "4.9★ from 15 reviews",
+  "Bathurst NSW"
+ ],
+ "hero": {
+  "title": "Careful prep. A finish that lasts.",
+  "titleHtml": "Careful prep.<br><em>A finish that lasts.</em>",
+  "lede": "Roof painting, interior painting and patching in Bathurst. Customers say Albert is reliable, very particular with preparation, and does what he says he is going to do.",
+  "trust": [
+   "4.9★ from 15 reviews",
+   "Roofs & interiors",
+   "Repeat customers"
+  ]
+ },
+ "images": {
+  "hero": "1717281234297-3def5ae3eee1",
+  "heroAlt": "Painter at work",
+  "about": "1742900280861-32bed068938b",
+  "about2": "1693985120993-e9b203ce7631",
+  "aboutAlt": "Painting preparation",
+  "gallery": [
+   "1742900280864-bcc27353ceba",
+   "1745665777586-09381ba528d6",
+   "1679018179962-06922435f6bc",
+   "1674376360445-2996327553e7",
+   "1606676539940-12768ce0e762",
+   "1585676737728-432f58d5fdba"
+  ]
+ },
+ "servicesHead": "Painting services",
+ "servicesSub": "Painting work around Bathurst.",
+ "services": [
+  {
+   "id": "roof",
+   "title": "Roof painting",
+   "img": "1679018179962-06922435f6bc",
+   "short": "Tile roofs repainted.",
+   "long": "Roof painting, including tile roof repaints, with updates when the weather isn't right for painting.",
+   "points": [
+    "Tile roofs",
+    "Weather updates",
+    "Quick quotes"
+   ]
+  },
+  {
+   "id": "interior",
+   "title": "Interior painting",
+   "img": "1742900280861-32bed068938b",
+   "short": "Rooms done properly.",
+   "long": "Interior painting with careful preparation and attention to detail.",
+   "points": [
+    "Walls & ceilings",
+    "Careful prep",
+    "Tidy finish"
+   ]
+  },
+  {
+   "id": "patch",
+   "title": "Patch & paint",
+   "img": "1693985120993-e9b203ce7631",
+   "short": "Holes gone, walls fresh.",
+   "long": "Patchwork on holes and damaged walls, followed by painting.",
+   "points": [
+    "Patching holes",
+    "Wall repairs",
+    "Repainting"
+   ]
+  },
+  {
+   "id": "property",
+   "title": "Property repaints",
+   "img": "1742900280864-bcc27353ceba",
+   "short": "For owners near and far.",
+   "long": "Painting for property owners, including owners who live hours away, with clear communication throughout.",
+   "points": [
+    "Organised",
+    "Open communication",
+    "Repeat customers"
+   ]
+  }
+ ],
+ "whyHead": "Why Bathurst picks Bathurst Coatings",
+ "whyText": "Bathurst Coatings has 4.9 stars from 15 SureQuote reviews. Customers mention fair pricing, excellent attention to detail, careful preparation, quick quotes and open communication.",
+ "why": [
+  "4.9★ from 15 reviews",
+  "Particular with prep",
+  "Well priced",
+  "Open communication"
+ ],
+ "galleryHead": "Fresh coats",
+ "gallerySub": "Roofs, rooms and repairs.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Bathurst and surrounds. Call to check your area."
+  ],
+  [
+   "Do you paint tile roofs?",
+   "Yes, customers have had tile roofs repainted."
+  ],
+  [
+   "Can you fix holes before painting?",
+   "Yes, patchwork on holes is part of the job."
+  ],
+  [
+   "How do I get a quote?",
+   "Call 0466 972 737 or send the form."
+  ]
+ ],
+ "aboutHead": "About Bathurst Coatings",
+ "aboutSub": "Painting services in Bathurst, NSW.",
+ "aboutParas": [
+  "Bathurst Coatings - Painting Services is a painting business in Bathurst, NSW.",
+  "Work includes roof painting, interior painting and patching walls before painting.",
+  "Customers describe Albert as reliable, conscientious, very particular with preparation and open in his communication. Call 0466 972 737."
+ ],
+ "valuesHead": "How we paint",
+ "values": [
+  [
+   "Preparation",
+   "Very particular with prep."
+  ],
+  [
+   "Communication",
+   "Kept updated, even on weather."
+  ],
+  [
+   "Detail",
+   "Excellent attention to detail."
+  ]
+ ],
+ "contactHead": "Request a painting quote",
+ "contactSub": "Tell us what needs painting. Or call 0466 972 737.",
+ "bandText": "Time for a fresh coat?",
+ "footerBlurb": "Roof, interior and patch-and-paint work in Bathurst, NSW.",
+ "hours": [
+  [
+   "Quotes",
+   "Call 0466 972 737"
+  ],
+  [
+   "Area",
+   "Bathurst & surrounds"
+  ]
+ ],
+ "rating": 4.9,
+ "reviewCount": 15,
+ "ratingSource": "SureQuote",
+ "reviews": [
+  {
+   "text": "Albert did a great job on our roof, kept us updated when weather was not suitable to paint.",
+   "who": "David G.",
+   "src": "SureQuote"
+  },
+  {
+   "text": "The job was well priced and his attention to detail was excellent.",
+   "who": "Wendy I.",
+   "src": "SureQuote"
+  },
+  {
+   "text": "He is reliable, very particular with preparation and conscientious with his work.",
+   "who": "Helen C.",
+   "src": "SureQuote"
+  },
+  {
+   "text": "His work ethic and attention to detail are that rare combination we all look for these days.",
+   "who": "Richard E.",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Albert is open in his communication, does what he says he is going to do, and is friendly and professional.",
+   "who": "Amy W.",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Quality of the work was fantastic, from patchwork on holes to the painting itself.",
+   "who": "Lachlan H.",
+   "src": "SureQuote"
+  }
+ ],
+ "theme": {
+  "radius": "0px",
+  "btnRadius": "0px",
+  "h1max": "68px",
+  "logoRadius": 0,
+  "headTrack": "-0.01em",
+  "headExtra": "",
+  "headWeight": "800",
+  "icon": "paintcan",
+  "fontsQuery": "family=Playfair+Display:wght@600;800&family=Work+Sans:wght@400;500;600",
+  "headFont": "'Playfair Display',Georgia,serif",
+  "bodyFont": "'Work Sans',system-ui,sans-serif",
+  "bg": "#F6F4EC",
+  "surface": "#E6E8D8",
+  "ink": "#1C2419",
+  "muted": "#596152",
+  "line": "#D5D8C4",
+  "brand": "#2F4A33",
+  "brand2": "#213624",
+  "accent": "#D9A82B",
+  "onAccent": "#231A00",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#2F4A33",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(24,36,24,.55)",
+  "footBg": "#1A2A1C",
+  "footInk": "#AAB8A6",
+  "footHead": "#D9A82B",
+  "logoBg": "#D9A82B",
+  "logoFg": "#1C2419",
+  "layout": {
+   "nav": "stripe",
+   "hero": "arch",
+   "stats": "strip",
+   "services": "alt",
+   "why": "splitR",
+   "gallery": "grid",
+   "reviews": "cards",
+   "hours": "cards",
+   "cta": "band",
+   "footer": "bold",
+   "pagehead": "light",
+   "decor": "none",
+   "btn": "arrow",
+   "order": "C",
+   "eyebrow": false
+  },
+  "hero": "arch"
+ },
+ "phoneIntl": "+61466972737"
+}

@@ -1,0 +1,269 @@
+{
+ "slug": "hickey-electrix-inverloch",
+ "name": "Hickey Electrix",
+ "short": "Hickey",
+ "schemaType": "Electrician",
+ "tag": "Electrician · Inverloch VIC",
+ "ctaLabel": "Book an electrician",
+ "formHead": "What needs doing?",
+ "formButton": "Send to Hickey Electrix",
+ "formExtra": [
+  [
+   "Home, rental or business?",
+   "property"
+  ]
+ ],
+ "reviewsHead": "South Gippsland reviews",
+ "reviewsSub": "Excerpts from SureQuote and Google reviews.",
+ "suburb": "Inverloch",
+ "state": "VIC",
+ "postcode": "3996",
+ "phone": "0429 095 402",
+ "topline": "Local electrician in Inverloch & South Gippsland · 5.0★ from 41 Google reviews · 0429 095 402",
+ "addressLine": "73 Sandy Mount Ave, Inverloch VIC 3996",
+ "street": "73 Sandy Mount Ave",
+ "area": "Inverloch, Wonthaggi and South Gippsland",
+ "areaShort": "Inverloch",
+ "areaText": "Hickey Electrix is based in Inverloch and works around Wonthaggi and South Gippsland. Call 0429 095 402 to check your area.",
+ "mapQuery": "73 Sandy Mount Ave, Inverloch VIC 3996",
+ "seoTitle": "Electrician in Inverloch & Wonthaggi | Hickey Electrix",
+ "metaDesc": "Hickey Electrix: local electrician in Inverloch for repairs, renovations, lighting, rentals and homes ready for sale. 5.0★ from 41 Google reviews. Call 0429 095 402.",
+ "ownerOrUs": "Jess and the team",
+ "badge": [
+  "5.0★ from 41 Google reviews",
+  "Inverloch VIC"
+ ],
+ "hero": {
+  "title": "Inverloch's switched-on electrician.",
+  "titleHtml": "Inverloch's<br><em>switched-on</em> electrician.",
+  "lede": "Repairs, renovation wiring, lighting and rental work for homes and businesses around Inverloch and South Gippsland. Customers say the work is fast, professional and done to perfection.",
+  "trust": [
+   "5.0★ from 41 Google reviews",
+   "Homes & businesses",
+   "Same-day repairs"
+  ]
+ },
+ "images": {
+  "hero": "1621905251189-08b45d6a269e",
+  "heroAlt": "Electrician working on wiring",
+  "about": "1555963966-b7ae5404b6ed",
+  "about2": "1544724569-5f546fd6f2b5",
+  "aboutAlt": "Electrical work in progress",
+  "gallery": [
+   "1635335874521-7987db781153",
+   "1660330589693-99889d60181e",
+   "1576446468729-7674e99608f5",
+   "1624397640148-949b1732bb0a",
+   "1646640381839-02748ae8ddf0",
+   "1597502310092-31cdaa35b46d"
+  ]
+ },
+ "servicesHead": "Electrical services",
+ "servicesSub": "Home and business electrical work in South Gippsland.",
+ "services": [
+  {
+   "id": "repairs",
+   "title": "Repairs & breakdowns",
+   "img": "1621905251189-08b45d6a269e",
+   "short": "Fast when it stops working.",
+   "long": "Electrical repairs such as a cooktop that stops working, often sorted the same day.",
+   "points": [
+    "Appliance faults",
+    "Same-day callouts",
+    "Friendly office"
+   ]
+  },
+  {
+   "id": "reno",
+   "title": "Renovations & rewiring",
+   "img": "1544724569-5f546fd6f2b5",
+   "short": "Old homes, new wiring.",
+   "long": "Wiring for renovations, including 100+ year old houses.",
+   "points": [
+    "Renovation wiring",
+    "Older homes",
+    "Done to perfection"
+   ]
+  },
+  {
+   "id": "lighting",
+   "title": "Lighting",
+   "img": "1576446468729-7674e99608f5",
+   "short": "From downlights to chandeliers.",
+   "long": "Light fitting installation, including feature lights like chandeliers.",
+   "points": [
+    "Feature lights",
+    "Chandeliers",
+    "Installations"
+   ]
+  },
+  {
+   "id": "rentals",
+   "title": "Rentals & property sales",
+   "img": "1660330589693-99889d60181e",
+   "short": "For landlords and agents.",
+   "long": "Electrical work for tenants and rentals, and getting homes ready for sale.",
+   "points": [
+    "Rental properties",
+    "Pre-sale work",
+    "Reliable & punctual"
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Home & business",
+   "img": "1635335874521-7987db781153",
+   "short": "Whatever the job.",
+   "long": "Electrical work for homes and businesses around Inverloch, with an electrician and apprentice.",
+   "points": [
+    "Homes",
+    "Businesses",
+    "Prompt & thorough"
+   ]
+  }
+ ],
+ "whyHead": "Why locals call Hickey Electrix",
+ "whyText": "Hickey Electrix has 5.0 stars from 41 Google reviews and 5.0 from 38 SureQuote reviews. Customers mention fast responses, punctual and thorough work, and an office that gets an electrician out the same afternoon.",
+ "why": [
+  "5.0★ from 41 Google reviews",
+  "Same-afternoon callouts",
+  "Punctual & reliable",
+  "Highly professional"
+ ],
+ "galleryHead": "Wired right",
+ "gallerySub": "Repairs, renos and lighting.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Inverloch, Wonthaggi and South Gippsland. Call to check your area."
+  ],
+  [
+   "Can you come out quickly?",
+   "Customers say the office has arranged an electrician the very same afternoon."
+  ],
+  [
+   "Do you work on old houses?",
+   "Yes, including renovations of 100+ year old homes."
+  ],
+  [
+   "How do I book?",
+   "Call 0429 095 402 or send the form."
+  ]
+ ],
+ "aboutHead": "About Hickey Electrix",
+ "aboutSub": "A local electrician in Inverloch.",
+ "aboutParas": [
+  "Hickey Electrix is an electrical business in Inverloch, South Gippsland.",
+  "It handles repairs, renovation wiring, lighting, rental work and getting homes ready for sale, for homes and businesses.",
+  "Customers describe Jess as prompt, thorough and a pleasure to work with. Call 0429 095 402."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Fast",
+   "Quick responses when something breaks."
+  ],
+  [
+   "Thorough",
+   "Prompt and thorough with every job."
+  ],
+  [
+   "Friendly",
+   "A helpful office and a tidy finish."
+  ]
+ ],
+ "contactHead": "Book an electrician",
+ "contactSub": "Tell us what needs doing. Or call 0429 095 402.",
+ "bandText": "Need a sparky in Inverloch?",
+ "footerBlurb": "Electrical repairs, renovations and lighting in Inverloch, VIC.",
+ "hours": [
+  [
+   "Bookings",
+   "Call 0429 095 402"
+  ],
+  [
+   "Area",
+   "Inverloch & South Gippsland"
+  ]
+ ],
+ "rating": 5.0,
+ "reviewCount": 41,
+ "ratingSource": "Google",
+ "reviews": [
+  {
+   "text": "One call to Hickey Electrix and the lovely woman in the office arranged for an electrician to come out that very afternoon",
+   "who": "Jan M.",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Fabulous work every single time. Highly professional, responsive, work is done to perfection, fast",
+   "who": "Eva B.",
+   "src": "SureQuote"
+  },
+  {
+   "text": "We found working with Jess an absolute pleasure.",
+   "who": "Sara B.",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Great workers, nothing too hard, highly recommended.",
+   "who": "John Merton Taylor",
+   "src": "Google"
+  },
+  {
+   "text": "Extremely professional, reliable, punctual.",
+   "who": "Rhiannon L.",
+   "src": "SureQuote"
+  }
+ ],
+ "theme": {
+  "radius": "4px",
+  "btnRadius": "999px",
+  "h1max": "68px",
+  "logoRadius": 999,
+  "headTrack": "-0.03em",
+  "headExtra": "",
+  "headWeight": "700",
+  "icon": "plug",
+  "fontsQuery": "family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600",
+  "headFont": "'Space Grotesk',system-ui,sans-serif",
+  "bodyFont": "'IBM Plex Sans',system-ui,sans-serif",
+  "bg": "#F5F6F2",
+  "surface": "#E7EAE0",
+  "ink": "#16181A",
+  "muted": "#555B60",
+  "line": "#D6DACE",
+  "brand": "#1E2226",
+  "brand2": "#0E1012",
+  "accent": "#C6F23B",
+  "onAccent": "#151A00",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#1E2226",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(14,16,18,.6)",
+  "footBg": "#0E1012",
+  "footInk": "#9CA3A8",
+  "footHead": "#C6F23B",
+  "logoBg": "#C6F23B",
+  "logoFg": "#16181A",
+  "layout": {
+   "nav": "pill",
+   "hero": "mosaic",
+   "stats": "strip",
+   "services": "tiles",
+   "why": "split",
+   "gallery": "grid",
+   "reviews": "slider",
+   "hours": "grid",
+   "cta": "dark",
+   "footer": "simple",
+   "pagehead": "light",
+   "decor": "grid",
+   "btn": "flat",
+   "order": "E",
+   "eyebrow": true
+  },
+  "hero": "mosaic"
+ },
+ "phoneIntl": "+61429095402"
+}
