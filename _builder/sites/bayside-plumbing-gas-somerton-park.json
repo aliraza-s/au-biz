@@ -1,0 +1,286 @@
+{
+ "slug": "bayside-plumbing-gas-somerton-park",
+ "name": "Bayside Plumbing & Gas Solutions",
+ "short": "Bayside Plumbing & Gas",
+ "schemaType": "Plumber",
+ "tag": "Plumber · Glenelg & Adelaide SA",
+ "ctaLabel": "Book a plumber",
+ "formHead": "What's the plumbing problem?",
+ "formButton": "Send to Bayside Plumbing",
+ "formExtra": [
+  [
+   "Hot water, drains, gas, air con…?",
+   "jobtype"
+  ]
+ ],
+ "reviewsHead": "What Adelaide customers say",
+ "reviewsSub": "Excerpts from Google reviews.",
+ "suburb": "Somerton Park",
+ "state": "SA",
+ "postcode": "5044",
+ "phone": "0449 224 833",
+ "topline": "Glenelg-based plumber servicing all of Adelaide · 24/7 · 5.0★ from 71 Google reviews · 0449 224 833",
+ "addressLine": "9 Byre Ave, Somerton Park SA 5044",
+ "street": "9 Byre Ave",
+ "area": "Glenelg and all areas of Adelaide",
+ "areaShort": "Adelaide",
+ "areaText": "Bayside Plumbing & Gas Solutions is based in the Glenelg area and services all areas of Adelaide. Call 0449 224 833.",
+ "mapQuery": "9 Byre Ave, Somerton Park SA 5044",
+ "seoTitle": "Plumber Glenelg & Adelaide | Bayside Plumbing & Gas Solutions",
+ "metaDesc": "Bayside Plumbing & Gas Solutions: blocked drains, hot water, heat pumps, air conditioning installs and 24/7 emergency plumbing across Adelaide. 5.0★ from 71 Google reviews. Call 0449 224 833.",
+ "ownerOrUs": "Tom",
+ "badge": [
+  "5.0★ from 71 reviews",
+  "Open 24/7"
+ ],
+ "hero": {
+  "title": "Your bayside plumber, day or night.",
+  "titleHtml": "Your bayside plumber,<br><em>day or night.</em>",
+  "lede": "Blocked drains, hot water, heat pumps, air conditioning installs and general plumbing from Glenelg to all areas of Adelaide. Fully licensed and insured, with 24/7 emergency availability.",
+  "trust": [
+   "5.0★ from 71 reviews",
+   "24/7 emergencies",
+   "Licensed & insured"
+  ]
+ },
+ "images": {
+  "hero": "1676210134188-4c05dd172f89",
+  "heroAlt": "Plumber working on a pipe",
+  "about": "1620653713380-7a34b773fef8",
+  "about2": "1749532125405-70950966b0e5",
+  "aboutAlt": "Plumber at work",
+  "gallery": [
+   "1761758674188-2b8e4c89c5e2",
+   "1650551182991-b07558247564",
+   "1542013936693-884638332954",
+   "1676210133055-eab6ef033ce3",
+   "1768321918210-a775e4c88f08",
+   "1607472586893-edb57bdc0e39"
+  ]
+ },
+ "servicesHead": "Plumbing & gas services",
+ "servicesSub": "Across Glenelg and all of Adelaide.",
+ "services": [
+  {
+   "id": "hotwater",
+   "title": "Hot water",
+   "img": "1761758674188-2b8e4c89c5e2",
+   "short": "Repairs and replacements.",
+   "long": "Hot water repairs and replacements, including gas hot water heaters and low hot water pressure. Old units removed.",
+   "points": [
+    "Repairs",
+    "Replacements",
+    "Old unit removed"
+   ]
+  },
+  {
+   "id": "drains",
+   "title": "Blocked drains",
+   "img": "1650551182991-b07558247564",
+   "short": "Cleared and checked.",
+   "long": "Blocked drain clearing, including hydrojetting and sewer camera inspections with written and video reports.",
+   "points": [
+    "Hydrojet",
+    "Camera inspection",
+    "Video reports"
+   ]
+  },
+  {
+   "id": "heatpumps",
+   "title": "Heat pumps",
+   "img": "1676210133055-eab6ef033ce3",
+   "short": "Efficient hot water.",
+   "long": "Heat pump hot water systems.",
+   "points": [
+    "Supply & install",
+    "Efficient",
+    "Advice"
+   ]
+  },
+  {
+   "id": "aircon",
+   "title": "Air conditioning installs",
+   "img": "1607472586893-edb57bdc0e39",
+   "short": "Evaporative and split systems.",
+   "long": "Evaporative and split-system air conditioning installation.",
+   "points": [
+    "Evaporative",
+    "Split systems",
+    "Installs"
+   ]
+  },
+  {
+   "id": "general",
+   "title": "General plumbing & taps",
+   "img": "1542013936693-884638332954",
+   "short": "Leaks, taps and maintenance.",
+   "long": "General plumbing maintenance, leaking taps and faucet installation and repair.",
+   "points": [
+    "Leaking taps",
+    "Faucets",
+    "Maintenance"
+   ]
+  },
+  {
+   "id": "emergency",
+   "title": "24/7 emergencies",
+   "img": "1768321918210-a775e4c88f08",
+   "short": "Help when you need it.",
+   "long": "Emergency plumbing 24 hours a day, 7 days a week. One customer had Tom at the house within 30 minutes of an early Monday call.",
+   "points": [
+    "24/7",
+    "Fast response",
+    "All Adelaide"
+   ]
+  }
+ ],
+ "whyHead": "Why Adelaide calls Bayside",
+ "whyText": "Bayside Plumbing & Gas Solutions has 5.0 stars from 71 Google reviews. Customers mention fast response, clear communication, honest and thorough work, fair prices and a clean site afterwards.",
+ "why": [
+  "5.0★ from 71 reviews",
+  "24/7 emergencies",
+  "Licensed & insured",
+  "Clean, honest work"
+ ],
+ "galleryHead": "Pipes, drains & hot water",
+ "gallerySub": "Everyday plumbing, done properly.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Based in the Glenelg area, servicing all areas of Adelaide."
+  ],
+  [
+   "Are you available after hours?",
+   "Yes, 24 hours a day, 7 days a week for emergencies."
+  ],
+  [
+   "Are you licensed?",
+   "Yes, fully licensed and insured (Lic PGE272016 & L214212)."
+  ],
+  [
+   "Do you install air conditioning?",
+   "Yes, evaporative and split systems."
+  ]
+ ],
+ "aboutHead": "About Bayside Plumbing & Gas",
+ "aboutSub": "Plumbing and gas from Glenelg, SA.",
+ "aboutParas": [
+  "Bayside Plumbing & Gas Solutions is a plumbing business based in the Glenelg area, servicing all areas of Adelaide.",
+  "Work includes blocked drains, hot water repairs and replacements, heat pumps, evaporative and split-system air conditioning installs and general plumbing maintenance, with 24/7 emergency availability.",
+  "The business is fully licensed and insured (Lic PGE272016 & L214212). Customers describe Tom as prompt, honest, thorough and professional. Call 0449 224 833."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Fast",
+   "Quick response, 24/7."
+  ],
+  [
+   "Honest",
+   "Repairs explained up front."
+  ],
+  [
+   "Clean",
+   "Site left tidy."
+  ]
+ ],
+ "contactHead": "Book a plumber",
+ "contactSub": "Tell us about the job. Or call 0449 224 833, any time.",
+ "bandText": "Plumbing problem? Call any time.",
+ "footerBlurb": "Plumbing and gas from the Glenelg area, servicing all of Adelaide. Lic PGE272016 & L214212.",
+ "hours": [
+  [
+   "Every day",
+   "Open 24 hours"
+  ],
+  [
+   "Emergencies",
+   "Call 0449 224 833"
+  ]
+ ],
+ "rating": 5,
+ "reviewCount": 71,
+ "ratingSource": "Google",
+ "reviews": [
+  {
+   "text": "Tom is definitely the right person to go to.",
+   "who": "Jenny K.",
+   "src": "Google"
+  },
+  {
+   "text": "Appreciate you were at our house within 30 minutes of my early Monday morning phone call.",
+   "who": "Bill M.",
+   "src": "Google"
+  },
+  {
+   "text": "Very prompt, honest, and thorough. Definitely recommend him.",
+   "who": "L.E.",
+   "src": "Google"
+  },
+  {
+   "text": "His work is impeccable.",
+   "who": "Deb H.",
+   "src": "Google"
+  },
+  {
+   "text": "Great communication followed up on his word.",
+   "who": "Lynton B.",
+   "src": "Google"
+  },
+  {
+   "text": "Always professional and on time. Quality workmanship.",
+   "who": "D&H",
+   "src": "Google"
+  }
+ ],
+ "theme": {
+  "radius": "8px",
+  "btnRadius": "8px",
+  "h1max": "68px",
+  "logoRadius": 8,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "800",
+  "icon": "tap",
+  "fontsQuery": "family=Red+Hat+Display:wght@600;800&family=Red+Hat+Text:wght@400;500;700",
+  "headFont": "'Red Hat Display',system-ui,sans-serif",
+  "bodyFont": "'Red Hat Text',system-ui,sans-serif",
+  "bg": "#F7F9FC",
+  "surface": "#E3EBF5",
+  "ink": "#0F1C2E",
+  "muted": "#55637A",
+  "line": "#D2DCEA",
+  "brand": "#1957A6",
+  "brand2": "#123F7A",
+  "accent": "#FFC531",
+  "onAccent": "#1A1400",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#0F1C2E",
+  "overlay": "rgba(10,28,56,.55)",
+  "footBg": "#0C2445",
+  "footInk": "#A3B5CE",
+  "footHead": "#FFC531",
+  "logoBg": "#1957A6",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "stripe",
+   "hero": "stack",
+   "stats": "strip",
+   "services": "cards",
+   "why": "stackimg",
+   "gallery": "bento",
+   "reviews": "cards",
+   "hours": "mapbg",
+   "cta": "dark",
+   "footer": "grid",
+   "pagehead": "image",
+   "decor": "dots",
+   "btn": "flat",
+   "order": "D",
+   "eyebrow": true
+  },
+  "hero": "stack"
+ },
+ "phoneIntl": "+61449224833"
+}

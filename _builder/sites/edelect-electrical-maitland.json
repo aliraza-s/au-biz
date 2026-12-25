@@ -1,0 +1,286 @@
+{
+ "slug": "edelect-electrical-maitland",
+ "name": "Edelect Electrical",
+ "short": "Edelect",
+ "schemaType": "Electrician",
+ "tag": "Electrician · Maitland NSW",
+ "ctaLabel": "Book an electrician",
+ "formHead": "What electrical work do you need?",
+ "formButton": "Send to Edelect Electrical",
+ "formExtra": [
+  [
+   "Switchboard, lights, power points, EV charger…?",
+   "jobtype"
+  ]
+ ],
+ "reviewsHead": "Customer reviews",
+ "reviewsSub": "Excerpts from Google reviews.",
+ "suburb": "Maitland",
+ "state": "NSW",
+ "postcode": "2320",
+ "phone": "0411 274 694",
+ "topline": "Electrician in the Maitland area · 5.0★ from 48 Google reviews · 0411 274 694",
+ "addressLine": "Maitland NSW 2320",
+ "street": "",
+ "area": "Maitland and the surrounding area",
+ "areaShort": "Maitland",
+ "areaText": "Edelect Electrical works in Maitland and the surrounding area. Call 0411 274 694 to check your suburb.",
+ "mapQuery": "Maitland NSW 2320",
+ "seoTitle": "Electrician in Maitland | Edelect Electrical",
+ "metaDesc": "Edelect Electrical: switchboard upgrades, lighting, power points, EV chargers, CCTV and rewiring around Maitland. 5.0★ from 48 Google reviews. Call 0411 274 694.",
+ "ownerOrUs": "Edgar",
+ "badge": [
+  "5.0★ from 48 reviews",
+  "Maitland NSW"
+ ],
+ "hero": {
+  "title": "Wired right. Explained clearly.",
+  "titleHtml": "Wired right.<br><em>Explained clearly.</em>",
+  "lede": "Switchboards, lights, power points and more around Maitland. Customers say Edgar responds quickly, explains everything, turns up on time and leaves the place tidy.",
+  "trust": [
+   "5.0★ from 48 reviews",
+   "Switchboards",
+   "On time & tidy"
+  ]
+ },
+ "images": {
+  "hero": "1758101755915-462eddc23f57",
+  "heroAlt": "Electrician testing a switchboard",
+  "about": "1621905251189-08b45d6a269e",
+  "about2": "1555963966-b7ae5404b6ed",
+  "aboutAlt": "Electrician at work",
+  "gallery": [
+   "1635335874521-7987db781153",
+   "1576446468729-7674e99608f5",
+   "1761507320645-b11a00bfcc34",
+   "1780034766312-73825064806c",
+   "1660330589693-99889d60181e",
+   "1783419752280-46a2073ef7dc"
+  ]
+ },
+ "servicesHead": "Electrical services",
+ "servicesSub": "Domestic electrical work around Maitland.",
+ "services": [
+  {
+   "id": "switchboard",
+   "title": "Switchboard upgrades",
+   "img": "1758101755915-462eddc23f57",
+   "short": "Old boards replaced and certified.",
+   "long": "Switchboard repairs and upgrades, including replacing a 60-year-old board, testing the power points and certifying the work.",
+   "points": [
+    "Board replacement",
+    "Testing",
+    "Certified work"
+   ]
+  },
+  {
+   "id": "lighting",
+   "title": "Lights & fans",
+   "img": "1576446468729-7674e99608f5",
+   "short": "Inside and outside the house.",
+   "long": "Light fixture, outdoor lighting and fan installation.",
+   "points": [
+    "Light fittings",
+    "Outdoor lighting",
+    "Ceiling fans"
+   ]
+  },
+  {
+   "id": "power",
+   "title": "Power points & wiring",
+   "img": "1635335874521-7987db781153",
+   "short": "Where you need the power.",
+   "long": "Power point installation and relocation, wiring repairs, house rewiring and garage electrical work.",
+   "points": [
+    "New power points",
+    "Relocations",
+    "Rewiring"
+   ]
+  },
+  {
+   "id": "appliances",
+   "title": "Ovens & cooktops",
+   "img": "1660330589693-99889d60181e",
+   "short": "Kitchen appliances connected.",
+   "long": "Oven installation and connection, done promptly with a fair price.",
+   "points": [
+    "Oven installs",
+    "Quick response",
+    "Fair pricing"
+   ]
+  },
+  {
+   "id": "ev",
+   "title": "EV chargers",
+   "img": "1780034766312-73825064806c",
+   "short": "Charge at home.",
+   "long": "Electric car charger installation at home.",
+   "points": [
+    "Home chargers",
+    "Neat install",
+    "Compliant"
+   ]
+  },
+  {
+   "id": "security",
+   "title": "CCTV & security",
+   "img": "1783419752280-46a2073ef7dc",
+   "short": "Cameras and security systems.",
+   "long": "CCTV and security system installation.",
+   "points": [
+    "CCTV",
+    "Security systems",
+    "Tidy cabling"
+   ]
+  }
+ ],
+ "whyHead": "Why Maitland calls Edelect",
+ "whyText": "Edelect Electrical has 5.0 stars from 48 Google reviews. Customers mention quick replies, clear explanations, fair pricing, punctuality and quality, tidy work.",
+ "why": [
+  "5.0★ from 48 reviews",
+  "Quick to respond",
+  "Explains everything",
+  "Tidy & on time"
+ ],
+ "galleryHead": "On the job",
+ "gallerySub": "Boards, lights and power.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Maitland and the surrounding area. Call to check your suburb."
+  ],
+  [
+   "Can you replace an old switchboard?",
+   "Yes, switchboard repairs and upgrades are a big part of the work."
+  ],
+  [
+   "Do you install EV chargers?",
+   "Yes, electric car charger installation is offered."
+  ],
+  [
+   "How do I book?",
+   "Call 0411 274 694 or send the form."
+  ]
+ ],
+ "aboutHead": "About Edelect Electrical",
+ "aboutSub": "Electrical work around Maitland, NSW.",
+ "aboutParas": [
+  "Edelect Electrical is an electrical business working in the Maitland area of NSW.",
+  "Work includes switchboard repairs and upgrades, lights and fans, power points, rewiring, oven installs, EV chargers and CCTV.",
+  "Customers say Edgar is quick to respond, explains the job without dismissing questions, prices fairly and leaves the home tidy. Call 0411 274 694."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Clear",
+   "Everything explained."
+  ],
+  [
+   "Punctual",
+   "On time, every time."
+  ],
+  [
+   "Tidy",
+   "Your home left clean."
+  ]
+ ],
+ "contactHead": "Book an electrician",
+ "contactSub": "Tell us about the job. Or call 0411 274 694.",
+ "bandText": "Need a sparky in Maitland?",
+ "footerBlurb": "Switchboards, lighting, power points and more around Maitland, NSW.",
+ "hours": [
+  [
+   "Bookings",
+   "Call 0411 274 694"
+  ],
+  [
+   "Area",
+   "Maitland & surrounds"
+  ]
+ ],
+ "rating": 5,
+ "reviewCount": 48,
+ "ratingSource": "Google",
+ "reviews": [
+  {
+   "text": "Really satisfied with the service and reasonable pricing.",
+   "who": "Abe T.",
+   "src": "Google"
+  },
+  {
+   "text": "He didn't brush off my silly questions.",
+   "who": "Rebecca M.",
+   "src": "Google"
+  },
+  {
+   "text": "Very impressed he was on time and work was completed without any problems.",
+   "who": "Megumi H.",
+   "src": "Google"
+  },
+  {
+   "text": "Great workmanship, turned up on time, neat and tidy after the work and great price.",
+   "who": "Maxpower8602",
+   "src": "Google"
+  },
+  {
+   "text": "He was quick, methodical & surprisingly very tidy when working.",
+   "who": "Paul M.",
+   "src": "Google"
+  },
+  {
+   "text": "I highly recommend Edgar for anyone looking for a reliable, professional, and high-quality electrician.",
+   "who": "Nagarajan J.",
+   "src": "Google"
+  }
+ ],
+ "theme": {
+  "radius": "4px",
+  "btnRadius": "4px",
+  "h1max": "76px",
+  "logoRadius": 4,
+  "headTrack": "0.01em",
+  "headExtra": "text-transform:uppercase;",
+  "headWeight": "700",
+  "icon": "bulb",
+  "fontsQuery": "family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600",
+  "headFont": "'Barlow Condensed',system-ui,sans-serif",
+  "bodyFont": "'Barlow',system-ui,sans-serif",
+  "bg": "#F4F4F1",
+  "surface": "#E6E7E1",
+  "ink": "#17191C",
+  "muted": "#5A5E64",
+  "line": "#D6D8D0",
+  "brand": "#22262B",
+  "brand2": "#15181B",
+  "accent": "#D7F03C",
+  "onAccent": "#15181B",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#15181B",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(12,14,16,.6)",
+  "footBg": "#111316",
+  "footInk": "#A3A8AE",
+  "footHead": "#D7F03C",
+  "logoBg": "#D7F03C",
+  "logoFg": "#15181B",
+  "layout": {
+   "nav": "bar",
+   "hero": "card",
+   "stats": "pills",
+   "services": "bento",
+   "why": "dark",
+   "gallery": "tilt",
+   "reviews": "featured",
+   "hours": "grid",
+   "cta": "band",
+   "footer": "grid",
+   "pagehead": "solid",
+   "decor": "grid",
+   "btn": "shadow",
+   "order": "A",
+   "eyebrow": false
+  },
+  "hero": "card"
+ },
+ "phoneIntl": "+61411274694"
+}

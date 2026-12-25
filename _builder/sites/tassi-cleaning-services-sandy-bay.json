@@ -1,0 +1,289 @@
+{
+ "slug": "tassi-cleaning-services-sandy-bay",
+ "name": "Tassi Cleaning Services",
+ "short": "Tassi Cleaning",
+ "schemaType": "HouseCleaningService",
+ "tag": "Cleaning · Hobart TAS",
+ "ctaLabel": "Book a clean",
+ "formHead": "What needs cleaning?",
+ "formButton": "Send to Tassi Cleaning",
+ "formExtra": [
+  [
+   "End of lease, carpets, windows, regular clean…?",
+   "cleantype"
+  ]
+ ],
+ "reviewsHead": "Hobart customers say",
+ "reviewsSub": "Excerpts from Google reviews.",
+ "suburb": "Sandy Bay",
+ "state": "TAS",
+ "postcode": "7005",
+ "phone": "0452 642 632",
+ "topline": "Residential & commercial cleaning in Hobart · 5.0★ from 114 Google reviews · 0452 642 632",
+ "addressLine": "62 Regent Street, Sandy Bay TAS 7005",
+ "street": "62 Regent Street",
+ "area": "Hobart and surrounds",
+ "areaShort": "Hobart",
+ "areaText": "Tassi Cleaning Services is based on Regent Street in Sandy Bay and cleans homes and businesses around Hobart. Call 0452 642 632 to check your area.",
+ "mapQuery": "62 Regent Street, Sandy Bay TAS 7005",
+ "seoTitle": "Cleaners in Hobart & Sandy Bay | Tassi Cleaning Services",
+ "metaDesc": "Tassi Cleaning Services: end-of-lease, carpet, window, regular home and commercial cleaning in Hobart. 5.0★ from 114 Google reviews. Call 0452 642 632.",
+ "ownerOrUs": "the Tassi Cleaning team",
+ "badge": [
+  "5.0★ from 114 reviews",
+  "Sandy Bay TAS"
+ ],
+ "hero": {
+  "title": "A cleaner home, the Tassie way.",
+  "titleHtml": "A cleaner home,<br><em>the Tassie way.</em>",
+  "lede": "Residential and commercial cleaning from Sandy Bay. End-of-lease cleans, carpets, windows, pressure washing and regular cleans, with respect for your property.",
+  "trust": [
+   "5.0★ from 114 reviews",
+   "Homes & businesses",
+   "Open 7 days"
+  ]
+ },
+ "images": {
+  "hero": "1758273238415-01ec03d9ef27",
+  "heroAlt": "Cleaner mopping a bright living room",
+  "about": "1646980241033-cd7abda2ee88",
+  "about2": "1628177142898-93e36e4e3a50",
+  "aboutAlt": "Cleaner carrying a cleaning caddy",
+  "gallery": [
+   "1740657254989-42fe9c3b8cce",
+   "1527515637462-cff94eecc1ac",
+   "1757387240036-d7eb9b096c40",
+   "1585421514284-efb74c2b69ba",
+   "1686178827149-6d55c72d81df",
+   "1581578731548-c64695cc6952"
+  ]
+ },
+ "servicesHead": "Cleaning services",
+ "servicesSub": "Homes and businesses around Hobart.",
+ "services": [
+  {
+   "id": "eol",
+   "title": "End-of-lease cleaning",
+   "img": "1740657254989-42fe9c3b8cce",
+   "short": "Leave the rental spotless.",
+   "long": "End-of-lease cleans for tenants moving out, organised smoothly from booking to finish.",
+   "points": [
+    "Vacate cleans",
+    "Kitchens & bathrooms",
+    "Smooth booking"
+   ]
+  },
+  {
+   "id": "carpet",
+   "title": "Carpet cleaning",
+   "img": "1527515637462-cff94eecc1ac",
+   "short": "Fresher carpets.",
+   "long": "Carpet cleaning for homes and rentals, on its own or with an end-of-lease clean.",
+   "points": [
+    "Homes",
+    "Rentals",
+    "With vacate cleans"
+   ]
+  },
+  {
+   "id": "regular",
+   "title": "Regular home cleaning",
+   "img": "1757387240036-d7eb9b096c40",
+   "short": "A clean house without the effort.",
+   "long": "Regular residential cleaning, carried out with care for your home and belongings.",
+   "points": [
+    "Regular visits",
+    "Respectful team",
+    "Reliable"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Commercial cleaning",
+   "img": "1585421514284-efb74c2b69ba",
+   "short": "For offices and workplaces.",
+   "long": "Commercial cleaning for businesses around Hobart.",
+   "points": [
+    "Offices",
+    "Workplaces",
+    "Flexible times"
+   ]
+  },
+  {
+   "id": "windows",
+   "title": "Window cleaning",
+   "img": "1581578731548-c64695cc6952",
+   "short": "Clear views again.",
+   "long": "Window cleaning for homes and businesses.",
+   "points": [
+    "Inside & out",
+    "Homes",
+    "Businesses"
+   ]
+  },
+  {
+   "id": "outdoor",
+   "title": "Pressure washing & gardens",
+   "img": "1686178827149-6d55c72d81df",
+   "short": "Outside looking sharp.",
+   "long": "Pressure washing and garden maintenance to finish the outside of the property.",
+   "points": [
+    "Pressure washing",
+    "Garden upkeep",
+    "Kerb appeal"
+   ]
+  }
+ ],
+ "whyHead": "Why Hobart books Tassi",
+ "whyText": "Tassi Cleaning Services has 5.0 stars from 114 Google reviews. Customers call the service excellent and very reliable, say the results were amazing, and mention how smoothly everything was organised.",
+ "why": [
+  "5.0★ from 114 reviews",
+  "Very reliable",
+  "Smooth organising",
+  "Homes & businesses"
+ ],
+ "galleryHead": "Fresh and spotless",
+ "gallerySub": "Kitchens, carpets, bathrooms and more.",
+ "faq": [
+  [
+   "Where are you based?",
+   "62 Regent Street, Sandy Bay, cleaning around Hobart."
+  ],
+  [
+   "Do you do end-of-lease cleans?",
+   "Yes, including carpet cleaning."
+  ],
+  [
+   "Do you clean businesses?",
+   "Yes, residential and commercial cleaning."
+  ],
+  [
+   "When can I call?",
+   "Mon 7am–9pm, Tue 7am–10pm, Wed–Sat 9am–9pm, Sun 9am–7pm."
+  ]
+ ],
+ "aboutHead": "About Tassi Cleaning Services",
+ "aboutSub": "Cleaners in Sandy Bay, Hobart.",
+ "aboutParas": [
+  "Tassi Cleaning Services is a cleaning business on Regent Street in Sandy Bay, Hobart.",
+  "The team offers residential and commercial cleaning, end-of-lease cleans, carpet and window cleaning, pressure washing and garden maintenance.",
+  "The business puts the security of and respect for clients' property first. Customers mention Dilshan organising everything smoothly. Call 0452 642 632."
+ ],
+ "valuesHead": "How we clean",
+ "values": [
+  [
+   "Respect",
+   "Your property treated with care."
+  ],
+  [
+   "Reliable",
+   "We turn up and get it done."
+  ],
+  [
+   "Results",
+   "A finish you notice."
+  ]
+ ],
+ "contactHead": "Book a clean",
+ "contactSub": "Tell us what needs cleaning. Or call 0452 642 632.",
+ "bandText": "Moving out or just need a hand?",
+ "footerBlurb": "Residential and commercial cleaning from Sandy Bay, Hobart.",
+ "hours": [
+  [
+   "Monday",
+   "7:00am – 9:00pm"
+  ],
+  [
+   "Tuesday",
+   "7:00am – 10:00pm"
+  ],
+  [
+   "Wed – Sat",
+   "9:00am – 9:00pm"
+  ],
+  [
+   "Sunday",
+   "9:00am – 7:00pm"
+  ]
+ ],
+ "rating": 5,
+ "reviewCount": 114,
+ "ratingSource": "Google",
+ "reviews": [
+  {
+   "text": "Excellent service from Tassi Cleaning!",
+   "who": "Vishuddha M.",
+   "src": "Google"
+  },
+  {
+   "text": "The results were amazing.",
+   "who": "Gail L.",
+   "src": "Google"
+  },
+  {
+   "text": "Very reliable.",
+   "who": "Maksim",
+   "src": "Google"
+  },
+  {
+   "text": "Thanks to Dilshan for organising everything so smoothly.",
+   "who": "Leiemma C.",
+   "src": "Google"
+  },
+  {
+   "text": "One of the best cleaning service company in Tassie.",
+   "who": "Gimshan F.",
+   "src": "Google"
+  }
+ ],
+ "theme": {
+  "radius": "22px",
+  "btnRadius": "999px",
+  "h1max": "66px",
+  "logoRadius": 999,
+  "headTrack": "-0.015em",
+  "headExtra": "",
+  "headWeight": "600",
+  "icon": "sparkle",
+  "fontsQuery": "family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;700",
+  "headFont": "'Fraunces',Georgia,serif",
+  "bodyFont": "'Manrope',system-ui,sans-serif",
+  "bg": "#F6F8F4",
+  "surface": "#E4ECE2",
+  "ink": "#1A2A22",
+  "muted": "#56685D",
+  "line": "#D3DED0",
+  "brand": "#3F6B55",
+  "brand2": "#2D5040",
+  "accent": "#E8735A",
+  "onAccent": "#FFFFFF",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#F6F8F4",
+  "headerInk": "#1A2A22",
+  "overlay": "rgba(20,40,30,.5)",
+  "footBg": "#1F3529",
+  "footInk": "#A9BEB0",
+  "footHead": "#F2A08E",
+  "logoBg": "#3F6B55",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "pill",
+   "hero": "overlay",
+   "stats": "strip",
+   "services": "tiles",
+   "why": "splitR",
+   "gallery": "grid",
+   "reviews": "light",
+   "hours": "cards",
+   "cta": "card",
+   "footer": "bold",
+   "pagehead": "light",
+   "decor": "blob",
+   "btn": "arrow",
+   "order": "F",
+   "eyebrow": true
+  },
+  "hero": "overlay"
+ },
+ "phoneIntl": "+61452642632"
+}

@@ -1,0 +1,274 @@
+{
+ "slug": "saltwater-roofing-doonan",
+ "name": "Saltwater Roofing",
+ "short": "Saltwater Roofing",
+ "schemaType": "RoofingContractor",
+ "tag": "Roofing · Sunshine Coast QLD",
+ "ctaLabel": "Get a free quote",
+ "formHead": "Tell us about your roof",
+ "formButton": "Send to Saltwater Roofing",
+ "formExtra": [
+  [
+   "Re-roof, gutters, re-screw or insurance job?",
+   "jobtype"
+  ]
+ ],
+ "reviewsHead": "What Sunshine Coast locals say",
+ "reviewsSub": "Excerpts from Google reviews.",
+ "suburb": "Doonan",
+ "state": "QLD",
+ "postcode": "4562",
+ "phone": "0410 894 962",
+ "topline": "Locally owned roofers on the Sunshine Coast · 4.9★ from 56 Google reviews · 0410 894 962",
+ "addressLine": "197 Valley Drive, Doonan QLD 4562",
+ "street": "197 Valley Drive",
+ "area": "the Sunshine Coast and surrounds",
+ "areaShort": "Sunshine Coast",
+ "areaText": "Saltwater Roofing is based in Doonan and works across the Sunshine Coast and surrounds. Call 0410 894 962 to check your area.",
+ "mapQuery": "197 Valley Drive, Doonan QLD 4562",
+ "seoTitle": "Roofer on the Sunshine Coast | Saltwater Roofing, Doonan",
+ "metaDesc": "Saltwater Roofing: locally owned Sunshine Coast roofers for re-roofs, gutters, roof re-screws and insurance work. 4.9★ from 56 Google reviews. Free quotes on 0410 894 962.",
+ "ownerOrUs": "the Saltwater Roofing crew",
+ "badge": [
+  "4.9★ from 56 reviews",
+  "Doonan QLD"
+ ],
+ "hero": {
+  "title": "Roofs built for coastal weather.",
+  "titleHtml": "Roofs built for<br><em>coastal weather.</em>",
+  "lede": "Locally owned and operated roofers in Doonan. Re-roofs, gutters, roof re-screws and insurance work across the Sunshine Coast, with free, no-obligation quotes.",
+  "trust": [
+   "4.9★ from 56 reviews",
+   "Locally owned",
+   "Free quotes"
+  ]
+ },
+ "images": {
+  "hero": "1780445392484-5fb7d5610708",
+  "heroAlt": "Metal roof sheets",
+  "about": "1779941674155-429b26d214c4",
+  "about2": "1673645652350-6a4c31c1c78f",
+  "aboutAlt": "Roofers on a metal roof",
+  "gallery": [
+   "1787672357715-46d73872fe79",
+   "1763665814485-a0a1b6f51ed7",
+   "1779941373840-a93f6e0d5db0",
+   "1635424709961-f3a150459ad4",
+   "1632759145351-1d592919f522",
+   "1635424824849-1b09bdcc55b1"
+  ]
+ },
+ "servicesHead": "Roofing services",
+ "servicesSub": "Roof work across the Sunshine Coast.",
+ "services": [
+  {
+   "id": "reroof",
+   "title": "Re-roofs",
+   "img": "1780445392484-5fb7d5610708",
+   "short": "Old roof off, new roof on.",
+   "long": "Full re-roofs for Sunshine Coast homes, including new roof installs like one customer's at Castaways Beach.",
+   "points": [
+    "New roofs",
+    "Roof installation",
+    "Watertight finish"
+   ]
+  },
+  {
+   "id": "gutters",
+   "title": "Gutters",
+   "img": "1779941373840-a93f6e0d5db0",
+   "short": "Gutters that carry the rain away.",
+   "long": "Gutter work as part of the roofing jobs Saltwater Roofing takes on.",
+   "points": [
+    "Gutter replacement",
+    "Clean lines",
+    "Tidy site"
+   ]
+  },
+  {
+   "id": "rescrew",
+   "title": "Roof re-screws",
+   "img": "1787672357715-46d73872fe79",
+   "short": "Loose screws tightened and replaced.",
+   "long": "Roof re-screws to keep metal sheets fixed down through storm season.",
+   "points": [
+    "Metal roofs",
+    "Storm prep",
+    "Leak prevention"
+   ]
+  },
+  {
+   "id": "insurance",
+   "title": "Insurance & storm work",
+   "img": "1635424824849-1b09bdcc55b1",
+   "short": "Help after hail and storms.",
+   "long": "Insurance work, including roofs repaired after hailstorms. One customer says the roof stayed watertight through heavy rain afterwards.",
+   "points": [
+    "Hail damage",
+    "Storm repairs",
+    "Insurance jobs"
+   ]
+  },
+  {
+   "id": "inspect",
+   "title": "Roof inspections",
+   "img": "1763665814485-a0a1b6f51ed7",
+   "short": "Know what your roof needs.",
+   "long": "Roof inspections so you know where things stand before any work starts.",
+   "points": [
+    "Honest advice",
+    "Free quotes",
+    "No obligation"
+   ]
+  }
+ ],
+ "whyHead": "Why the Coast calls Saltwater",
+ "whyText": "Saltwater Roofing has 4.9 stars from 56 Google reviews. Customers mention timely, professional crews, quality work, good communication and follow-up support after the job.",
+ "why": [
+  "4.9★ from 56 reviews",
+  "Locally owned",
+  "Great communication",
+  "Follow-up support"
+ ],
+ "galleryHead": "On the tools",
+ "gallerySub": "Metal, tiles, gutters and flashings.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Across the Sunshine Coast and surrounds, from a base in Doonan."
+  ],
+  [
+   "Are quotes free?",
+   "Yes, quotes are free and no-obligation."
+  ],
+  [
+   "Do you do insurance work?",
+   "Yes, including storm and hail damage."
+  ],
+  [
+   "What are your hours?",
+   "Monday to Saturday, 7am to 3:30pm. Closed Sunday."
+  ]
+ ],
+ "aboutHead": "About Saltwater Roofing",
+ "aboutSub": "Locally owned roofers in Doonan, QLD.",
+ "aboutParas": [
+  "Saltwater Roofing is a locally owned and operated roofing company based on Valley Drive in Doonan, on the Sunshine Coast.",
+  "The crew does re-roofs, gutters, roof re-screws, inspections and insurance work, and offers free, no-obligation quotes.",
+  "Customers name Zeke, Hayden and Liam, and describe the crews as professional, respectful and great to deal with. Call 0410 894 962."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Local",
+   "Locally owned and operated."
+  ],
+  [
+   "Professional",
+   "Timely, respectful crews."
+  ],
+  [
+   "Supported",
+   "Follow-up after the job."
+  ]
+ ],
+ "contactHead": "Get a free roofing quote",
+ "contactSub": "Tell us about the roof. Or call 0410 894 962.",
+ "bandText": "Roof due for some attention?",
+ "footerBlurb": "Locally owned roofers in Doonan, working across the Sunshine Coast.",
+ "hours": [
+  [
+   "Mon – Sat",
+   "7:00am – 3:30pm"
+  ],
+  [
+   "Sunday",
+   "Closed"
+  ]
+ ],
+ "rating": 4.9,
+ "reviewCount": 56,
+ "ratingSource": "Google",
+ "reviews": [
+  {
+   "text": "Thank god we used the Professional an Friendly Saltwater Roofing Team.",
+   "who": "Norm K.",
+   "src": "Google"
+  },
+  {
+   "text": "I couldn't be happier with the roofing work done on my house.",
+   "who": "Deryck C.",
+   "src": "Google"
+  },
+  {
+   "text": "Zeke and his team were so great to deal with!",
+   "who": "Emma K.",
+   "src": "Google"
+  },
+  {
+   "text": "The quality of the work was excellent and the follow up support...",
+   "who": "Dana T.",
+   "src": "Google"
+  },
+  {
+   "text": "The guys were really good, very respectful and polite and even played great music.",
+   "who": "Andrew R.",
+   "src": "Google"
+  },
+  {
+   "text": "Saltwater Roofing did a great job installing our new roof at Castaways Beach.",
+   "who": "Trevor J.",
+   "src": "Google"
+  }
+ ],
+ "theme": {
+  "radius": "14px",
+  "btnRadius": "999px",
+  "h1max": "70px",
+  "logoRadius": 999,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "700",
+  "icon": "house",
+  "fontsQuery": "family=Sora:wght@500;700&family=Nunito+Sans:wght@400;600;700",
+  "headFont": "'Sora',system-ui,sans-serif",
+  "bodyFont": "'Nunito Sans',system-ui,sans-serif",
+  "bg": "#F5F8F8",
+  "surface": "#E2EEEE",
+  "ink": "#0E2629",
+  "muted": "#506A6D",
+  "line": "#CFE0E0",
+  "brand": "#0F5E66",
+  "brand2": "#0A454B",
+  "accent": "#F0B45B",
+  "onAccent": "#2A1A00",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#0E2629",
+  "overlay": "rgba(6,40,44,.55)",
+  "footBg": "#082F33",
+  "footInk": "#9EBDBF",
+  "footHead": "#F0B45B",
+  "logoBg": "#0F5E66",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "center",
+   "hero": "editorial",
+   "stats": "ticker",
+   "services": "side",
+   "why": "band",
+   "gallery": "strip",
+   "reviews": "slider",
+   "hours": "mapbg",
+   "cta": "dark",
+   "footer": "simple",
+   "pagehead": "image",
+   "decor": "lines",
+   "btn": "flat",
+   "order": "E",
+   "eyebrow": true
+  },
+  "hero": "editorial"
+ },
+ "phoneIntl": "+61410894962"
+}
