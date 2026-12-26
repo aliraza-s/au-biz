@@ -1,0 +1,272 @@
+{
+ "ctaLabel": "Book a clean",
+ "formExtra": [
+  [
+   "Carpets, rugs, couches, tiles or end of lease?",
+   "jobtype"
+  ]
+ ],
+ "slug": "rgp-carpet-cleaning-traralgon",
+ "name": "RGP Carpet Cleaning",
+ "short": "RGP Carpet Cleaning",
+ "schemaType": "HomeAndConstructionBusiness",
+ "tag": "Carpet cleaning · Latrobe Valley VIC",
+ "formHead": "Tell us what needs cleaning",
+ "formButton": "Send to RGP Carpet Cleaning",
+ "reviewsHead": "What Latrobe Valley locals say",
+ "reviewsSub": "From Google reviews.",
+ "suburb": "Traralgon",
+ "state": "VIC",
+ "postcode": "3844",
+ "phone": "0487 790 377",
+ "phoneIntl": "+61487790377",
+ "topline": "Carpet, tile & upholstery cleaning in the Latrobe Valley · 7 days · 0487 790 377",
+ "addressLine": "Traralgon VIC 3844",
+ "street": "",
+ "area": "Traralgon and the Latrobe Valley",
+ "areaShort": "Latrobe Valley",
+ "areaText": "RGP Carpet Cleaning works across Traralgon, Newborough and the Latrobe Valley. Call or text Ryan on 0487 790 377 to book.",
+ "mapQuery": "Traralgon VIC 3844",
+ "seoTitle": "Carpet Cleaning Traralgon & Latrobe Valley | RGP Carpet Cleaning",
+ "metaDesc": "RGP Carpet Cleaning: residential and commercial carpet cleaning, rugs, upholstery, tile and grout and end-of-lease cleans across Traralgon and the Latrobe Valley. Call 0487 790 377.",
+ "ownerOrUs": "Ryan at RGP",
+ "badge": [
+  "Carpet cleaning",
+  "Latrobe Valley VIC"
+ ],
+ "hero": {
+  "title": "Old carpets, brought back to life.",
+  "titleHtml": "Old carpets,<br><em>brought back to life.</em>",
+  "lede": "Residential and commercial carpet cleaning across Traralgon and the Latrobe Valley. Carpets, rugs, couches, tiles and grout, and end-of-lease cleans.",
+  "trust": [
+   "Homes & businesses",
+   "End-of-lease cleans",
+   "Open 7 days"
+  ]
+ },
+ "images": {
+  "hero": "1527515637462-cff94eecc1ac",
+  "heroAlt": "Carpet being cleaned",
+  "about": "1742483359033-13315b247c74",
+  "about2": "1686178827149-6d55c72d81df",
+  "aboutAlt": "Cleaning carpet and upholstery",
+  "gallery": [
+   "1600166898405-da9535204843",
+   "1534889156217-d643df14f14a",
+   "1774578342476-64792463751d",
+   "1580256081112-e49377338b7f",
+   "1781637590564-01c65dbf2039",
+   "1549637642-90187f64f420"
+  ]
+ },
+ "servicesHead": "Cleaning services",
+ "servicesSub": "Carpets, rugs, couches and tiles.",
+ "services": [
+  {
+   "id": "carpet",
+   "title": "Carpet cleaning",
+   "img": "1527515637462-cff94eecc1ac",
+   "short": "Deep cleans for tired carpets.",
+   "long": "Residential and commercial carpet cleaning. One customer says their very old carpets were brought back to life.",
+   "points": [
+    "Homes",
+    "Businesses",
+    "Stain treatment"
+   ]
+  },
+  {
+   "id": "lease",
+   "title": "End-of-lease cleans",
+   "img": "1774578342476-64792463751d",
+   "short": "Carpets ready for the inspection.",
+   "long": "End-of-lease carpet cleans for tenants and landlords moving out.",
+   "points": [
+    "Vacate cleans",
+    "Rentals",
+    "Easy booking"
+   ]
+  },
+  {
+   "id": "upholstery",
+   "title": "Couches & upholstery",
+   "img": "1686178827149-6d55c72d81df",
+   "short": "Couches and mattresses freshened up.",
+   "long": "Upholstery cleaning for couches and mattresses, mentioned by customers in their reviews.",
+   "points": [
+    "Couches",
+    "Mattresses",
+    "Fabric care"
+   ]
+  },
+  {
+   "id": "tiles",
+   "title": "Tile & grout cleaning",
+   "img": "1580256081112-e49377338b7f",
+   "short": "Grubby grout, cleaned up.",
+   "long": "Tile and grout cleaning, including tough jobs in houses that have sat empty for a long time.",
+   "points": [
+    "Tiles",
+    "Grout lines",
+    "Tough jobs"
+   ]
+  },
+  {
+   "id": "rugs",
+   "title": "Rug cleaning",
+   "img": "1534889156217-d643df14f14a",
+   "short": "Rugs cleaned with care.",
+   "long": "Rug cleaning alongside carpets, so the whole home smells and looks fresh.",
+   "points": [
+    "Rugs",
+    "Fresh finish",
+    "Careful handling"
+   ]
+  }
+ ],
+ "whyHead": "Why the Valley calls RGP",
+ "whyText": "Customers mention Ryan's great communication, turning up on time, great results and an easy process from start to finish, and plenty of them are repeat customers.",
+ "why": [
+  "Great communication",
+  "On time",
+  "Repeat customers",
+  "Open 7 days"
+ ],
+ "galleryHead": "Fresh results",
+ "gallerySub": "Carpets, rugs, couches and tiles.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Traralgon, Newborough and the Latrobe Valley."
+  ],
+  [
+   "Do you do end-of-lease cleans?",
+   "Yes, end-of-lease carpet cleaning is one of the main services."
+  ],
+  [
+   "Can you clean couches and tiles?",
+   "Yes, upholstery, tile and grout as well as carpets and rugs."
+  ],
+  [
+   "When can you come?",
+   "Bookings are available 7 days. Call or text 0487 790 377."
+  ]
+ ],
+ "aboutHead": "About RGP Carpet Cleaning",
+ "aboutSub": "Carpet cleaning in the Latrobe Valley, VIC.",
+ "aboutParas": [
+  "RGP Carpet Cleaning is a local carpet cleaning business in the Latrobe Valley, working out of Traralgon and Newborough.",
+  "Ryan cleans carpets, rugs, couches, mattresses, tiles and grout for homes and businesses, and does end-of-lease cleans.",
+  "Customers describe Ryan as professional, punctual and an absolute pleasure to deal with. Call or text 0487 790 377 to book."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "On time",
+   "Turns up when promised."
+  ],
+  [
+   "Clear",
+   "Great communication."
+  ],
+  [
+   "Thorough",
+   "Results that last."
+  ]
+ ],
+ "contactHead": "Book a carpet clean",
+ "contactSub": "Tell us what needs a clean. Or call or text 0487 790 377.",
+ "bandText": "Carpets looking tired?",
+ "footerBlurb": "Carpet, upholstery and tile cleaning across Traralgon and the Latrobe Valley.",
+ "hours": [
+  [
+   "Mon – Sun",
+   "Open 24 hours"
+  ],
+  [
+   "Bookings",
+   "Call or text 0487 790 377"
+  ]
+ ],
+ "facebook": "https://www.facebook.com/rgpcarpetcleaning/",
+ "reviews": [
+  {
+   "text": "Our very old horrible carpets, were brought back to life! Thanks mate.",
+   "who": "Tash B.",
+   "src": "Google"
+  },
+  {
+   "text": "Very professional, with great communication and arrived on time (which is rare for trades of any kind).",
+   "who": "Alice M.",
+   "src": "Google"
+  },
+  {
+   "text": "We couldn't be happier with the service from Ryan at RGP Carpet Cleaning!",
+   "who": "Beck C.",
+   "src": "Google"
+  },
+  {
+   "text": "I found Ryan to be an absolute pleasure to deal with.",
+   "who": "Bonny B.",
+   "src": "Google"
+  },
+  {
+   "text": "Absolutely amazing service! I'm a repeat customer!",
+   "who": "Hiedi W.",
+   "src": "Google"
+  },
+  {
+   "text": "Great results and an easy process from start to finish!",
+   "who": "Josey M.",
+   "src": "Google"
+  }
+ ],
+ "theme": {
+  "radius": "22px",
+  "btnRadius": "999px",
+  "h1max": "68px",
+  "logoRadius": 999,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "700",
+  "icon": "bubbles",
+  "fontsQuery": "family=Outfit:wght@500;700&family=Mulish:wght@400;600;700",
+  "headFont": "'Outfit',system-ui,sans-serif",
+  "bodyFont": "'Mulish',system-ui,sans-serif",
+  "bg": "#F4FAF9",
+  "surface": "#DDF1EE",
+  "ink": "#0C2624",
+  "muted": "#4B6A67",
+  "line": "#C8E4E0",
+  "brand": "#0E7C74",
+  "brand2": "#095C56",
+  "accent": "#B6D93B",
+  "onAccent": "#1D2600",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#0C2624",
+  "overlay": "rgba(4,40,37,.55)",
+  "footBg": "#062E2B",
+  "footInk": "#9CC3BF",
+  "footHead": "#B6D93B",
+  "logoBg": "#0E7C74",
+  "logoFg": "#B6D93B",
+  "layout": {
+   "nav": "stripe",
+   "hero": "overlay",
+   "stats": "ticker",
+   "services": "side",
+   "why": "stackimg",
+   "gallery": "bento",
+   "reviews": "slider",
+   "hours": "cards",
+   "cta": "card",
+   "footer": "grid",
+   "pagehead": "image",
+   "decor": "lines",
+   "btn": "shadow",
+   "order": "A",
+   "eyebrow": false
+  },
+  "hero": "overlay"
+ }
+}

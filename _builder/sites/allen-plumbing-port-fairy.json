@@ -1,0 +1,273 @@
+{
+ "ctaLabel": "Get a free quote",
+ "formExtra": [
+  [
+   "Hot water, leak, drain, gas heater or other?",
+   "jobtype"
+  ]
+ ],
+ "slug": "allen-plumbing-port-fairy",
+ "name": "Allen Plumbing",
+ "short": "Allen Plumbing",
+ "schemaType": "Plumber",
+ "tag": "Plumbers · Port Fairy VIC",
+ "formHead": "Tell us about the plumbing job",
+ "formButton": "Send to Allen Plumbing",
+ "reviewsHead": "What Port Fairy customers say",
+ "reviewsSub": "From Yellow Pages reviews.",
+ "suburb": "Port Fairy",
+ "state": "VIC",
+ "postcode": "3284",
+ "phone": "0418 104 917",
+ "phoneIntl": "+61418104917",
+ "topline": "Locally owned plumbers in Port Fairy since 1992 · Free estimates · 0418 104 917",
+ "addressLine": "10 Mariner Court, Port Fairy VIC 3284",
+ "street": "10 Mariner Court",
+ "area": "Port Fairy and surrounding areas",
+ "areaShort": "Port Fairy & surrounds",
+ "areaText": "Allen Plumbing is based on Mariner Court in Port Fairy and services Port Fairy and surrounding areas. Call 0418 104 917 to check your area.",
+ "mapQuery": "10 Mariner Court, Port Fairy VIC 3284",
+ "seoTitle": "Plumber in Port Fairy | Allen Plumbing",
+ "metaDesc": "Allen Plumbing: locally owned Port Fairy plumbers since 1992. Hot water, leaks, burst pipes, blocked drains, rainwater tanks and gas heater servicing. Free estimates on 0418 104 917.",
+ "ownerOrUs": "the Allen Plumbing team",
+ "badge": [
+  "Since 1992",
+  "Port Fairy VIC"
+ ],
+ "hero": {
+  "title": "Plumbing built for the coast.",
+  "titleHtml": "Plumbing built<br><em>for the coast.</em>",
+  "lede": "Locally owned plumbers with over 20 years' experience in Port Fairy's harsh coastal conditions. Hot water, leaks, drains, tanks and gas heaters for homes and businesses.",
+  "trust": [
+   "Locally owned",
+   "Since 1992",
+   "Free estimates"
+  ]
+ },
+ "images": {
+  "hero": "1749532125405-70950966b0e5",
+  "heroAlt": "Plumber working on pipes",
+  "about": "1772442198677-10c8e7b46a5f",
+  "about2": "1620653713380-7a34b773fef8",
+  "aboutAlt": "Plumber at work",
+  "gallery": [
+   "1768321918210-a775e4c88f08",
+   "1542013936693-884638332954",
+   "1761758674188-2b8e4c89c5e2",
+   "1768321913920-d3ac011e0683",
+   "1676210134188-4c05dd172f89",
+   "1676210133055-eab6ef033ce3"
+  ]
+ },
+ "servicesHead": "Plumbing services",
+ "servicesSub": "Homes and businesses around Port Fairy.",
+ "services": [
+  {
+   "id": "hotwater",
+   "title": "Hot water services",
+   "img": "1542013936693-884638332954",
+   "short": "Electric, gas and solar hot water.",
+   "long": "Hot water services in electric, gas and solar. One customer's 20-year-old rusted, leaking unit was replaced within hours.",
+   "points": [
+    "Electric & gas",
+    "Solar hot water",
+    "Fast replacements"
+   ]
+  },
+  {
+   "id": "leaks",
+   "title": "Leaks & burst pipes",
+   "img": "1768321918210-a775e4c88f08",
+   "short": "Taps, pipes and leaks fixed.",
+   "long": "Leaking or dripping taps, burst pipes and frozen pipes repaired.",
+   "points": [
+    "Dripping taps",
+    "Burst pipes",
+    "Frozen pipes"
+   ]
+  },
+  {
+   "id": "drains",
+   "title": "Blocked drains",
+   "img": "1768321913920-d3ac011e0683",
+   "short": "Drains flowing again.",
+   "long": "Blocked drains cleared, plus grease traps for businesses.",
+   "points": [
+    "Blocked drains",
+    "Grease traps",
+    "Commercial work"
+   ]
+  },
+  {
+   "id": "gas",
+   "title": "Gas heater servicing",
+   "img": "1761758674188-2b8e4c89c5e2",
+   "short": "Heaters serviced and tested.",
+   "long": "Gas heater servicing and carbon monoxide testing to keep winter heating safe.",
+   "points": [
+    "Heater servicing",
+    "CO testing",
+    "Peace of mind"
+   ]
+  },
+  {
+   "id": "tanks",
+   "title": "Rainwater tanks & water saving",
+   "img": "1676210134188-4c05dd172f89",
+   "short": "Tanks, filters and water-saving fittings.",
+   "long": "Rainwater tanks, water filters, water-saving devices and energy-saving options.",
+   "points": [
+    "Rainwater tanks",
+    "Water filters",
+    "Water saving"
+   ]
+  },
+  {
+   "id": "roof",
+   "title": "Roof & spouting leaks",
+   "img": "1676210133055-eab6ef033ce3",
+   "short": "Leaks from above sorted.",
+   "long": "Roof and spouting leaks repaired, built for the coastal weather.",
+   "points": [
+    "Spouting",
+    "Roof leaks",
+    "Coastal conditions"
+   ]
+  }
+ ],
+ "whyHead": "Why Port Fairy calls Allen",
+ "whyText": "Allen Plumbing is locally owned and has worked in Port Fairy's harsh coastal environment for over 20 years. Customers mention prompt, professional service, being kept informed and being quick to send someone out when needed.",
+ "why": [
+  "Locally owned",
+  "Since 1992",
+  "Free estimates",
+  "Homes & commercial"
+ ],
+ "galleryHead": "On the tools",
+ "gallerySub": "Pipes, taps and hot water.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Port Fairy and surrounding areas, from a base on Mariner Court."
+  ],
+  [
+   "Are estimates free?",
+   "Yes, estimates are free."
+  ],
+  [
+   "Do you do commercial work?",
+   "Yes, domestic, residential and commercial plumbing."
+  ],
+  [
+   "Can you service my gas heater?",
+   "Yes, including carbon monoxide testing."
+  ]
+ ],
+ "aboutHead": "About Allen Plumbing",
+ "aboutSub": "Locally owned plumbers in Port Fairy, VIC.",
+ "aboutParas": [
+  "Allen Plumbing is a locally owned plumbing business based on Mariner Court in Port Fairy, established in 1992.",
+  "With over 20 years of experience in the harsh coastal environment, the team handles domestic, residential and commercial plumbing: hot water, leaks and burst pipes, blocked drains, rainwater tanks, gas heater servicing and roof and spouting leaks.",
+  "Customers describe the service as prompt, efficient and professional. Call 0418 104 917 for a free estimate."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Local",
+   "Locally owned in Port Fairy."
+  ],
+  [
+   "Prompt",
+   "Quick to send someone out."
+  ],
+  [
+   "Informed",
+   "Kept in the loop all the way."
+  ]
+ ],
+ "contactHead": "Get a free plumbing estimate",
+ "contactSub": "Tell us what's going on. Or call 0418 104 917.",
+ "bandText": "Leak, drip or no hot water?",
+ "footerBlurb": "Locally owned plumbers in Port Fairy since 1992.",
+ "hours": [
+  [
+   "Bookings",
+   "Call 0418 104 917"
+  ],
+  [
+   "Estimates",
+   "Free estimates"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Our 20 year old hot water service was rusted and leaking. Prompt, professional service.",
+   "who": "Michael D.",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Did a great job and were very pleasant. Kept us informed all the way.",
+   "who": "Ian",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "I always use Allen plumbing as they are prompt and efficient.",
+   "who": "Yellow Pages reviewer",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "They are quick to send someone out when needed.",
+   "who": "Dame P.",
+   "src": "Yellow Pages"
+  }
+ ],
+ "theme": {
+  "radius": "4px",
+  "btnRadius": "4px",
+  "h1max": "64px",
+  "logoRadius": 4,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "800",
+  "icon": "drop",
+  "fontsQuery": "family=Manrope:wght@600;800&family=Source+Serif+4:wght@400;600",
+  "headFont": "'Manrope',system-ui,sans-serif",
+  "bodyFont": "'Source Serif 4',Georgia,serif",
+  "bg": "#F7F9FB",
+  "surface": "#E3EBF3",
+  "ink": "#0F1E2E",
+  "muted": "#4E6073",
+  "line": "#D2DEE9",
+  "brand": "#173F66",
+  "brand2": "#0F2D4A",
+  "accent": "#F07457",
+  "onAccent": "#FFFFFF",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#173F66",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(8,26,44,.58)",
+  "footBg": "#0B2036",
+  "footInk": "#9FB4C8",
+  "footHead": "#F07457",
+  "logoBg": "#F07457",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "pill",
+   "hero": "frame",
+   "stats": "none",
+   "services": "bento",
+   "why": "band",
+   "gallery": "strip",
+   "reviews": "light",
+   "hours": "mapbg",
+   "cta": "dark",
+   "footer": "simple",
+   "pagehead": "solid",
+   "decor": "grid",
+   "btn": "flat",
+   "order": "F",
+   "eyebrow": true
+  },
+  "hero": "frame"
+ }
+}

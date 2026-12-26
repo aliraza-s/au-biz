@@ -1,0 +1,270 @@
+{
+ "ctaLabel": "Get a moving quote",
+ "formExtra": [
+  [
+   "Moving from / to?",
+   "route"
+  ],
+  [
+   "Moving date?",
+   "date"
+  ]
+ ],
+ "slug": "beaman-removals-dorrigo",
+ "name": "Beaman Removals",
+ "short": "Beaman Removals",
+ "schemaType": "MovingCompany",
+ "tag": "Removalists · Dorrigo NSW",
+ "formHead": "Tell us about your move",
+ "formButton": "Send to Beaman Removals",
+ "reviewsHead": "What our movers say",
+ "reviewsSub": "Excerpts from Google and Yellow Pages reviews.",
+ "suburb": "Dorrigo",
+ "state": "NSW",
+ "postcode": "2453",
+ "phone": "0427 485 544",
+ "phoneIntl": "+61427485544",
+ "topline": "Local furniture removalists in Dorrigo · 5★ from 8 Google reviews · 0427 485 544",
+ "addressLine": "3 Bielsdown Street, Dorrigo NSW 2453",
+ "street": "3 Bielsdown Street",
+ "area": "Dorrigo and the Mid North Coast",
+ "areaShort": "Dorrigo & surrounds",
+ "areaText": "Beaman Removals is based on Bielsdown Street in Dorrigo. Call Dan on 0427 485 544 to talk about your move.",
+ "mapQuery": "3 Bielsdown Street, Dorrigo NSW 2453",
+ "seoTitle": "Removalist in Dorrigo | Beaman Removals",
+ "metaDesc": "Beaman Removals: local furniture removalists in Dorrigo NSW. Careful house moves, 5★ from 8 Google reviews. Call Dan on 0427 485 544.",
+ "ownerOrUs": "Dan and the Beaman crew",
+ "badge": [
+  "5★ from 8 reviews",
+  "Dorrigo NSW"
+ ],
+ "hero": {
+  "title": "Moving day, handled with care.",
+  "titleHtml": "Moving day,<br><em>handled with care.</em>",
+  "lede": "Local furniture removalists from Dorrigo. Dan and the crew look after your belongings from the first phone call to the last box, rain or shine.",
+  "trust": [
+   "5★ from 8 reviews",
+   "Locally based",
+   "Repeat customers"
+  ]
+ },
+ "images": {
+  "hero": "1758523670991-ee93bc48d81d",
+  "heroAlt": "Movers carrying furniture to a truck",
+  "about": "1580674285054-bed31e145f59",
+  "about2": "1663625318264-695d2d04f11a",
+  "aboutAlt": "Removalists loading a truck",
+  "gallery": [
+   "1776885008664-68b2988373e6",
+   "1769972557854-7eae6f95585b",
+   "1757837593538-b4a8654132f1",
+   "1620455800201-7f00aeef12ed",
+   "1586781383963-8e66f88077ec",
+   "1714647211902-bb711d643a17"
+  ]
+ },
+ "servicesHead": "Removal services",
+ "servicesSub": "Furniture moves from Dorrigo.",
+ "services": [
+  {
+   "id": "house",
+   "title": "House moves",
+   "img": "1758523670991-ee93bc48d81d",
+   "short": "Your whole home, moved.",
+   "long": "Full house moves for Dorrigo locals. One customer says they couldn't have asked for a more professional team, even in rain, slush and mud.",
+   "points": [
+    "Whole homes",
+    "Loading & unloading",
+    "Weather-ready crew"
+   ]
+  },
+  {
+   "id": "furniture",
+   "title": "Furniture removals",
+   "img": "1757837593538-b4a8654132f1",
+   "short": "Big pieces, moved carefully.",
+   "long": "Furniture moving with care. One customer says there were no scratches and nothing broken, with a lot of care taken.",
+   "points": [
+    "Careful handling",
+    "No scratches",
+    "Heavy items"
+   ]
+  },
+  {
+   "id": "local",
+   "title": "Local moves",
+   "img": "1776885008664-68b2988373e6",
+   "short": "Moving around the district.",
+   "long": "Moves around Dorrigo and the district, with customers who come back again for their next move.",
+   "points": [
+    "Local moves",
+    "Repeat customers",
+    "Friendly crew"
+   ]
+  },
+  {
+   "id": "fragile",
+   "title": "Fragile & precious items",
+   "img": "1586781383963-8e66f88077ec",
+   "short": "Respect for your belongings.",
+   "long": "Customers describe Dan as attentive, thorough, professional and respectful of their belongings.",
+   "points": [
+    "Attentive",
+    "Thorough",
+    "Respectful"
+   ]
+  }
+ ],
+ "whyHead": "Why locals book Beaman",
+ "whyText": "Beaman Removals has 5 stars from 8 Google reviews. Customers mention Dan going the extra mile, careful handling with nothing broken, and a professional crew from the first phone call to moving day.",
+ "why": [
+  "5★ from 8 reviews",
+  "Careful handling",
+  "Goes the extra mile",
+  "Local to Dorrigo"
+ ],
+ "galleryHead": "On the move",
+ "gallerySub": "Trucks, boxes and furniture.",
+ "faq": [
+  [
+   "Where are you based?",
+   "At 3 Bielsdown Street, Dorrigo NSW."
+  ],
+  [
+   "How do I get a quote?",
+   "Call Dan on 0427 485 544 or send the form."
+  ],
+  [
+   "What are your hours?",
+   "Monday to Friday 8am to 6pm, Sunday 9am to 3pm. Closed Saturday."
+  ],
+  [
+   "Will my furniture be looked after?",
+   "Customers say nothing was scratched or broken and a lot of care was taken."
+  ]
+ ],
+ "aboutHead": "About Beaman Removals",
+ "aboutSub": "Furniture removalists in Dorrigo, NSW.",
+ "aboutParas": [
+  "Beaman Removals is a furniture removal business based on Bielsdown Street in Dorrigo, on the NSW Mid North Coast.",
+  "Dan and the crew handle house and furniture moves, and many customers have used them more than once.",
+  "Reviews describe Dan as kind and courteous, always going the extra mile. Call 0427 485 544 to talk about your move."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Careful",
+   "No scratches, nothing broken."
+  ],
+  [
+   "Friendly",
+   "Kind and courteous crew."
+  ],
+  [
+   "Reliable",
+   "First call to moving day."
+  ]
+ ],
+ "contactHead": "Get a moving quote",
+ "contactSub": "Tell us where and when. Or call Dan on 0427 485 544.",
+ "bandText": "Got a move coming up?",
+ "footerBlurb": "Local furniture removalists based in Dorrigo, NSW.",
+ "hours": [
+  [
+   "Mon – Fri",
+   "8:00am – 6:00pm"
+  ],
+  [
+   "Saturday",
+   "Closed"
+  ],
+  [
+   "Sunday",
+   "9:00am – 3:00pm"
+  ]
+ ],
+ "rating": 5,
+ "reviewCount": 8,
+ "ratingSource": "Google",
+ "reviews": [
+  {
+   "text": "From the first phone call to moving day, Dan and Josh were amazing. Cannot fault these guys.",
+   "who": "Tracey G.",
+   "src": "Google"
+  },
+  {
+   "text": "We couldn't have asked for a more professional team to help with our move.",
+   "who": "Clare B.",
+   "src": "Google"
+  },
+  {
+   "text": "No scratches or anything broken of my belongings, a lot of care taken.",
+   "who": "David F.",
+   "src": "Google"
+  },
+  {
+   "text": "If you want a business that is attentive, thorough, professional and respectful of your belongings then Dan is the man.",
+   "who": "Wayne N.",
+   "src": "Google"
+  },
+  {
+   "text": "Have had the best experience in moving by choosing to go with Beaman Removals.",
+   "who": "Deborah A.",
+   "src": "Google"
+  },
+  {
+   "text": "Dan is always kind and courteous, going the extra mile.",
+   "who": "Deb",
+   "src": "Yellow Pages"
+  }
+ ],
+ "theme": {
+  "radius": "18px",
+  "btnRadius": "12px",
+  "h1max": "72px",
+  "logoRadius": 14,
+  "headTrack": "-0.03em",
+  "headExtra": "",
+  "headWeight": "800",
+  "icon": "truck",
+  "fontsQuery": "family=Bricolage+Grotesque:wght@600;800&family=Inter:wght@400;600;700",
+  "headFont": "'Bricolage Grotesque',system-ui,sans-serif",
+  "bodyFont": "'Inter',system-ui,sans-serif",
+  "bg": "#F6F7F2",
+  "surface": "#E6ECDF",
+  "ink": "#17231A",
+  "muted": "#56665A",
+  "line": "#D3DDCC",
+  "brand": "#2F5D3A",
+  "brand2": "#21442A",
+  "accent": "#D9692B",
+  "onAccent": "#FFFFFF",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#F6F7F2",
+  "headerInk": "#17231A",
+  "overlay": "rgba(14,32,18,.55)",
+  "footBg": "#14261A",
+  "footInk": "#A9BDAE",
+  "footHead": "#F0A06E",
+  "logoBg": "#D9692B",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "center",
+   "hero": "stack",
+   "stats": "pills",
+   "services": "tiles",
+   "why": "dark",
+   "gallery": "tilt",
+   "reviews": "cards",
+   "hours": "grid",
+   "cta": "band",
+   "footer": "grid",
+   "pagehead": "image",
+   "decor": "blob",
+   "btn": "arrow",
+   "order": "B",
+   "eyebrow": false
+  },
+  "hero": "stack"
+ }
+}

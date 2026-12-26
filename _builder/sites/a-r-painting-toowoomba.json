@@ -1,0 +1,286 @@
+{
+ "ctaLabel": "Get a free quote",
+ "formExtra": [
+  [
+   "Inside, outside, roof or wallpaper?",
+   "jobtype"
+  ]
+ ],
+ "slug": "a-r-painting-toowoomba",
+ "name": "A & R Painting",
+ "short": "A & R Painting",
+ "schemaType": "HousePainter",
+ "tag": "Painters · Toowoomba QLD",
+ "formHead": "Tell us about your paint job",
+ "formButton": "Send to A & R Painting",
+ "reviewsHead": "What Toowoomba customers say",
+ "reviewsSub": "Excerpts from Localsearch reviews.",
+ "suburb": "Hodgson Vale",
+ "state": "QLD",
+ "postcode": "4352",
+ "phone": "0458 001 925",
+ "phoneIntl": "+61458001925",
+ "topline": "Dulux Accredited painters in Toowoomba · 5★ from 9 Localsearch reviews · 0458 001 925",
+ "addressLine": "Hodgson Vale, Toowoomba QLD 4352",
+ "street": "",
+ "area": "Toowoomba and surrounds",
+ "areaShort": "Toowoomba",
+ "areaText": "A & R Painting is based in Hodgson Vale and paints homes and businesses around Toowoomba. Call 0458 001 925 to check your area.",
+ "mapQuery": "Hodgson Vale QLD 4352",
+ "seoTitle": "Painters in Toowoomba | A & R Painting, Hodgson Vale",
+ "metaDesc": "A & R Painting: Dulux Accredited painters in Toowoomba for interior, exterior, roof and decorative painting, wallpaper and mould removal. Free quotes on 0458 001 925.",
+ "ownerOrUs": "Brendan and the A & R team",
+ "badge": [
+  "5★ from 9 reviews",
+  "Toowoomba QLD"
+ ],
+ "hero": {
+  "title": "Paintwork Toowoomba can be proud of.",
+  "titleHtml": "Paintwork Toowoomba<br><em>can be proud of.</em>",
+  "lede": "Dulux Accredited painters for homes and businesses. Interior and exterior painting, roofs, decorative finishes, wallpaper and mould removal, with free quotes.",
+  "trust": [
+   "5★ from 9 reviews",
+   "Dulux Accredited",
+   "Free quotes"
+  ]
+ },
+ "images": {
+  "hero": "1742900280864-bcc27353ceba",
+  "heroAlt": "Painter rolling a fresh coat on a wall",
+  "about": "1564078516393-cf04bd966897",
+  "about2": "1745665777586-09381ba528d6",
+  "aboutAlt": "Painter at work",
+  "gallery": [
+   "1693985120993-e9b203ce7631",
+   "1679018179962-06922435f6bc",
+   "1776269077163-e26abbc6189d",
+   "1562259949-e8e7689d7828",
+   "1770941633927-b7a15557e0e1",
+   "1580587771525-78b9dba3b914"
+  ]
+ },
+ "servicesHead": "Painting services",
+ "servicesSub": "Inside, outside and up on the roof.",
+ "services": [
+  {
+   "id": "interior",
+   "title": "Interior painting",
+   "img": "1564078516393-cf04bd966897",
+   "short": "Walls, ceilings and trims done properly.",
+   "long": "Internal painting for homes, with careful prep before any paint goes on. One customer says the attention to detail from prep to finish was first class.",
+   "points": [
+    "Walls & ceilings",
+    "Doors & trims",
+    "Careful prep"
+   ]
+  },
+  {
+   "id": "exterior",
+   "title": "Exterior painting",
+   "img": "1742900280864-bcc27353ceba",
+   "short": "A fresh face for the whole house.",
+   "long": "External painting for Toowoomba homes. One customer says Brendan and the crew did a wonderful job on their house through some very trying weather.",
+   "points": [
+    "Weatherboards & render",
+    "Eaves & fascias",
+    "Tidy finish"
+   ]
+  },
+  {
+   "id": "roof",
+   "title": "Roof painting",
+   "img": "1580587771525-78b9dba3b914",
+   "short": "Roofs brought back to life.",
+   "long": "Roof painting as part of the full range of work A & R Painting takes on.",
+   "points": [
+    "Roof painting",
+    "Free quotes",
+    "Homes & businesses"
+   ]
+  },
+  {
+   "id": "decorative",
+   "title": "Decorative finishes & wallpaper",
+   "img": "1745665777586-09381ba528d6",
+   "short": "Feature finishes and wallpaper.",
+   "long": "Decorative finishing and wallpaper installations for rooms that need something special.",
+   "points": [
+    "Decorative finishes",
+    "Wallpaper installs",
+    "Feature walls"
+   ]
+  },
+  {
+   "id": "mould",
+   "title": "Mould removal",
+   "img": "1693985120993-e9b203ce7631",
+   "short": "Mould treated before repainting.",
+   "long": "Mould removal so new paint goes onto a clean surface.",
+   "points": [
+    "Mould removal",
+    "Surface prep",
+    "Clean finish"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Business & industrial painting",
+   "img": "1776269077163-e26abbc6189d",
+   "short": "Painting for businesses too.",
+   "long": "Painting for businesses and industrial jobs as well as homes.",
+   "points": [
+    "Business painting",
+    "Industrial painting",
+    "Free quotes"
+   ]
+  }
+ ],
+ "whyHead": "Why Toowoomba calls A & R",
+ "whyText": "A & R Painting has 5 stars from 9 Localsearch reviews. Customers mention professional service from start to finish, first-class attention to detail and a high-quality, honest job at a reasonable price.",
+ "why": [
+  "5★ from 9 reviews",
+  "Dulux Accredited",
+  "Accredited & insured",
+  "Free quotes"
+ ],
+ "galleryHead": "Fresh coats",
+ "gallerySub": "Interiors, exteriors and finishes.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Around Toowoomba, from a base in Hodgson Vale."
+  ],
+  [
+   "Are quotes free?",
+   "Yes, quotes are free."
+  ],
+  [
+   "Do you paint businesses?",
+   "Yes, homes, businesses and industrial jobs."
+  ],
+  [
+   "Do you hang wallpaper?",
+   "Yes, wallpaper installations and decorative finishes."
+  ]
+ ],
+ "aboutHead": "About A & R Painting",
+ "aboutSub": "Painters in Hodgson Vale, Toowoomba.",
+ "aboutParas": [
+  "A & R Painting is a painting business based in Hodgson Vale, on the edge of Toowoomba, that has been trading for over a decade.",
+  "The team does interior and exterior painting, roof painting, decorative finishes, wallpaper, mould removal and business and industrial work. They are Dulux Accredited painters, accredited and insured.",
+  "Customers name Brendan and his team, and describe them as professional, punctual and friendly. Call 0458 001 925 for a free quote."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Prep first",
+   "Attention to detail from prep to finish."
+  ],
+  [
+   "Professional",
+   "Start to finish, on time."
+  ],
+  [
+   "Honest",
+   "Quality work at a fair price."
+  ]
+ ],
+ "contactHead": "Get a free painting quote",
+ "contactSub": "Tell us about the job. Or call 0458 001 925.",
+ "bandText": "Ready for a fresh coat?",
+ "footerBlurb": "Dulux Accredited painters in Hodgson Vale, working across Toowoomba.",
+ "hours": [
+  [
+   "Bookings",
+   "Call 0458 001 925"
+  ],
+  [
+   "Quotes",
+   "Free quotes"
+  ]
+ ],
+ "rating": 5,
+ "reviewCount": 9,
+ "ratingSource": "Localsearch",
+ "reviews": [
+  {
+   "text": "From the very beginning of the project to the end I was so impressed by how professional this company has been.",
+   "who": "Donna L.",
+   "src": "Localsearch"
+  },
+  {
+   "text": "The attention to detail throughout (from prep to finish) was first class.",
+   "who": "Nicolette",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Brendan and crew have done a wonderful job painting our house through some very trying weather.",
+   "who": "Amanda G.",
+   "src": "Localsearch"
+  },
+  {
+   "text": "We are extremely happy with the tremendous quality of the work and finish.",
+   "who": "David & Carol A.",
+   "src": "Localsearch"
+  },
+  {
+   "text": "These guys really do care about doing a great job.",
+   "who": "Debra B.",
+   "src": "Localsearch"
+  },
+  {
+   "text": "They delivered top quality service, very quick and at such reasonable price too.",
+   "who": "Sam G.",
+   "src": "Localsearch"
+  }
+ ],
+ "theme": {
+  "radius": "6px",
+  "btnRadius": "6px",
+  "h1max": "66px",
+  "logoRadius": 8,
+  "headTrack": "-0.01em",
+  "headExtra": "",
+  "headWeight": "700",
+  "icon": "roller",
+  "fontsQuery": "family=Bitter:wght@500;700&family=Karla:wght@400;600;700",
+  "headFont": "'Bitter',Georgia,serif",
+  "bodyFont": "'Karla',system-ui,sans-serif",
+  "bg": "#FBF8F4",
+  "surface": "#F1E9F0",
+  "ink": "#24152A",
+  "muted": "#6A5A70",
+  "line": "#E4D6E2",
+  "brand": "#5B2A6E",
+  "brand2": "#431E52",
+  "accent": "#E8B23A",
+  "onAccent": "#2B1B00",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#24152A",
+  "overlay": "rgba(36,14,44,.55)",
+  "footBg": "#2A1433",
+  "footInk": "#C9B6CF",
+  "footHead": "#E8B23A",
+  "logoBg": "#5B2A6E",
+  "logoFg": "#E8B23A",
+  "layout": {
+   "nav": "split",
+   "hero": "mosaic",
+   "stats": "strip",
+   "services": "list",
+   "why": "splitR",
+   "gallery": "grid",
+   "reviews": "featured",
+   "hours": "cards",
+   "cta": "card",
+   "footer": "bold",
+   "pagehead": "light",
+   "decor": "dots",
+   "btn": "shadow",
+   "order": "C",
+   "eyebrow": true
+  },
+  "hero": "mosaic"
+ }
+}
