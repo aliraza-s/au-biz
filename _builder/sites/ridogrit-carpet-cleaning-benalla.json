@@ -1,0 +1,286 @@
+{
+ "ctaLabel": "Book a clean",
+ "formExtra": [
+  [
+   "How many rooms, and any stains?",
+   "jobtype"
+  ]
+ ],
+ "slug": "ridogrit-carpet-cleaning-benalla",
+ "name": "Ridogrit Carpet Cleaning",
+ "short": "Ridogrit",
+ "schemaType": "LocalBusiness",
+ "tag": "Carpet cleaning · Benalla VIC",
+ "formHead": "Tell Don about your carpets",
+ "formButton": "Send to Ridogrit",
+ "reviewsHead": "What Benalla says about Don & Ange",
+ "reviewsSub": "From Yellow Pages reviews.",
+ "suburb": "Benalla",
+ "state": "VIC",
+ "postcode": "3672",
+ "phone": "0438 623 314",
+ "phoneIntl": "+61438623314",
+ "topline": "Locally owned steam carpet cleaning in Benalla · Any carpet, any stain · 0438 623 314",
+ "addressLine": "Benalla VIC 3672",
+ "street": "",
+ "area": "Benalla and surrounding areas",
+ "areaShort": "Benalla & surrounds",
+ "areaText": "Ridogrit Carpet Cleaning is based in Benalla and services Benalla and surrounding areas. Call Don on 0438 623 314 to check your area.",
+ "mapQuery": "Benalla VIC 3672",
+ "seoTitle": "Carpet Cleaning in Benalla | Ridogrit Carpet Cleaning",
+ "metaDesc": "Ridogrit Carpet Cleaning: locally owned steam carpet cleaning in Benalla. Homes, offices and rental properties, stain and odour removal, 1 room or a whole house. Call Don on 0438 623 314.",
+ "ownerOrUs": "Don",
+ "badge": [
+  "Locally owned",
+  "Benalla VIC"
+ ],
+ "hero": {
+  "title": "Bring your carpets back to life.",
+  "titleHtml": "Bring your carpets<br><em>back to life.</em>",
+  "lede": "Locally owned and operated steam carpet cleaning in Benalla. Any carpet, any stain, from one room to the whole house, using only the best quality products.",
+  "trust": [
+   "Locally owned",
+   "Any carpet, any stain",
+   "Rentals welcome"
+  ]
+ },
+ "images": {
+  "hero": "1527515637462-cff94eecc1ac",
+  "heroAlt": "Carpet being steam cleaned",
+  "about": "1742483359033-13315b247c74",
+  "about2": "1686178827149-6d55c72d81df",
+  "aboutAlt": "Freshly cleaned carpet",
+  "gallery": [
+   "1781637590564-01c65dbf2039",
+   "1600166898405-da9535204843",
+   "1534889156217-d643df14f14a",
+   "1580256081112-e49377338b7f",
+   "1774578342476-64792463751d",
+   "1549637642-90187f64f420"
+  ]
+ },
+ "servicesHead": "Cleaning services",
+ "servicesSub": "Homes, offices and rentals around Benalla.",
+ "services": [
+  {
+   "id": "steam",
+   "title": "Steam carpet cleaning",
+   "img": "1527515637462-cff94eecc1ac",
+   "short": "Deep steam clean for every room.",
+   "long": "Steam carpet cleaning with only the best quality products. There's no limit on the rooms: one room or a whole house.",
+   "points": [
+    "1 room or whole house",
+    "Quality products",
+    "Left almost dry"
+   ]
+  },
+  {
+   "id": "stains",
+   "title": "Stain & odour removal",
+   "img": "1600166898405-da9535204843",
+   "short": "Any carpet, any stain.",
+   "long": "Stubborn stains and odours lifted. Customers say their carpets look brand new.",
+   "points": [
+    "Stubborn stains",
+    "Odours",
+    "Looks like new"
+   ]
+  },
+  {
+   "id": "rental",
+   "title": "Rental & end-of-lease carpets",
+   "img": "1742483359033-13315b247c74",
+   "short": "All types of rental properties.",
+   "long": "All types of rental properties, with or without power.",
+   "points": [
+    "Rentals",
+    "With or without power",
+    "Any size"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Office & commercial",
+   "img": "1686178827149-6d55c72d81df",
+   "short": "Offices and commercial carpets.",
+   "long": "Residential and commercial carpet cleaning, including offices.",
+   "points": [
+    "Offices",
+    "Commercial",
+    "Residential"
+   ]
+  },
+  {
+   "id": "rugs",
+   "title": "Rugs & mats",
+   "img": "1534889156217-d643df14f14a",
+   "short": "Mats and rugs cleaned too.",
+   "long": "Carpets and mats cleaned together, as customers mention.",
+   "points": [
+    "Mats",
+    "Rugs",
+    "Carpets"
+   ]
+  },
+  {
+   "id": "windows",
+   "title": "Window cleaning",
+   "img": "1580256081112-e49377338b7f",
+   "short": "Windows done while we're there.",
+   "long": "Window cleaning alongside carpets.",
+   "points": [
+    "Windows",
+    "Homes",
+    "Offices"
+   ]
+  }
+ ],
+ "whyHead": "Why Benalla calls Ridogrit",
+ "whyText": "Ridogrit is locally owned and operated, with a focus on attention to detail and a quality, professional service. Reviews going back to 2016 mention Don and Ange by name: punctual, pleasant, and able to shift stains others couldn't.",
+ "why": [
+  "Locally owned",
+  "Attention to detail",
+  "Rentals welcome",
+  "Homes & offices"
+ ],
+ "galleryHead": "Clean results",
+ "gallerySub": "Carpets, rugs and rooms.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Benalla and surrounding areas."
+  ],
+  [
+   "Do you clean rental properties?",
+   "Yes, all types of rental properties, with or without power."
+  ],
+  [
+   "Is there a minimum number of rooms?",
+   "No. Whether it's 1 room or a whole house."
+  ],
+  [
+   "How can I pay?",
+   "Cash, cheque or money order."
+  ]
+ ],
+ "aboutHead": "About Ridogrit Carpet Cleaning",
+ "aboutSub": "Locally owned carpet cleaning in Benalla, VIC.",
+ "aboutParas": [
+  "Ridogrit Carpet Cleaning is a locally owned and operated carpet cleaning business in Benalla, run by Don, often working with Ange.",
+  "We do residential and commercial steam carpet cleaning, stain and odour removal, rental properties (with or without power), offices and window cleaning, using only the best quality products.",
+  "Customers have been coming back since at least 2016. Call 0438 623 314 to book."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Detail",
+   "Attention to detail on every room."
+  ],
+  [
+   "Punctual",
+   "On time and pleasant to deal with."
+  ],
+  [
+   "Quality",
+   "Only the best quality products."
+  ]
+ ],
+ "contactHead": "Book your carpet clean",
+ "contactSub": "Tell Don about the job. Or call 0438 623 314.",
+ "bandText": "Stained, tired or end-of-lease carpets?",
+ "footerBlurb": "Locally owned steam carpet cleaning in Benalla.",
+ "hours": [
+  [
+   "Mon – Fri",
+   "9:00am – 5:00pm"
+  ],
+  [
+   "Sat – Sun",
+   "Closed"
+  ]
+ ],
+ "rating": 5,
+ "reviewCount": 9,
+ "ratingSource": "Yellow Pages",
+ "reviews": [
+  {
+   "text": "Don was so easy to deal with prompt and has done an amazing job of cleaning",
+   "who": "Ann",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Don did an excellent job, he was punctual and pleasant to deal with",
+   "who": "Kaz",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Don and team were able to get stains out of carpet and all carpet looks like new.",
+   "who": "Yellow Pages reviewer",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Don and Ange did a great job cleaning our carpets and mats this week.",
+   "who": "Deb",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "They were able to remove some stubborn stains and left it almost dry.",
+   "who": "Michele",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "I would never get anyone else to do my carpets ever again.",
+   "who": "Nicole D.",
+   "src": "Yellow Pages"
+  }
+ ],
+ "theme": {
+  "radius": "18px",
+  "btnRadius": "18px",
+  "h1max": "62px",
+  "logoRadius": 18,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "600",
+  "onAccent": "#2A1420",
+  "onBrand": "#FFFFFF",
+  "icon": "carpetsteam",
+  "fontsQuery": "family=Lexend:wght@400;600&family=Karla:wght@400;700",
+  "headFont": "'Lexend',system-ui,sans-serif",
+  "bodyFont": "'Karla',system-ui,sans-serif",
+  "bg": "#FFF9F5",
+  "surface": "#F7E4EC",
+  "ink": "#2A1420",
+  "muted": "#6E5262",
+  "line": "#EED6E0",
+  "brand": "#7A1F4B",
+  "brand2": "#5A1236",
+  "accent": "#F6B93B",
+  "headerBg": "#FFF9F5",
+  "headerInk": "#7A1F4B",
+  "overlay": "rgba(42,10,26,.55)",
+  "footBg": "#2A0F1D",
+  "footInk": "#D2B3C3",
+  "footHead": "#F6B93B",
+  "logoBg": "#7A1F4B",
+  "logoFg": "#F6B93B",
+  "layout": {
+   "nav": "center",
+   "hero": "card",
+   "stats": "ticker",
+   "services": "list",
+   "why": "splitR",
+   "gallery": "tilt",
+   "reviews": "featured",
+   "hours": "mapbg",
+   "cta": "dark",
+   "footer": "simple",
+   "pagehead": "solid",
+   "decor": "blob",
+   "btn": "flat",
+   "order": "B",
+   "eyebrow": true
+  },
+  "hero": "card"
+ }
+}

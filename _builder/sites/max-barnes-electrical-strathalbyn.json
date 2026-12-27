@@ -1,0 +1,286 @@
+{
+ "ctaLabel": "Get a free estimate",
+ "formExtra": [
+  [
+   "Power points, lighting, A/C, solar or other?",
+   "jobtype"
+  ]
+ ],
+ "slug": "max-barnes-electrical-strathalbyn",
+ "name": "Max Barnes Electrical",
+ "short": "Max Barnes Electrical",
+ "schemaType": "Electrician",
+ "tag": "Electrician · Strathalbyn SA",
+ "formHead": "Tell Max about the job",
+ "formButton": "Send to Max Barnes Electrical",
+ "reviewsHead": "What locals say about Max",
+ "reviewsSub": "From SureQuote reviews.",
+ "suburb": "Strathalbyn",
+ "state": "SA",
+ "postcode": "5255",
+ "phone": "0429 982 309",
+ "phoneIntl": "+61429982309",
+ "topline": "Locally owned electrician in Strathalbyn · Established 2016 · 0429 982 309",
+ "addressLine": "Strathalbyn SA 5255",
+ "street": "",
+ "area": "Strathalbyn and the South Coast",
+ "areaShort": "Strathalbyn & South Coast",
+ "areaText": "Max Barnes Electrical is based in Strathalbyn and works across Strathalbyn and the South Coast, including managed rental properties. Call 0429 982 309 to check your area.",
+ "mapQuery": "Strathalbyn SA 5255",
+ "seoTitle": "Electrician in Strathalbyn | Max Barnes Electrical",
+ "metaDesc": "Max Barnes Electrical: locally owned Strathalbyn electrician since 2016. Wiring, rewiring, lighting, power points, solar, data cabling, test and tag and A/C servicing. Free estimates on 0429 982 309.",
+ "ownerOrUs": "Max",
+ "badge": [
+  "Since 2016",
+  "Strathalbyn SA"
+ ],
+ "hero": {
+  "title": "Your local sparky in Strathalbyn.",
+  "titleHtml": "Your local sparky<br><em>in Strathalbyn.</em>",
+  "lede": "Locally owned and operated since 2016. Domestic, commercial and industrial electrical work, from a moved power point to a full rewire, with free estimates.",
+  "trust": [
+   "Locally owned",
+   "Licence PGE263421",
+   "Free estimates"
+  ]
+ },
+ "images": {
+  "hero": "1621905251189-08b45d6a269e",
+  "heroAlt": "Electrician working on a switchboard",
+  "about": "1758101755915-462eddc23f57",
+  "about2": "1544724569-5f546fd6f2b5",
+  "aboutAlt": "Electrician at work",
+  "gallery": [
+   "1660330589693-99889d60181e",
+   "1635335874521-7987db781153",
+   "1555963966-b7ae5404b6ed",
+   "1646640381839-02748ae8ddf0",
+   "1682345262055-8f95f3c513ea",
+   "1624397640148-949b1732bb0a"
+  ]
+ },
+ "servicesHead": "Electrical services",
+ "servicesSub": "Homes, rentals and businesses around Strathalbyn.",
+ "services": [
+  {
+   "id": "wiring",
+   "title": "Wiring & rewiring",
+   "img": "1576446468729-7674e99608f5",
+   "short": "New wiring, rewires and upgrades.",
+   "long": "Wiring, rewiring and upgrades for homes and businesses, including renovations. One salon owner had her wiring upgraded promptly and efficiently.",
+   "points": [
+    "Rewiring",
+    "Upgrades",
+    "Renovations"
+   ]
+  },
+  {
+   "id": "lighting",
+   "title": "Lighting & power points",
+   "img": "1700529289398-dd313f11c9cc",
+   "short": "Lights and power points where you want them.",
+   "long": "Installations of lighting and power points, from moving a few power points to fitting a feature light.",
+   "points": [
+    "Feature lights",
+    "Power points",
+    "Installations"
+   ]
+  },
+  {
+   "id": "aircon",
+   "title": "Air-conditioner servicing",
+   "img": "1631396326838-de37e5f8bcbc",
+   "short": "A/C units serviced on time.",
+   "long": "Air-conditioner servicing. A recent customer called Max very professional, friendly and on time.",
+   "points": [
+    "Servicing",
+    "On time",
+    "Friendly"
+   ]
+  },
+  {
+   "id": "solar",
+   "title": "Solar power",
+   "img": "1648135327756-b606e2eb8caa",
+   "short": "Solar power electrical work.",
+   "long": "Solar power work, plus connections and reconnections.",
+   "points": [
+    "Solar power",
+    "Connections",
+    "Reconnections"
+   ]
+  },
+  {
+   "id": "data",
+   "title": "Data cabling & networking",
+   "img": "1668097613572-40b7c11c8727",
+   "short": "Cabling for home and office.",
+   "long": "Cabling, data cabling and networking for homes, offices and commercial sites.",
+   "points": [
+    "Data cabling",
+    "Networking",
+    "Commercial"
+   ]
+  },
+  {
+   "id": "test",
+   "title": "Testing, inspections & repairs",
+   "img": "1597502310092-31cdaa35b46d",
+   "short": "Test and tag, faults found and fixed.",
+   "long": "Testing and tagging, inspections, troubleshooting, repairs, servicing and maintenance.",
+   "points": [
+    "Test & tag",
+    "Troubleshooting",
+    "Maintenance"
+   ]
+  }
+ ],
+ "whyHead": "Why Strathalbyn calls Max",
+ "whyText": "Max Barnes Electrical is locally owned and operated and has been working around Strathalbyn since 2016. Real estate agents and property managers use Max for their South Coast rentals, and customers describe him as professional, friendly, on time and efficient.",
+ "why": [
+  "Locally owned",
+  "Since 2016",
+  "Free estimates",
+  "Domestic & commercial"
+ ],
+ "galleryHead": "On the tools",
+ "gallerySub": "Switchboards, lighting and wiring.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Strathalbyn and the South Coast."
+  ],
+  [
+   "Are estimates free?",
+   "Yes, estimates are free."
+  ],
+  [
+   "Do you do commercial work?",
+   "Yes, domestic, commercial and industrial electrical work."
+  ],
+  [
+   "Do you look after rental properties?",
+   "Yes. Property managers use Max for managed properties on the South Coast."
+  ]
+ ],
+ "aboutHead": "About Max Barnes Electrical",
+ "aboutSub": "Locally owned electrician in Strathalbyn, SA.",
+ "aboutParas": [
+  "Max Barnes Electrical is a locally owned and operated electrical business in Strathalbyn, established in 2016 (licence PGE263421).",
+  "Max handles domestic, commercial and industrial work: wiring and rewiring, lighting and power points, solar, data cabling and networking, air-conditioner servicing, testing and tagging, inspections and repairs.",
+  "Customers range from homeowners to real estate agents and property managers. Call 0429 982 309 for a free estimate."
+ ],
+ "valuesHead": "How Max works",
+ "values": [
+  [
+   "On time",
+   "Turns up when he says he will."
+  ],
+  [
+   "Professional",
+   "Friendly, tidy and efficient."
+  ],
+  [
+   "Local",
+   "Owned and operated in Strathalbyn."
+  ]
+ ],
+ "contactHead": "Get a free electrical estimate",
+ "contactSub": "Tell Max what you need. Or call 0429 982 309.",
+ "bandText": "Power point, light or rewire?",
+ "footerBlurb": "Locally owned electrician in Strathalbyn since 2016.",
+ "hours": [
+  [
+   "Mon – Sun",
+   "8:00am – 5:00pm"
+  ],
+  [
+   "Estimates",
+   "Free estimates"
+  ]
+ ],
+ "rating": 5,
+ "reviewCount": 30,
+ "ratingSource": "SureQuote",
+ "reviews": [
+  {
+   "text": "Max was here today servicing my A/C unit. Very professional, friendly and on time.",
+   "who": "Margot",
+   "src": "SureQuote"
+  },
+  {
+   "text": "I work in real estate sales and Max Barnes Electrical have been outstanding to work with.",
+   "who": "Paula B.",
+   "src": "SureQuote"
+  },
+  {
+   "text": "We highly recommend Max Barnes Electrical. The service we received was outstanding.",
+   "who": "Michele P.",
+   "src": "SureQuote"
+  },
+  {
+   "text": "We have used Max for several jobs now from small to large scale.",
+   "who": "Angela S.",
+   "src": "SureQuote"
+  },
+  {
+   "text": "I've used Max Barnes now for many years as my number one electrician.",
+   "who": "Bianca L.",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Max was extremely helpful and efficient. We had some power points moved and a feature light installed.",
+   "who": "Jessica R.",
+   "src": "SureQuote"
+  }
+ ],
+ "theme": {
+  "radius": "6px",
+  "btnRadius": "6px",
+  "h1max": "62px",
+  "logoRadius": 6,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "700",
+  "onAccent": "#1A1A1A",
+  "onBrand": "#FFFFFF",
+  "icon": "bolt",
+  "fontsQuery": "family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600",
+  "headFont": "'Space Grotesk',system-ui,sans-serif",
+  "bodyFont": "'Inter',system-ui,sans-serif",
+  "bg": "#F6F8F7",
+  "surface": "#E2ECEA",
+  "ink": "#0E2226",
+  "muted": "#4A6065",
+  "line": "#D0DEDB",
+  "brand": "#12343B",
+  "brand2": "#0A2328",
+  "accent": "#F2B705",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#12343B",
+  "overlay": "rgba(6,24,28,.6)",
+  "footBg": "#0A2328",
+  "footInk": "#9DB5B3",
+  "footHead": "#F2B705",
+  "logoBg": "#12343B",
+  "logoFg": "#F2B705",
+  "layout": {
+   "nav": "stripe",
+   "hero": "split",
+   "stats": "strip",
+   "services": "tiles",
+   "why": "stackimg",
+   "gallery": "bento",
+   "reviews": "slider",
+   "hours": "cards",
+   "cta": "card",
+   "footer": "grid",
+   "pagehead": "light",
+   "decor": "dots",
+   "btn": "arrow",
+   "order": "E",
+   "eyebrow": true
+  },
+  "hero": "split"
+ }
+}
