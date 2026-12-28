@@ -1,0 +1,276 @@
+{
+ "ctaLabel": "Book a service",
+ "formExtra": [
+  [
+   "Install, repair, clean or refrigeration job?",
+   "jobtype"
+  ]
+ ],
+ "slug": "chilled-nt-alice-springs",
+ "name": "Chilled NT",
+ "short": "Chilled NT",
+ "schemaType": "HVACBusiness",
+ "tag": "Air conditioning & refrigeration · Alice Springs NT",
+ "formHead": "Tell us what needs cooling",
+ "formButton": "Send to Chilled NT",
+ "reviewsHead": "What Alice Springs locals say",
+ "reviewsSub": "From Localsearch reviews.",
+ "suburb": "Ciccone",
+ "state": "NT",
+ "postcode": "0870",
+ "phone": "0448 987 835",
+ "phoneIntl": "+61448987835",
+ "topline": "Locally family-owned · Refrigeration, air conditioning & electrical · Alice Springs · 0448 987 835",
+ "addressLine": "12 George Cres, Ciccone NT 0870",
+ "street": "12 George Cres",
+ "area": "Alice Springs and surrounding areas",
+ "areaShort": "Alice Springs & surrounds",
+ "areaText": "Chilled NT is based in Ciccone, Alice Springs, and is a mobile service across Alice Springs and the surrounding areas. Call 0448 987 835.",
+ "mapQuery": "12 George Cres, Ciccone NT 0870",
+ "seoTitle": "Air Conditioning & Refrigeration Alice Springs | Chilled NT",
+ "metaDesc": "Chilled NT: split system, ducted and commercial air conditioning, refrigeration, cool room and freezer room repairs, plus electrical services in Alice Springs. Call 0448 987 835.",
+ "ownerOrUs": "us",
+ "badge": [
+  "Family-owned",
+  "Est. 2021"
+ ],
+ "hero": {
+  "title": "Keep Alice cool.",
+  "titleHtml": "Keep Alice <em>cool.</em>",
+  "lede": "Locally family-owned air conditioning and refrigeration in Alice Springs: design, installation, maintenance and repair for homes and businesses, plus electrical services.",
+  "trust": [
+   "Locally family-owned",
+   "ARCtick AU54066",
+   "Electrical licence C4191"
+  ]
+ },
+ "images": {
+  "hero": "1762341123870-d706f257a12e",
+  "heroAlt": "Wall-mounted split system air conditioner",
+  "about": "1759772238012-9d5ad59ae637",
+  "about2": "1776860150250-757406c52438",
+  "aboutAlt": "Air conditioning units",
+  "gallery": [
+   "1718203862467-c33159fdc504",
+   "1700124113583-81aa99ea2aa2",
+   "1761330440311-16e160cad236",
+   "1667983453881-4992fe86ab1b",
+   "1698479603408-1a66a6d9e80f",
+   "1776860154052-d91c90b25c59"
+  ]
+ },
+ "servicesHead": "Cooling, refrigeration & electrical",
+ "servicesSub": "Residential and commercial work across Alice Springs.",
+ "services": [
+  {
+   "id": "split",
+   "title": "Split system air conditioning",
+   "img": "1759772238012-9d5ad59ae637",
+   "short": "Split system installs and repairs.",
+   "long": "Split system air conditioning, wall split units and ceiling cassettes: installation, repairs and servicing.",
+   "points": [
+    "Wall splits",
+    "Ceiling cassettes",
+    "Repairs"
+   ]
+  },
+  {
+   "id": "ducted",
+   "title": "Ducted & commercial air con",
+   "img": "1776860154052-d91c90b25c59",
+   "short": "Ducted, fixed plant and commercial systems.",
+   "long": "Ducted air conditioning, fixed plant air conditioning systems, commercial air conditioning and HVAC & climate control.",
+   "points": [
+    "Ducted systems",
+    "Fixed plant",
+    "HVAC"
+   ]
+  },
+  {
+   "id": "clean",
+   "title": "Air conditioning cleaning",
+   "img": "1762341123870-d706f257a12e",
+   "short": "Cleaning and servicing of split systems.",
+   "long": "Air conditioning cleaning and servicing, including multiple split systems in one visit.",
+   "points": [
+    "Split cleans",
+    "Servicing",
+    "Maintenance"
+   ]
+  },
+  {
+   "id": "fridge",
+   "title": "Refrigeration",
+   "img": "1698479603408-1a66a6d9e80f",
+   "short": "Refrigeration installs, repairs and maintenance.",
+   "long": "Refrigeration installations, repairs and maintenance, including commercial fridge repairs and small rack system repairs.",
+   "points": [
+    "Installations",
+    "Commercial fridges",
+    "Rack systems"
+   ]
+  },
+  {
+   "id": "coolroom",
+   "title": "Cool rooms, freezers & ice machines",
+   "img": "1667983453881-4992fe86ab1b",
+   "short": "Cool room, freezer room and ice machine repairs.",
+   "long": "Cool room repairs, freezer room repairs and ice machine repairs for businesses.",
+   "points": [
+    "Cool rooms",
+    "Freezer rooms",
+    "Ice machines"
+   ]
+  },
+  {
+   "id": "electrical",
+   "title": "Electrical services",
+   "img": "1660330589693-99889d60181e",
+   "short": "Electrical work alongside your cooling.",
+   "long": "Electrical services from a licensed electrical contractor (licence C4191).",
+   "points": [
+    "Licensed",
+    "Residential",
+    "Commercial"
+   ]
+  }
+ ],
+ "whyHead": "Why Alice Springs calls Chilled NT",
+ "whyText": "Chilled NT is a locally family-owned business established in 2021. Customers say it turns up on time, communicates well, leaves no mess and gets the job finished quickly.",
+ "why": [
+  "Locally family-owned",
+  "On time & reliable",
+  "No mess left behind",
+  "Fully licensed"
+ ],
+ "galleryHead": "Air con & refrigeration",
+ "gallerySub": "Homes and businesses across Alice Springs.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Alice Springs and the surrounding areas. Chilled NT is a mobile service."
+  ],
+  [
+   "Do you do commercial refrigeration?",
+   "Yes: commercial fridges, cool rooms, freezer rooms, ice machines and small rack systems."
+  ],
+  [
+   "Do you clean split systems?",
+   "Yes, air conditioning cleaning and servicing, including several split systems in one visit."
+  ],
+  [
+   "Are you licensed?",
+   "Refrigerant Trading Authorisation AU54066 (ARCtick) and Electrical Contractors Licence C4191."
+  ]
+ ],
+ "aboutHead": "About Chilled NT",
+ "aboutSub": "Air conditioning and refrigeration, Alice Springs.",
+ "aboutParas": [
+  "Chilled NT is a locally family-owned air conditioning and refrigeration business in Alice Springs, established in 2021.",
+  "We design, install, maintain and repair commercial and residential refrigeration and air conditioning, from split systems and ducted air to cool rooms, freezer rooms and ice machines, and we also provide electrical services.",
+  "ARCtick certified (AU54066) and a licensed electrical contractor (C4191). Call 0448 987 835."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "On time",
+   "We turn up when we say we will."
+  ],
+  [
+   "Clear communication",
+   "You know what is happening and when."
+  ],
+  [
+   "Clean finish",
+   "No mess left behind."
+  ]
+ ],
+ "contactHead": "Book your air con or fridge job",
+ "contactSub": "Tell us about the job. Or call 0448 987 835.",
+ "bandText": "Air con struggling in the heat?",
+ "footerBlurb": "Air conditioning, refrigeration and electrical in Alice Springs.",
+ "hours": [
+  [
+   "Opens",
+   "7:30am"
+  ],
+  [
+   "Service area",
+   "Alice Springs & surrounds"
+  ]
+ ],
+ "rating": 5,
+ "reviewCount": 4,
+ "ratingSource": "Localsearch",
+ "reviews": [
+  {
+   "text": "Chilled NT responded to our message on a public holiday and had our splits sparkling by the end of the week!",
+   "who": "Emma",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Tim turns up on time and you can rely on his work, great quality and value for money, we will always go back.",
+   "who": "Tony n Saam",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Had great service from Chilled NT. Good communication, prompt service, no mess left behind, very happy.",
+   "who": "Maree O.",
+   "src": "Localsearch"
+  },
+  {
+   "text": "Excellent service. Quick turn-around with booking time and rapid completion of servicing of multiple split systems.",
+   "who": "Jonathon",
+   "src": "Localsearch"
+  }
+ ],
+ "theme": {
+  "radius": "14px",
+  "btnRadius": "999px",
+  "h1max": "70px",
+  "logoRadius": 16,
+  "headTrack": "-.01em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onAccent": "#1B1206",
+  "onBrand": "#FFFFFF",
+  "icon": "snowbolt",
+  "fontsQuery": "family=Sora:wght@600;700&family=Inter:wght@400;500;600",
+  "headFont": "'Sora',system-ui,sans-serif",
+  "bodyFont": "'Inter',system-ui,sans-serif",
+  "bg": "#F4F9FC",
+  "surface": "#E1EFF7",
+  "ink": "#0E2233",
+  "muted": "#4E6475",
+  "line": "#CFE2EE",
+  "brand": "#0B5C8C",
+  "brand2": "#084466",
+  "accent": "#F29A3A",
+  "headerBg": "#0E2233",
+  "headerInk": "#EAF4FA",
+  "overlay": "rgba(8,34,52,.58)",
+  "footBg": "#0A1A27",
+  "footInk": "#A9C1D1",
+  "footHead": "#F29A3A",
+  "logoBg": "#F29A3A",
+  "logoFg": "#0E2233",
+  "layout": {
+   "nav": "stripe",
+   "hero": "frame",
+   "stats": "ticker",
+   "services": "tiles",
+   "why": "dark",
+   "gallery": "grid",
+   "reviews": "cards",
+   "hours": "cards",
+   "cta": "dark",
+   "footer": "grid",
+   "pagehead": "image",
+   "decor": "grid",
+   "btn": "flat",
+   "order": "E",
+   "eyebrow": true
+  },
+  "hero": "frame"
+ }
+}

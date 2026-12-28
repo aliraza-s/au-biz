@@ -1,0 +1,278 @@
+{
+ "ctaLabel": "Get a cleaning quote",
+ "formExtra": [
+  [
+   "Regular, once-off, end-of-lease, carpet or office clean?",
+   "jobtype"
+  ]
+ ],
+ "slug": "hippo-cleaning-services-bendigo",
+ "name": "Hippo Cleaning Services",
+ "short": "Hippo Cleaning",
+ "schemaType": "HouseCleaningService",
+ "tag": "House, end-of-lease & office cleaning · Bendigo VIC",
+ "formHead": "Tell us about your clean",
+ "formButton": "Send to Hippo Cleaning",
+ "reviewsHead": "What Bendigo customers say",
+ "reviewsSub": "From Yellow Pages reviews.",
+ "suburb": "Bendigo",
+ "state": "VIC",
+ "postcode": "3550",
+ "phone": "0478 966 899",
+ "phoneIntl": "+61478966899",
+ "topline": "Locally owned & operated · Available 7 days · Bendigo & Central Victoria · 0478 966 899",
+ "addressLine": "Bendigo VIC 3550",
+ "street": "",
+ "area": "Bendigo and Central Victoria",
+ "areaShort": "Bendigo & Central Victoria",
+ "areaText": "Hippo Cleaning Services is locally owned and operated in Bendigo and cleans homes, rentals and offices across Bendigo and Central Victoria. Call 0478 966 899.",
+ "mapQuery": "Bendigo VIC 3550",
+ "seoTitle": "End of Lease & House Cleaning Bendigo | Hippo Cleaning Services",
+ "metaDesc": "Hippo Cleaning Services: end-of-lease (vacating) cleans, regular and once-off house cleaning, carpet steam cleaning, windows and office cleaning in Bendigo and Central Victoria. 7 days. Call 0478 966 899.",
+ "ownerOrUs": "us",
+ "badge": [
+  "Vacating cleans",
+  "7 days"
+ ],
+ "hero": {
+  "title": "Big cleans, done properly.",
+  "titleHtml": "Big cleans,<br><em>done properly.</em>",
+  "lede": "Locally owned cleaners for Bendigo homes, rentals and offices. Vacating cleans are our speciality, and we work 7 days with no extra charge for weekends.",
+  "trust": [
+   "Locally owned",
+   "7 days",
+   "Free estimates"
+  ]
+ },
+ "images": {
+  "hero": "1740657254989-42fe9c3b8cce",
+  "heroAlt": "Clean, bright home interior",
+  "about": "1646980241033-cd7abda2ee88",
+  "about2": "1628177142898-93e36e4e3a50",
+  "aboutAlt": "Cleaning supplies",
+  "gallery": [
+   "1757387240036-d7eb9b096c40",
+   "1527515637462-cff94eecc1ac",
+   "1686178827149-6d55c72d81df",
+   "1585421514284-efb74c2b69ba",
+   "1581578731548-c64695cc6952",
+   "1581578949510-fa7315c4c350"
+  ]
+ },
+ "servicesHead": "Cleaning services",
+ "servicesSub": "Domestic and commercial, once-off or regular.",
+ "services": [
+  {
+   "id": "vacate",
+   "title": "End-of-lease / vacating cleans",
+   "img": "1740657254989-42fe9c3b8cce",
+   "short": "Our speciality, for tenants and owners.",
+   "long": "Vacating cleans for rentals and private owners, plus pre-sale cleaning when you are getting ready to sell.",
+   "points": [
+    "Rentals",
+    "Private owners",
+    "Pre-sale"
+   ]
+  },
+  {
+   "id": "regular",
+   "title": "Regular house cleaning",
+   "img": "1757387240036-d7eb9b096c40",
+   "short": "Weekly, fortnightly or monthly.",
+   "long": "Regular weekly, fortnightly or monthly cleans: vacuuming, mopping, dusting, bathrooms and laundry.",
+   "points": [
+    "Weekly",
+    "Fortnightly",
+    "Monthly"
+   ]
+  },
+  {
+   "id": "onceoff",
+   "title": "Once-off cleans",
+   "img": "1686178827149-6d55c72d81df",
+   "short": "A thorough one-time clean.",
+   "long": "Once-off cleans when the house needs a proper going-over.",
+   "points": [
+    "Bathrooms",
+    "Laundry",
+    "Dusting"
+   ]
+  },
+  {
+   "id": "carpet",
+   "title": "Carpet steam cleaning",
+   "img": "1527515637462-cff94eecc1ac",
+   "short": "Steam cleaning for carpets.",
+   "long": "Carpet steam cleaning for homes and rentals.",
+   "points": [
+    "Steam clean",
+    "Homes",
+    "Rentals"
+   ]
+  },
+  {
+   "id": "windows",
+   "title": "Windows & exterior",
+   "img": "1581578731548-c64695cc6952",
+   "short": "Window cleaning and exterior home cleaning.",
+   "long": "Window cleaning and exterior home cleaning.",
+   "points": [
+    "Windows",
+    "Exterior",
+    "Homes"
+   ]
+  },
+  {
+   "id": "office",
+   "title": "Office cleaning",
+   "img": "1585421514284-efb74c2b69ba",
+   "short": "Commercial and office cleans.",
+   "long": "Office cleaning for commercial customers, regular or once-off.",
+   "points": [
+    "Offices",
+    "Commercial",
+    "Regular"
+   ]
+  }
+ ],
+ "whyHead": "Why Bendigo books Hippo",
+ "whyText": "Hippo Cleaning Services is locally owned and operated, available 7 days with no extra charge for weekends, and gives free estimates. Customers describe great value, an efficient service and a wonderful end-of-lease clean.",
+ "why": [
+  "Locally owned",
+  "7 days, no weekend surcharge",
+  "Free estimates",
+  "Job guarantee"
+ ],
+ "galleryHead": "Fresh, clean spaces",
+ "gallerySub": "Homes, rentals and offices.",
+ "faq": [
+  [
+   "Do you do end-of-lease cleans?",
+   "Yes, vacating cleans are our speciality, for rentals and private owners."
+  ],
+  [
+   "Do you work weekends?",
+   "Yes, we are available 7 days, with no extra charge for weekends."
+  ],
+  [
+   "Where do you clean?",
+   "Bendigo and Central Victoria."
+  ],
+  [
+   "Do you clean offices?",
+   "Yes, we do domestic and commercial cleaning, including offices."
+  ]
+ ],
+ "aboutHead": "About Hippo Cleaning Services",
+ "aboutSub": "Locally owned cleaners in Bendigo.",
+ "aboutParas": [
+  "Hippo Cleaning Services is a locally owned and operated cleaning business in Bendigo, working across Central Victoria.",
+  "We do regular weekly, fortnightly and monthly cleans, once-off cleans, end-of-lease and pre-sale cleans, carpet steam cleaning, windows, exterior home cleaning and office cleaning.",
+  "Available 7 days with no extra charge for weekends. Free estimates. Call 0478 966 899."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Good value",
+   "Fair pricing for a proper clean."
+  ],
+  [
+   "Efficient",
+   "In, done well, and out of your way."
+  ],
+  [
+   "Guaranteed",
+   "Every job comes with our job guarantee."
+  ]
+ ],
+ "contactHead": "Get a free cleaning estimate",
+ "contactSub": "Tell us about the clean. Or call 0478 966 899.",
+ "bandText": "Moving out? Leave the clean to us.",
+ "footerBlurb": "House, end-of-lease, carpet and office cleaning in Bendigo.",
+ "hours": [
+  [
+   "Available",
+   "7 days"
+  ],
+  [
+   "Weekends",
+   "No extra charge"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Was very satisfied with the wonderful cleaning job done by Alex.",
+   "who": "Elise",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Great value, great clean, highly recommend.",
+   "who": "Rik",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Great service, did a great job.",
+   "who": "Matt",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Good service reasonable price.",
+   "who": "Happy customer",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Very efficient!",
+   "who": "Ben",
+   "src": "Yellow Pages"
+  }
+ ],
+ "theme": {
+  "radius": "22px",
+  "btnRadius": "999px",
+  "h1max": "66px",
+  "logoRadius": 22,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "700",
+  "onAccent": "#FFFFFF",
+  "onBrand": "#FFFFFF",
+  "icon": "mop",
+  "fontsQuery": "family=Baloo+2:wght@600;700&family=Nunito:wght@400;600;700",
+  "headFont": "'Baloo 2',system-ui,sans-serif",
+  "bodyFont": "'Nunito',system-ui,sans-serif",
+  "bg": "#FAF8FF",
+  "surface": "#ECE7FA",
+  "ink": "#2A2240",
+  "muted": "#615A78",
+  "line": "#DED7F2",
+  "brand": "#6B4FBB",
+  "brand2": "#523A97",
+  "accent": "#18A88A",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#2A2240",
+  "overlay": "rgba(42,30,80,.5)",
+  "footBg": "#231C38",
+  "footInk": "#BDB4D8",
+  "footHead": "#5FD6BC",
+  "logoBg": "#6B4FBB",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "center",
+   "hero": "center",
+   "stats": "pills",
+   "services": "list",
+   "why": "stackimg",
+   "gallery": "tilt",
+   "reviews": "light",
+   "hours": "grid",
+   "cta": "card",
+   "footer": "simple",
+   "pagehead": "light",
+   "decor": "dots",
+   "btn": "arrow",
+   "order": "B",
+   "eyebrow": true
+  },
+  "hero": "center"
+ }
+}

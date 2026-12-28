@@ -1,0 +1,237 @@
+{
+ "ctaLabel": "Call Jason",
+ "formExtra": [
+  [
+   "Hot water, gas, leak or general plumbing?",
+   "jobtype"
+  ]
+ ],
+ "slug": "mr-jr-services-penguin",
+ "name": "MR JR Service's",
+ "short": "MR JR Service's",
+ "schemaType": "Plumber",
+ "tag": "Plumbing & gasfitting · Penguin TAS",
+ "formHead": "Tell Jason about the job",
+ "formButton": "Send to MR JR Service's",
+ "reviewsHead": "What the North West says",
+ "reviewsSub": "From Yellow Pages reviews.",
+ "suburb": "Penguin",
+ "state": "TAS",
+ "postcode": "7316",
+ "phone": "0417 763 251",
+ "phoneIntl": "+61417763251",
+ "topline": "Plumber & gasfitter · Open 24 hours, 7 days · Penguin & the North West · 0417 763 251",
+ "addressLine": "13 Sunset Lane, Penguin TAS 7316",
+ "street": "13 Sunset Lane",
+ "area": "Penguin and the North West coast",
+ "areaShort": "Penguin & the North West",
+ "areaText": "MR JR Service's is based at 13 Sunset Lane, Penguin, on Tasmania's North West coast. Call Jason on 0417 763 251.",
+ "mapQuery": "13 Sunset Lane, Penguin TAS 7316",
+ "seoTitle": "Plumber & Gasfitter Penguin TAS | MR JR Service's",
+ "metaDesc": "MR JR Service's: plumbing, gasfitting and hot water repairs and replacements in Penguin and the North West of Tasmania. Open 24 hours, 7 days. Call Jason on 0417 763 251.",
+ "ownerOrUs": "Jason",
+ "badge": [
+  "Open 24/7",
+  "Penguin TAS"
+ ],
+ "hero": {
+  "title": "Prompt plumbing on the North West.",
+  "titleHtml": "Prompt plumbing on the <em>North West.</em>",
+  "lede": "Plumbing, gasfitting and hot water repairs and replacements from Penguin. Customers say Jason answers the first call and gets the job done quicker than expected.",
+  "trust": [
+   "Open 24 hours",
+   "7 days",
+   "Hot water specialists"
+  ]
+ },
+ "images": {
+  "hero": "1676210134188-4c05dd172f89",
+  "heroAlt": "Plumber working on pipes",
+  "about": "1585704032915-c3400ca199e7",
+  "about2": "1620653713380-7a34b773fef8",
+  "aboutAlt": "Plumbing tools",
+  "gallery": [
+   "1768321918210-a775e4c88f08",
+   "1542013936693-884638332954",
+   "1676210134050-6f12c6898395",
+   "1761758674188-2b8e4c89c5e2",
+   "1607472586893-edb57bdc0e39",
+   "1584622650111-993a426fbf0a"
+  ]
+ },
+ "servicesHead": "Plumbing & gas",
+ "servicesSub": "Call Jason any day of the week.",
+ "services": [
+  {
+   "id": "hotwater",
+   "title": "Hot water repairs & replacements",
+   "img": "1761758674188-2b8e4c89c5e2",
+   "short": "Hot water service repairs and new units.",
+   "long": "Hot water service repairs and replacements, done quicker than expected.",
+   "points": [
+    "Repairs",
+    "Replacements",
+    "Fast"
+   ]
+  },
+  {
+   "id": "plumbing",
+   "title": "General plumbing",
+   "img": "1768321918210-a775e4c88f08",
+   "short": "Everyday plumbing jobs around the home.",
+   "long": "General plumbing for homes on the North West coast.",
+   "points": [
+    "Homes",
+    "Repairs",
+    "Prompt"
+   ]
+  },
+  {
+   "id": "gas",
+   "title": "Gasfitting",
+   "img": "1607472586893-edb57bdc0e39",
+   "short": "Gas work from a plumber and gasfitter.",
+   "long": "Gasfitting from MR JR Service's, listed as plumbers and gasfitters.",
+   "points": [
+    "Gas",
+    "Appliances",
+    "Repairs"
+   ]
+  }
+ ],
+ "whyHead": "Why the North West calls Jason",
+ "whyText": "Customers describe Jason as prompt, efficient, friendly and professional. One calls him the best plumber they have encountered on the NW; another says he answered the first call.",
+ "why": [
+  "Answers the first call",
+  "Prompt & reliable",
+  "Friendly & professional",
+  "Open 24 hours, 7 days"
+ ],
+ "galleryHead": "On the tools",
+ "gallerySub": "Plumbing, gas and hot water.",
+ "faq": [
+  [
+   "When can I call?",
+   "MR JR Service's is listed as open 24 hours, 7 days, including public holidays."
+  ],
+  [
+   "Do you replace hot water systems?",
+   "Yes, hot water service repairs and replacements."
+  ],
+  [
+   "Where are you based?",
+   "13 Sunset Lane, Penguin, on Tasmania's North West coast."
+  ],
+  [
+   "Who will I speak to?",
+   "Jason. Call 0417 763 251."
+  ]
+ ],
+ "aboutHead": "About MR JR Service's",
+ "aboutSub": "Plumbing and gas in Penguin.",
+ "aboutParas": [
+  "MR JR Service's is a plumbing and gasfitting business at 13 Sunset Lane, Penguin, on Tasmania's North West coast.",
+  "Jason handles plumbing, gasfitting and hot water service repairs and replacements, and customers rate him for being prompt, reliable, friendly and professional.",
+  "Open 24 hours, 7 days. Call 0417 763 251."
+ ],
+ "valuesHead": "How Jason works",
+ "values": [
+  [
+   "Prompt",
+   "Answers the first call."
+  ],
+  [
+   "Efficient",
+   "Done quicker than expected."
+  ],
+  [
+   "Reliable",
+   "Customers come back again."
+  ]
+ ],
+ "contactHead": "Talk to Jason about the job",
+ "contactSub": "Tell Jason what is going on. Or call 0417 763 251.",
+ "bandText": "Hot water gone cold?",
+ "footerBlurb": "Plumbing, gasfitting and hot water in Penguin TAS.",
+ "hours": [
+  [
+   "Mon – Sun",
+   "Open 24 hours"
+  ],
+  [
+   "Public holidays",
+   "Open 24 hours"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Have used Jason twice now, he has managed to both do a repair and a replacement hot water service quicker than expected. Highly recommended.",
+   "who": "Gaz",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Jason is the best plumber I have encountered on the NW. Jason was prompt and efficient. I highly recommend him.",
+   "who": "Robyn",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Fantastic service! Prompt and reliable. Highly recommend",
+   "who": "Kate S.",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "Answered first call and prompt service. Friendly and professional.",
+   "who": "Samuel J.",
+   "src": "Yellow Pages"
+  }
+ ],
+ "theme": {
+  "radius": "12px",
+  "btnRadius": "10px",
+  "h1max": "68px",
+  "logoRadius": 12,
+  "headTrack": "-.015em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onAccent": "#FFFFFF",
+  "onBrand": "#FFFFFF",
+  "icon": "tap",
+  "fontsQuery": "family=Outfit:wght@600;700&family=Source+Sans+3:wght@400;600",
+  "headFont": "'Outfit',system-ui,sans-serif",
+  "bodyFont": "'Source Sans 3',system-ui,sans-serif",
+  "bg": "#F5FAFA",
+  "surface": "#DFF0EF",
+  "ink": "#12282C",
+  "muted": "#4D6468",
+  "line": "#CBE3E1",
+  "brand": "#0F6E6A",
+  "brand2": "#0A524F",
+  "accent": "#E4573D",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#12282C",
+  "overlay": "rgba(10,40,44,.55)",
+  "footBg": "#0E2225",
+  "footInk": "#A7C2C1",
+  "footHead": "#F08A73",
+  "logoBg": "#0F6E6A",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "pill",
+   "hero": "overlay",
+   "stats": "strip",
+   "services": "cards",
+   "why": "split",
+   "gallery": "grid",
+   "reviews": "slider",
+   "hours": "cards",
+   "cta": "band",
+   "footer": "bold",
+   "pagehead": "light",
+   "decor": "blob",
+   "btn": "shadow",
+   "order": "D",
+   "eyebrow": true
+  },
+  "hero": "overlay"
+ }
+}
