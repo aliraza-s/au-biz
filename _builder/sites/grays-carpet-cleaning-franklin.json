@@ -1,0 +1,235 @@
+{
+ "ctaLabel": "Book a clean",
+ "schemaType": "HomeAndConstructionBusiness",
+ "formHead": "Tell us what needs cleaning",
+ "formButton": "Send to Grays Carpet Cleaning",
+ "formExtra": [
+  [
+   "Home, rental, business or builder's clean?",
+   "jobtype"
+  ]
+ ],
+ "slug": "grays-carpet-cleaning-franklin",
+ "name": "Grays Carpet Cleaning",
+ "short": "Grays Carpet Cleaning",
+ "tag": "Carpet steam cleaning · Franklin & the Huon Valley TAS",
+ "reviewsHead": "What customers say",
+ "reviewsSub": "From an Oneflare review.",
+ "street": "3 Temperance Lane",
+ "suburb": "Franklin",
+ "state": "TAS",
+ "postcode": "7113",
+ "phone": "0488 588 772",
+ "phoneIntl": "+61488588772",
+ "topline": "IICRC certified carpet cleaning · Fully insured · Franklin, Huon Valley · 0488 588 772",
+ "addressLine": "3 Temperance Lane, Franklin TAS 7113",
+ "area": "Franklin and the Huon Valley",
+ "areaShort": "Huon Valley",
+ "areaText": "Grays Carpet Cleaning is based at 3 Temperance Lane, Franklin, in the Huon Valley. Call 0488 588 772.",
+ "mapQuery": "3 Temperance Lane, Franklin TAS 7113",
+ "seoTitle": "Carpet Cleaning Huon Valley | Grays Carpet Cleaning, Franklin TAS",
+ "metaDesc": "Grays Carpet Cleaning, Franklin TAS: IICRC certified, fully insured carpet steam cleaning for homes and businesses, exit rental cleans and builder's cleans, with truck-mounted and portable machines. Call 0488 588 772.",
+ "ownerOrUs": "us",
+ "badge": [
+  "IICRC certified",
+  "Fully insured"
+ ],
+ "facebook": "https://www.facebook.com/Grays-Carpet-Cleaning-238742229615240/",
+ "hero": {
+  "title": "Carpets that look like new.",
+  "titleHtml": "Carpets that look <em>like new.</em>",
+  "lede": "IICRC certified carpet steam cleaning in the Huon Valley, for homes, rentals, businesses and new builds, with truck-mounted and portable machines.",
+  "trust": [
+   "IICRC certified",
+   "Fully insured",
+   "Truck-mounted & portable"
+  ]
+ },
+ "images": {
+  "hero": "1600166898405-da9535204843",
+  "heroAlt": "Carpet being steam cleaned",
+  "about": "1686178827149-6d55c72d81df",
+  "about2": "1742483359033-13315b247c74",
+  "aboutAlt": "Carpet cleaning equipment",
+  "gallery": [
+   "1527515637462-cff94eecc1ac",
+   "1774578342476-64792463751d",
+   "1534889156217-d643df14f14a",
+   "1781637590564-01c65dbf2039",
+   "1549637642-90187f64f420",
+   "1580256081112-e49377338b7f"
+  ]
+ },
+ "servicesHead": "Cleaning services",
+ "servicesSub": "Residential and commercial cleaning across the Huon Valley.",
+ "services": [
+  {
+   "id": "home",
+   "title": "Residential carpet steam cleaning",
+   "img": "1527515637462-cff94eecc1ac",
+   "short": "Fresh, clean carpets at home.",
+   "long": "Carpet steam cleaning for homes, using truck-mounted or portable machines.",
+   "points": [
+    "Homes",
+    "Steam cleaning",
+    "Truck-mounted"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Commercial carpet cleaning",
+   "img": "1781637590564-01c65dbf2039",
+   "short": "Carpets for offices and businesses.",
+   "long": "Commercial carpet steam cleaning for offices and businesses.",
+   "points": [
+    "Offices",
+    "Shops",
+    "Businesses"
+   ]
+  },
+  {
+   "id": "exit",
+   "title": "Exit rental cleaning",
+   "img": "1774578342476-64792463751d",
+   "short": "Get the carpets ready for the inspection.",
+   "long": "Exit rental cleaning for tenants and property managers.",
+   "points": [
+    "End of lease",
+    "Rentals",
+    "Inspections"
+   ]
+  },
+  {
+   "id": "builders",
+   "title": "Builder's cleaning",
+   "img": "1742483359033-13315b247c74",
+   "short": "Cleans for new builds and renos.",
+   "long": "Builder's cleaning after building work.",
+   "points": [
+    "New builds",
+    "Renovations",
+    "Handover"
+   ]
+  }
+ ],
+ "whyHead": "Why choose Grays",
+ "whyText": "An IICRC certified, fully insured carpet cleaning company in Franklin, with truck-mounted and portable carpet cleaners for homes and businesses.",
+ "why": [
+  "IICRC certified",
+  "Fully insured",
+  "Truck-mounted & portable",
+  "Homes & businesses"
+ ],
+ "galleryHead": "Clean carpets",
+ "gallerySub": "Homes, rentals and businesses in the Huon Valley.",
+ "faq": [
+  [
+   "Where are you based?",
+   "3 Temperance Lane, Franklin TAS 7113, in the Huon Valley."
+  ],
+  [
+   "Do you do end of lease cleans?",
+   "Yes, exit rental cleaning."
+  ],
+  [
+   "What machines do you use?",
+   "Truck-mounted and portable carpet cleaners."
+  ],
+  [
+   "Are you insured?",
+   "Yes, Grays is IICRC certified and fully insured."
+  ]
+ ],
+ "aboutHead": "About Grays Carpet Cleaning",
+ "aboutSub": "Carpet cleaning in Franklin, TAS.",
+ "aboutParas": [
+  "Grays Carpet Cleaning is an IICRC certified carpet cleaning company based in Franklin, in Tasmania's Huon Valley, and is fully insured.",
+  "We do commercial and residential carpet steam cleaning, exit rental cleaning and builder's cleaning, using truck-mounted and portable carpet cleaners.",
+  "Call 0488 588 772 to book."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Certified",
+   "IICRC certified cleaning."
+  ],
+  [
+   "Insured",
+   "Fully insured on every job."
+  ],
+  [
+   "Flexible",
+   "Truck-mounted or portable, to suit the job."
+  ]
+ ],
+ "contactHead": "Book a carpet clean",
+ "contactSub": "Tell us what needs cleaning. Or call 0488 588 772.",
+ "bandText": "Moving out or carpets looking tired?",
+ "footerBlurb": "IICRC certified carpet cleaning in Franklin and the Huon Valley.",
+ "hours": [
+  [
+   "Phone",
+   "0488 588 772"
+  ],
+  [
+   "Location",
+   "Franklin, Huon Valley"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Good communication, quick and efficient job. The carpets look like new. I'm very pleased with the outcome.",
+   "who": "Robyn, Huonville",
+   "src": "Oneflare"
+  }
+ ],
+ "theme": {
+  "radius": "22px",
+  "btnRadius": "14px",
+  "h1max": "68px",
+  "logoRadius": 22,
+  "headTrack": "-.01em",
+  "headExtra": "",
+  "headWeight": "400",
+  "icon": "carpetsteam",
+  "fontsQuery": "family=DM+Serif+Display&family=DM+Sans:wght@400;500;700",
+  "headFont": "'DM Serif Display',Georgia,serif",
+  "bodyFont": "'DM Sans',system-ui,sans-serif",
+  "bg": "#FAF8FB",
+  "surface": "#EFE9F2",
+  "ink": "#2A1F31",
+  "muted": "#665A6D",
+  "line": "#E2D8E7",
+  "brand": "#5B3A6E",
+  "brand2": "#3F2550",
+  "accent": "#5FB89A",
+  "onAccent": "#10241C",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FAF8FB",
+  "headerInk": "#2A1F31",
+  "overlay": "rgba(42,31,49,.58)",
+  "footBg": "#24192B",
+  "footInk": "#BFB1C7",
+  "footHead": "#7FD1B4",
+  "logoBg": "#5B3A6E",
+  "logoFg": "#DFF5EC",
+  "layout": {
+   "nav": "stripe",
+   "hero": "card",
+   "stats": "none",
+   "services": "tiles",
+   "why": "band",
+   "gallery": "strip",
+   "reviews": "featured",
+   "hours": "cards",
+   "cta": "card",
+   "footer": "bold",
+   "pagehead": "image",
+   "decor": "dots",
+   "btn": "shadow",
+   "order": "D",
+   "eyebrow": true
+  },
+  "hero": "card"
+ }
+}

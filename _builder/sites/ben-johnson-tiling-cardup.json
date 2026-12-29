@@ -1,0 +1,212 @@
+{
+ "ctaLabel": "Get a free quote",
+ "schemaType": "HomeAndConstructionBusiness",
+ "formHead": "Tell Ben about your tiling job",
+ "formButton": "Send to Ben Johnson Tiling",
+ "formExtra": [
+  [
+   "Floors, walls or both?",
+   "jobtype"
+  ]
+ ],
+ "slug": "ben-johnson-tiling-cardup",
+ "name": "Ben Johnson Tiling",
+ "short": "Ben Johnson Tiling",
+ "tag": "Tiler · Cardup, Serpentine-Jarrahdale WA",
+ "reviewsHead": "Reviews",
+ "reviewsSub": "",
+ "street": "",
+ "suburb": "Cardup",
+ "state": "WA",
+ "postcode": "6122",
+ "phone": "0421 302 065",
+ "phoneIntl": "+61421302065",
+ "email": "b.johnsontiling@hotmail.com",
+ "topline": "Tiling in Cardup & Serpentine-Jarrahdale · Free quotes · Call Ben 0421 302 065",
+ "addressLine": "Cardup WA 6122",
+ "area": "Cardup and the Serpentine-Jarrahdale area",
+ "areaShort": "Serpentine-Jarrahdale",
+ "areaText": "Ben Johnson Tiling is based in Cardup, in the Shire of Serpentine-Jarrahdale. Call Ben on 0421 302 065 for a free quote.",
+ "mapQuery": "Cardup WA 6122",
+ "seoTitle": "Tiler in Cardup & Byford WA | Ben Johnson Tiling",
+ "metaDesc": "Ben Johnson Tiling, Cardup WA: local tiler in the Serpentine-Jarrahdale area. Free quotes. Call Ben on 0421 302 065.",
+ "ownerOrUs": "Ben",
+ "badge": [
+  "Local tiler",
+  "Free quotes"
+ ],
+ "hero": {
+  "title": "Tiling, done by a local.",
+  "titleHtml": "Tiling, done by <em>a local.</em>",
+  "lede": "Ben Johnson Tiling is a tiler based in Cardup, in the Serpentine-Jarrahdale area. Tell Ben about your job and get a free quote.",
+  "trust": [
+   "Based in Cardup",
+   "Free quotes",
+   "Call or email Ben"
+  ]
+ },
+ "images": {
+  "hero": "1620626011761-996317b8d101",
+  "heroAlt": "Freshly tiled floor",
+  "about": "1706629503571-c165023a7792",
+  "about2": "1523350165414-082d792c4bcc",
+  "aboutAlt": "Tiles being laid",
+  "gallery": [
+   "1600328604921-300918f36018",
+   "1580398562556-d33329a0f29b",
+   "1782765251734-d9996623016e",
+   "1784288195989-056788fdae4c",
+   "1534503442463-e0ddba45cf4c",
+   "1781445781804-dff17e05bd53"
+  ]
+ },
+ "servicesHead": "Tiling",
+ "servicesSub": "Tiling work around Cardup and Serpentine-Jarrahdale.",
+ "services": [
+  {
+   "id": "floors",
+   "title": "Floor tiling",
+   "img": "1534503442463-e0ddba45cf4c",
+   "short": "Tiled floors.",
+   "long": "Floor tiling for your home.",
+   "points": [
+    "Floors",
+    "Laid level",
+    "Free quote"
+   ]
+  },
+  {
+   "id": "walls",
+   "title": "Wall tiling",
+   "img": "1781445781804-dff17e05bd53",
+   "short": "Tiled walls.",
+   "long": "Wall tiling for your home.",
+   "points": [
+    "Walls",
+    "Neat lines",
+    "Free quote"
+   ]
+  },
+  {
+   "id": "quote",
+   "title": "Free quotes",
+   "img": "1600328604921-300918f36018",
+   "short": "Know the cost first.",
+   "long": "Free quotes on tiling jobs. Call or email Ben.",
+   "points": [
+    "Call Ben",
+    "Email Ben",
+    "No cost"
+   ]
+  }
+ ],
+ "whyHead": "Why call Ben",
+ "whyText": "A local tiler based in Cardup who gives free quotes and is easy to reach by phone or email.",
+ "why": [
+  "Based in Cardup",
+  "Free quotes",
+  "Easy to reach",
+  "Serpentine-Jarrahdale local"
+ ],
+ "galleryHead": "Tiling",
+ "gallerySub": "Floors and walls.",
+ "faq": [
+  [
+   "Where are you based?",
+   "Cardup, WA 6122, in the Shire of Serpentine-Jarrahdale."
+  ],
+  [
+   "Are quotes free?",
+   "Yes. Call Ben on 0421 302 065 or email b.johnsontiling@hotmail.com."
+  ],
+  [
+   "How do I book?",
+   "Call Ben, email, or send the form on this site."
+  ]
+ ],
+ "aboutHead": "About Ben Johnson Tiling",
+ "aboutSub": "Your local tiler in Cardup.",
+ "aboutParas": [
+  "Ben Johnson Tiling is a tiling business based in Cardup, in the Shire of Serpentine-Jarrahdale, Western Australia.",
+  "Ben offers free quotes. Call 0421 302 065 or email b.johnsontiling@hotmail.com to talk about your job."
+ ],
+ "valuesHead": "How Ben works",
+ "values": [
+  [
+   "Local",
+   "Based in Cardup."
+  ],
+  [
+   "Upfront",
+   "Free quotes."
+  ],
+  [
+   "Reachable",
+   "Phone or email Ben directly."
+  ]
+ ],
+ "contactHead": "Get a free tiling quote",
+ "contactSub": "Tell Ben about the job. Or call 0421 302 065.",
+ "bandText": "Got a tiling job coming up?",
+ "footerBlurb": "Tiling in Cardup and the Serpentine-Jarrahdale area, WA.",
+ "hours": [
+  [
+   "Quotes",
+   "Free, call 0421 302 065"
+  ],
+  [
+   "Email",
+   "b.johnsontiling@hotmail.com"
+  ]
+ ],
+ "reviews": [],
+ "theme": {
+  "radius": "8px",
+  "btnRadius": "8px",
+  "h1max": "80px",
+  "logoRadius": 10,
+  "headTrack": "-.03em",
+  "headExtra": "",
+  "headWeight": "700",
+  "icon": "trowel",
+  "fontsQuery": "family=Space+Grotesk:wght@500;700&family=Manrope:wght@400;500;700",
+  "headFont": "'Space Grotesk',system-ui,sans-serif",
+  "bodyFont": "'Manrope',system-ui,sans-serif",
+  "bg": "#F7F5F0",
+  "surface": "#ECE7DC",
+  "ink": "#18233A",
+  "muted": "#55607A",
+  "line": "#DDD6C7",
+  "brand": "#1E3A64",
+  "brand2": "#122744",
+  "accent": "#D9A441",
+  "onAccent": "#18233A",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#F7F5F0",
+  "headerInk": "#18233A",
+  "overlay": "rgba(18,39,68,.6)",
+  "footBg": "#122744",
+  "footInk": "#A9B6CC",
+  "footHead": "#D9A441",
+  "logoBg": "#1E3A64",
+  "logoFg": "#D9A441",
+  "layout": {
+   "nav": "bar",
+   "hero": "center",
+   "stats": "pills",
+   "services": "cards",
+   "why": "split",
+   "gallery": "grid",
+   "reviews": "cards",
+   "hours": "mapbg",
+   "cta": "band",
+   "footer": "simple",
+   "pagehead": "light",
+   "decor": "none",
+   "btn": "arrow",
+   "order": "F",
+   "eyebrow": false
+  },
+  "hero": "center"
+ }
+}

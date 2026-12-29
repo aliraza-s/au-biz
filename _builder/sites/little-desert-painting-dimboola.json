@@ -1,0 +1,253 @@
+{
+ "ctaLabel": "Get a free quote",
+ "schemaType": "HousePainter",
+ "formHead": "Tell Sam about your paint job",
+ "formButton": "Send to Little Desert Painting",
+ "formExtra": [
+  [
+   "Inside, outside or both?",
+   "jobtype"
+  ]
+ ],
+ "slug": "little-desert-painting-dimboola",
+ "name": "Little Desert Painting Co.",
+ "short": "Little Desert Painting",
+ "tag": "Painters · Dimboola VIC",
+ "reviewsHead": "Reviews",
+ "reviewsSub": "",
+ "street": "",
+ "suburb": "Dimboola",
+ "state": "VIC",
+ "postcode": "3414",
+ "phone": "0413 355 408",
+ "phoneIntl": "+61413355408",
+ "topline": "Locally owned, family-run painters · Dimboola VIC · Free quotes · Call Sam 0413 355 408",
+ "addressLine": "Dimboola VIC 3414",
+ "area": "Dimboola and the surrounding area",
+ "areaShort": "Dimboola & surrounds",
+ "areaText": "Little Desert Painting Co. is a locally owned, family-run painting business in Dimboola. Call Sam on 0413 355 408 for a free, no-obligation quote.",
+ "mapQuery": "Dimboola VIC 3414",
+ "seoTitle": "Painter in Dimboola VIC | Little Desert Painting Co.",
+ "metaDesc": "Little Desert Painting Co., Dimboola VIC: locally owned, family-run interior and exterior painting for new homes, repaints, residential and commercial jobs. Free quotes. Call 0413 355 408.",
+ "ownerOrUs": "Sam",
+ "badge": [
+  "Family-run",
+  "Free quotes"
+ ],
+ "facebook": "https://www.facebook.com/profile.php?id=61560671941490",
+ "hero": {
+  "title": "Bringing colour, quality and care to every home.",
+  "titleHtml": "Bringing <em>colour</em>, quality and care to every home.",
+  "lede": "Locally owned, family-run painters in Dimboola. Interior and exterior painting, new homes and repaints, for homes and businesses.",
+  "trust": [
+   "Locally owned",
+   "Family-run",
+   "Free, no-obligation quotes"
+  ]
+ },
+ "images": {
+  "hero": "1774199496664-a9690967be5a",
+  "heroAlt": "Painter rolling fresh paint onto a wall",
+  "about": "1717281234297-3def5ae3eee1",
+  "about2": "1525909002-1b05e0c869d8",
+  "aboutAlt": "Painting tools and fresh paint",
+  "gallery": [
+   "1562259949-e8e7689d7828",
+   "1693985120993-e9b203ce7631",
+   "1652829069862-87874e119527",
+   "1727786467215-116f0dbb9696",
+   "1564078516393-cf04bd966897",
+   "1742900280864-bcc27353ceba"
+  ]
+ },
+ "servicesHead": "Painting services",
+ "servicesSub": "Residential and commercial painting around Dimboola.",
+ "services": [
+  {
+   "id": "interior",
+   "title": "Interior painting",
+   "img": "1693985120993-e9b203ce7631",
+   "short": "Walls, ceilings and trims inside.",
+   "long": "Interior painting for homes and businesses, with careful preparation and a clean finish.",
+   "points": [
+    "Walls",
+    "Ceilings",
+    "Trims"
+   ]
+  },
+  {
+   "id": "exterior",
+   "title": "Exterior painting",
+   "img": "1742900280864-bcc27353ceba",
+   "short": "Fresh colour on the outside.",
+   "long": "Exterior painting for houses and commercial buildings.",
+   "points": [
+    "Homes",
+    "Commercial",
+    "Outdoor surfaces"
+   ]
+  },
+  {
+   "id": "newhomes",
+   "title": "New homes",
+   "img": "1562259949-e8e7689d7828",
+   "short": "Painting for new builds.",
+   "long": "Painting for new homes, inside and out.",
+   "points": [
+    "New builds",
+    "Inside & out",
+    "Clean finish"
+   ]
+  },
+  {
+   "id": "repaints",
+   "title": "Repaints",
+   "img": "1727786467215-116f0dbb9696",
+   "short": "Give your place a refresh.",
+   "long": "Repaints for homes that are ready for a new look.",
+   "points": [
+    "Refresh",
+    "Colour change",
+    "Free quote"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Commercial projects",
+   "img": "1652829069862-87874e119527",
+   "short": "Shops, offices and more.",
+   "long": "Commercial painting projects as well as residential work.",
+   "points": [
+    "Businesses",
+    "Offices",
+    "Shops"
+   ]
+  },
+  {
+   "id": "prep",
+   "title": "Preparation & finishing",
+   "img": "1564078516393-cf04bd966897",
+   "short": "Good paint starts with good prep.",
+   "long": "Preparation and finishing work so the paint goes on right and lasts, using premium products.",
+   "points": [
+    "Preparation",
+    "Finishing",
+    "Premium products"
+   ]
+  }
+ ],
+ "whyHead": "Why choose Little Desert Painting",
+ "whyText": "A locally owned, family-run business that uses premium products and offers free, no-obligation quotes. Bringing colour, quality and care to every home.",
+ "why": [
+  "Locally owned & family-run",
+  "Premium products",
+  "Free, no-obligation quotes",
+  "Residential & commercial"
+ ],
+ "galleryHead": "Colour, inside and out",
+ "gallerySub": "Interior and exterior painting around Dimboola.",
+ "faq": [
+  [
+   "Where are you based?",
+   "Dimboola, VIC 3414."
+  ],
+  [
+   "Do you paint inside and outside?",
+   "Yes, interior and exterior painting, for new homes and repaints."
+  ],
+  [
+   "Do you do commercial work?",
+   "Yes, residential and commercial projects."
+  ],
+  [
+   "Are quotes free?",
+   "Yes, free and no-obligation. Call Sam on 0413 355 408."
+  ]
+ ],
+ "aboutHead": "About Little Desert Painting Co.",
+ "aboutSub": "Family-run painters in Dimboola.",
+ "aboutParas": [
+  "Little Desert Painting Co. is a locally owned and family-run painting business based in Dimboola, Victoria.",
+  "We do interior and exterior painting for new homes and repaints, on residential and commercial projects, along with the preparation and finishing work that makes a paint job last.",
+  "We use premium products and offer free, no-obligation quotes. Call Sam on 0413 355 408."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Colour",
+   "The right finish for your place."
+  ],
+  [
+   "Quality",
+   "Premium products and proper prep."
+  ],
+  [
+   "Care",
+   "Treating every home like our own."
+  ]
+ ],
+ "contactHead": "Get a free painting quote",
+ "contactSub": "Tell us about the job. Or call Sam on 0413 355 408.",
+ "bandText": "Ready for a fresh coat?",
+ "footerBlurb": "Locally owned, family-run painters in Dimboola, VIC.",
+ "hours": [
+  [
+   "Mon – Sat",
+   "8:00am – 7:00pm"
+  ],
+  [
+   "Sunday",
+   "Closed"
+  ]
+ ],
+ "reviews": [],
+ "theme": {
+  "radius": "18px",
+  "btnRadius": "999px",
+  "h1max": "76px",
+  "logoRadius": 20,
+  "headTrack": "-.015em",
+  "headExtra": "",
+  "headWeight": "600",
+  "icon": "brush",
+  "fontsQuery": "family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Work+Sans:wght@400;500;600",
+  "headFont": "'Fraunces',Georgia,serif",
+  "bodyFont": "'Work Sans',system-ui,sans-serif",
+  "bg": "#FBF6EE",
+  "surface": "#F2E7D5",
+  "ink": "#2B2117",
+  "muted": "#6E5E4C",
+  "line": "#E6D6BE",
+  "brand": "#B4622A",
+  "brand2": "#8A4518",
+  "accent": "#4F7A5A",
+  "onAccent": "#FFFFFF",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FBF6EE",
+  "headerInk": "#2B2117",
+  "overlay": "rgba(43,33,23,.6)",
+  "footBg": "#2B2117",
+  "footInk": "#CDBDA6",
+  "footHead": "#E7A46D",
+  "logoBg": "#B4622A",
+  "logoFg": "#FBF6EE",
+  "layout": {
+   "nav": "pill",
+   "hero": "arch",
+   "stats": "pills",
+   "services": "bento",
+   "why": "dark",
+   "gallery": "tilt",
+   "reviews": "cards",
+   "hours": "cards",
+   "cta": "card",
+   "footer": "bold",
+   "pagehead": "light",
+   "decor": "blob",
+   "btn": "shadow",
+   "order": "B",
+   "eyebrow": true
+  },
+  "hero": "arch"
+ }
+}

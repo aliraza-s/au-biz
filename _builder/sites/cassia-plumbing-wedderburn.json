@@ -1,0 +1,253 @@
+{
+ "ctaLabel": "Request a quote",
+ "schemaType": "Plumber",
+ "formHead": "Tell Paul about the job",
+ "formButton": "Send to Cassia Plumbing",
+ "formExtra": [
+  [
+   "Plumbing, gas, tank or roof job?",
+   "jobtype"
+  ]
+ ],
+ "slug": "cassia-plumbing-wedderburn",
+ "name": "Cassia Plumbing",
+ "short": "Cassia Plumbing",
+ "tag": "Plumbing & gasfitting · Wedderburn VIC",
+ "reviewsHead": "Reviews",
+ "reviewsSub": "",
+ "street": "4 High St",
+ "suburb": "Wedderburn",
+ "state": "VIC",
+ "postcode": "3518",
+ "phone": "0417 103 441",
+ "phoneIntl": "+61417103441",
+ "email": "paulhounslow51@gmail.com",
+ "topline": "Plumbing, gasfitting & water tanks · 4 High St, Wedderburn · Call Paul 0417 103 441",
+ "addressLine": "4 High St, Wedderburn VIC 3518",
+ "area": "Wedderburn and the Loddon Shire",
+ "areaShort": "Wedderburn & Loddon",
+ "areaText": "Cassia Plumbing is based at 4 High St, Wedderburn, in the Loddon Shire. Call Paul on 0417 103 441.",
+ "mapQuery": "4 High St, Wedderburn VIC 3518",
+ "seoTitle": "Plumber in Wedderburn VIC | Cassia Plumbing",
+ "metaDesc": "Cassia Plumbing, Wedderburn VIC: plumbing and gasfitting, new homes and renovations, blocked drains, water tanks, spouting, wood heaters, roofing and hot water. Call Paul 0417 103 441.",
+ "ownerOrUs": "Paul",
+ "badge": [
+  "Wedderburn local",
+  "Water tanks"
+ ],
+ "hero": {
+  "title": "Plumbing, gas and water tanks for Wedderburn.",
+  "titleHtml": "Plumbing, gas and <em>water tanks</em> for Wedderburn.",
+  "lede": "Plumbing and gasfitting from 4 High St, Wedderburn: new homes and renovations, blocked drains, leaking taps, spouting, wood heaters, roofing, hot water and water tanks.",
+  "trust": [
+   "Plumbing & gasfitting",
+   "Water tank manufacturer",
+   "Hot water & solar"
+  ]
+ },
+ "images": {
+  "hero": "1676210134190-3f2c0d5cf58d",
+  "heroAlt": "Plumber at work on pipes",
+  "about": "1694827893591-af9b80361599",
+  "about2": "1585704032915-c3400ca199e7",
+  "aboutAlt": "Plumbing tools",
+  "gallery": [
+   "1760546120487-ccb54df9838c",
+   "1632759145351-1d592919f522",
+   "1673645652350-6a4c31c1c78f",
+   "1650551182991-b07558247564",
+   "1561361398-d1f7b6cfee79",
+   "1517646287270-a5a9ca602e5c"
+  ]
+ },
+ "servicesHead": "What Cassia Plumbing does",
+ "servicesSub": "Plumbing, gas and more in Wedderburn.",
+ "services": [
+  {
+   "id": "plumbing",
+   "title": "Plumbing & gasfitting",
+   "img": "1650551182991-b07558247564",
+   "short": "General plumbing and gas work.",
+   "long": "Plumbing and gasfitting, including general plumbing jobs around the home.",
+   "points": [
+    "Plumbing",
+    "Gasfitting",
+    "General jobs"
+   ]
+  },
+  {
+   "id": "builds",
+   "title": "New homes & renovations",
+   "img": "1775359924006-557dba8c862b",
+   "short": "Plumbing for builds and renos.",
+   "long": "Plumbing for new homes and renovations.",
+   "points": [
+    "New homes",
+    "Renovations",
+    "Fit-outs"
+   ]
+  },
+  {
+   "id": "drains",
+   "title": "Blocked drains & leaks",
+   "img": "1676210134050-6f12c6898395",
+   "short": "Blocked drains and leaking taps.",
+   "long": "Blocked drains cleared and leaking taps fixed.",
+   "points": [
+    "Blocked drains",
+    "Leaking taps",
+    "Repairs"
+   ]
+  },
+  {
+   "id": "tanks",
+   "title": "Water tanks",
+   "img": "1760546120487-ccb54df9838c",
+   "short": "Tanks made, sold and installed.",
+   "long": "Water tank manufacture, sales and installation.",
+   "points": [
+    "Manufacture",
+    "Sales",
+    "Installation"
+   ]
+  },
+  {
+   "id": "roof",
+   "title": "Roofing, spouting & downpipes",
+   "img": "1676210134188-4c05dd172f89",
+   "short": "Roofs, spouting and downpipes.",
+   "long": "Roofing work and spouting and downpipe repairs.",
+   "points": [
+    "Roofing",
+    "Spouting",
+    "Downpipes"
+   ]
+  },
+  {
+   "id": "hotwater",
+   "title": "Hot water & wood heaters",
+   "img": "1772442198677-10c8e7b46a5f",
+   "short": "Hot water, solar hot water and wood heaters.",
+   "long": "Hot water and solar hot water installations, plus wood heaters.",
+   "points": [
+    "Hot water",
+    "Solar hot water",
+    "Wood heaters"
+   ]
+  }
+ ],
+ "whyHead": "Why call Cassia Plumbing",
+ "whyText": "A Wedderburn plumber and gasfitter who covers everything from blocked drains and leaking taps to water tanks, roofing, wood heaters and hot water.",
+ "why": [
+  "Based in Wedderburn",
+  "Plumbing & gasfitting",
+  "Water tanks made locally",
+  "Roofing & spouting too"
+ ],
+ "galleryHead": "Plumbing around Wedderburn",
+ "gallerySub": "Homes, renovations, tanks and roofs.",
+ "faq": [
+  [
+   "Where are you based?",
+   "4 High St, Wedderburn VIC 3518."
+  ],
+  [
+   "Do you sell water tanks?",
+   "Yes, Cassia Plumbing manufactures, sells and installs water tanks."
+  ],
+  [
+   "Do you do gas work?",
+   "Yes, plumbing and gasfitting."
+  ],
+  [
+   "Can you install solar hot water?",
+   "Yes, hot water and solar hot water installations."
+  ]
+ ],
+ "aboutHead": "About Cassia Plumbing",
+ "aboutSub": "Plumber and gasfitter in Wedderburn.",
+ "aboutParas": [
+  "Cassia Plumbing is a plumbing and gasfitting business at 4 High St, Wedderburn, run by Paul Hounslow.",
+  "We look after new homes and renovations, general plumbing and blocked drains, leaking taps, spouting and downpipes, wood heaters, roofing, and hot water and solar hot water installations.",
+  "We also manufacture, sell and install water tanks. Call Paul on 0417 103 441."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Local",
+   "Based right in Wedderburn."
+  ],
+  [
+   "All-rounder",
+   "Plumbing, gas, tanks and roofs."
+  ],
+  [
+   "Straightforward",
+   "One call to Paul."
+  ]
+ ],
+ "contactHead": "Book a plumber",
+ "contactSub": "Tell us about the job. Or call Paul on 0417 103 441.",
+ "bandText": "Blocked drain, leaking tap or need a tank?",
+ "footerBlurb": "Plumbing, gasfitting and water tanks in Wedderburn, VIC.",
+ "hours": [
+  [
+   "Phone",
+   "0417 103 441"
+  ],
+  [
+   "Location",
+   "4 High St, Wedderburn"
+  ]
+ ],
+ "reviews": [],
+ "theme": {
+  "radius": "10px",
+  "btnRadius": "10px",
+  "h1max": "72px",
+  "logoRadius": 12,
+  "headTrack": "-.02em",
+  "headExtra": "",
+  "headWeight": "800",
+  "icon": "drop",
+  "fontsQuery": "family=Archivo:wght@700;800&family=Source+Sans+3:wght@400;600",
+  "headFont": "'Archivo',system-ui,sans-serif",
+  "bodyFont": "'Source Sans 3',system-ui,sans-serif",
+  "bg": "#F5F8F8",
+  "surface": "#E3EEEE",
+  "ink": "#0F2A2C",
+  "muted": "#4B6466",
+  "line": "#CFE0E0",
+  "brand": "#0E6B6E",
+  "brand2": "#08494B",
+  "accent": "#C9773C",
+  "onAccent": "#FFFFFF",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#0F2A2C",
+  "overlay": "rgba(8,40,42,.62)",
+  "footBg": "#0B2224",
+  "footInk": "#9FBDBE",
+  "footHead": "#E59A62",
+  "logoBg": "#0E6B6E",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "center",
+   "hero": "diagonal",
+   "stats": "strip",
+   "services": "list",
+   "why": "splitR",
+   "gallery": "grid",
+   "reviews": "light",
+   "hours": "mapbg",
+   "cta": "band",
+   "footer": "simple",
+   "pagehead": "solid",
+   "decor": "lines",
+   "btn": "arrow",
+   "order": "C",
+   "eyebrow": false
+  },
+  "hero": "diagonal"
+ }
+}

@@ -1,0 +1,252 @@
+{
+ "ctaLabel": "Call an electrician",
+ "schemaType": "Electrician",
+ "formHead": "Tell us about the electrical job",
+ "formButton": "Send to Ozzy's Electrical",
+ "formExtra": [
+  [
+   "Home, business or industrial?",
+   "jobtype"
+  ]
+ ],
+ "slug": "ozzys-electrical-whyalla",
+ "name": "Ozzy's Electrical Services",
+ "short": "Ozzy's Electrical",
+ "tag": "Electrical contractor · Whyalla SA",
+ "reviewsHead": "Reviews",
+ "reviewsSub": "",
+ "street": "22 Moores Street",
+ "suburb": "Whyalla Stuart",
+ "state": "SA",
+ "postcode": "5608",
+ "phone": "0417 859 079",
+ "phoneIntl": "+61417859079",
+ "topline": "Locally owned electrical contractor since 2002 · Open 24/7 · Whyalla · 0417 859 079",
+ "addressLine": "22 Moores Street, Whyalla Stuart SA 5608",
+ "area": "Whyalla and the surrounding region",
+ "areaShort": "Whyalla region",
+ "areaText": "Ozzy's Electrical Services is based at 22 Moores Street, Whyalla Stuart, and works across the wider Whyalla region. Open 24 hours, 7 days. Call 0417 859 079.",
+ "mapQuery": "22 Moores Street, Whyalla Stuart SA 5608",
+ "seoTitle": "Electrician in Whyalla SA | Ozzy's Electrical Services",
+ "metaDesc": "Ozzy's Electrical Services, Whyalla SA: locally owned electrical contractor since 2002. Domestic, commercial and industrial work, test and tag, smoke alarms, rewiring and repairs. Open 24/7. Call 0417 859 079.",
+ "ownerOrUs": "us",
+ "badge": [
+  "Since 2002",
+  "Open 24/7"
+ ],
+ "hero": {
+  "title": "Whyalla's electrician, any hour.",
+  "titleHtml": "Whyalla's electrician, <em>any hour.</em>",
+  "lede": "Domestic, commercial and industrial electrical work from a locally owned, fully licensed Whyalla business, in business since 2002 and open 24 hours, 7 days.",
+  "trust": [
+   "Fully licensed",
+   "Locally owned since 2002",
+   "Open 24 hours, 7 days"
+  ]
+ },
+ "images": {
+  "hero": "1621905251189-08b45d6a269e",
+  "heroAlt": "Electrician working on a switchboard",
+  "about": "1544724569-5f546fd6f2b5",
+  "about2": "1646640381839-02748ae8ddf0",
+  "aboutAlt": "Electrical wiring and tools",
+  "gallery": [
+   "1555963966-b7ae5404b6ed",
+   "1682345262055-8f95f3c513ea",
+   "1624397640148-949b1732bb0a",
+   "1700529289398-dd313f11c9cc",
+   "1597502310092-31cdaa35b46d",
+   "1576446468729-7674e99608f5"
+  ]
+ },
+ "servicesHead": "Electrical services",
+ "servicesSub": "Homes, offices, buildings and factories around Whyalla.",
+ "services": [
+  {
+   "id": "domestic",
+   "title": "Domestic electrical",
+   "img": "1576446468729-7674e99608f5",
+   "short": "Electrical work for your home.",
+   "long": "Domestic electrical work, including house lights, sensor lights and wired features.",
+   "points": [
+    "House lights",
+    "Sensor lights",
+    "Wired features"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Commercial & industrial",
+   "img": "1555963966-b7ae5404b6ed",
+   "short": "Offices, buildings and factories.",
+   "long": "Commercial and industrial electrical work for buildings, factories and offices.",
+   "points": [
+    "Offices",
+    "Buildings",
+    "Factories"
+   ]
+  },
+  {
+   "id": "smoke",
+   "title": "Smoke alarms",
+   "img": "1700529289398-dd313f11c9cc",
+   "short": "Smoke alarms and detectors.",
+   "long": "Smoke alarm and smoke detector installation.",
+   "points": [
+    "Smoke alarms",
+    "Detectors",
+    "Installation"
+   ]
+  },
+  {
+   "id": "test",
+   "title": "Testing, tagging & inspection",
+   "img": "1597502310092-31cdaa35b46d",
+   "short": "Test and tag, testing and inspection.",
+   "long": "Testing and tagging, plus electrical testing and inspection.",
+   "points": [
+    "Test & tag",
+    "Testing",
+    "Inspection"
+   ]
+  },
+  {
+   "id": "rewire",
+   "title": "Rewiring & repairs",
+   "img": "1646640381839-02748ae8ddf0",
+   "short": "Rewires and electrical repairs.",
+   "long": "Rewiring and electrical repairs.",
+   "points": [
+    "Rewiring",
+    "Repairs",
+    "Fault work"
+   ]
+  },
+  {
+   "id": "hv",
+   "title": "High voltage & drawings",
+   "img": "1624397640148-949b1732bb0a",
+   "short": "HV maintenance and electrical drawings.",
+   "long": "High-voltage maintenance and electrical drawings.",
+   "points": [
+    "HV maintenance",
+    "Electrical drawings",
+    "Industrial"
+   ]
+  }
+ ],
+ "whyHead": "Why Whyalla calls Ozzy's",
+ "whyText": "A locally owned and operated, fully licensed electrical business in Whyalla since 2002, open 24 hours a day, 7 days a week.",
+ "why": [
+  "Locally owned & operated",
+  "Fully licensed",
+  "In business since 2002",
+  "Open 24/7"
+ ],
+ "galleryHead": "Electrical work around Whyalla",
+ "gallerySub": "Homes, offices, buildings and factories.",
+ "faq": [
+  [
+   "Where are you based?",
+   "22 Moores Street, Whyalla Stuart SA 5608."
+  ],
+  [
+   "When are you open?",
+   "24 hours a day, 7 days a week."
+  ],
+  [
+   "Do you do commercial and industrial work?",
+   "Yes, domestic, commercial and industrial electrical work, including high-voltage maintenance."
+  ],
+  [
+   "Do you do test and tag?",
+   "Yes, testing and tagging, plus testing and inspection."
+  ]
+ ],
+ "aboutHead": "About Ozzy's Electrical Services",
+ "aboutSub": "Locally owned in Whyalla since 2002.",
+ "aboutParas": [
+  "Ozzy's Electrical Services is a locally owned and operated, fully licensed electrical contractor based at 22 Moores Street, Whyalla Stuart, in business since 2002.",
+  "We do domestic, commercial and industrial electrical work for homes, offices, buildings and factories, from smoke alarms, sensor lights and house lights to rewiring, repairs, high-voltage maintenance, testing and inspection, test and tag and electrical drawings.",
+  "We're open 24 hours, 7 days. Call 0417 859 079."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Local",
+   "Whyalla owned and operated."
+  ],
+  [
+   "Licensed",
+   "A fully licensed business."
+  ],
+  [
+   "Available",
+   "Open 24 hours, 7 days."
+  ]
+ ],
+ "contactHead": "Get an electrician",
+ "contactSub": "Tell us about the job. Or call 0417 859 079, any time.",
+ "bandText": "Power problem? We're open 24/7.",
+ "footerBlurb": "Locally owned electrical contractor in Whyalla since 2002.",
+ "hours": [
+  [
+   "Every day",
+   "Open 24 hours"
+  ],
+  [
+   "Location",
+   "22 Moores St, Whyalla Stuart"
+  ]
+ ],
+ "reviews": [],
+ "theme": {
+  "radius": "2px",
+  "btnRadius": "2px",
+  "h1max": "92px",
+  "logoRadius": 2,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "700",
+  "icon": "plug",
+  "fontsQuery": "family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600",
+  "headFont": "'Barlow Condensed',system-ui,sans-serif",
+  "bodyFont": "'Barlow',system-ui,sans-serif",
+  "bg": "#F6F6F3",
+  "surface": "#ECECE6",
+  "ink": "#17181B",
+  "muted": "#55575E",
+  "line": "#DADAD2",
+  "brand": "#22252B",
+  "brand2": "#0E1013",
+  "accent": "#F5C518",
+  "onAccent": "#17181B",
+  "onBrand": "#FFFFFF",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#17181B",
+  "overlay": "rgba(14,16,19,.66)",
+  "footBg": "#0E1013",
+  "footInk": "#A7A9AF",
+  "footHead": "#F5C518",
+  "logoBg": "#F5C518",
+  "logoFg": "#17181B",
+  "layout": {
+   "nav": "split",
+   "hero": "stack",
+   "stats": "ticker",
+   "services": "alt",
+   "why": "stackimg",
+   "gallery": "bento",
+   "reviews": "cards",
+   "hours": "grid",
+   "cta": "dark",
+   "footer": "grid",
+   "pagehead": "image",
+   "decor": "grid",
+   "btn": "flat",
+   "order": "A",
+   "eyebrow": true
+  },
+  "hero": "stack"
+ }
+}
