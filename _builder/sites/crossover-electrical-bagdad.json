@@ -1,0 +1,273 @@
+{
+ "schemaType": "Electrician",
+ "formButton": "Send enquiry",
+ "street": "79 Swan St",
+ "reviewsSub": "From SureQuote reviews.",
+ "slug": "crossover-electrical-bagdad",
+ "name": "Crossover Electrical",
+ "short": "Crossover Electrical",
+ "tag": "Electrician · Bagdad TAS",
+ "ctaLabel": "Book an electrician",
+ "formHead": "Electrical enquiry",
+ "reviewsHead": "What Southern Midlands customers say",
+ "suburb": "Bagdad",
+ "state": "TAS",
+ "postcode": "7030",
+ "phone": "0417 391 346",
+ "topline": "Electrician in Bagdad & the Southern Midlands · Call Jason 0417 391 346",
+ "addressLine": "79 Swan St, Bagdad TAS 7030",
+ "area": "Bagdad and surrounds",
+ "areaShort": "Bagdad",
+ "areaText": "Crossover Electrical is based in Bagdad TAS. Call Jason on 0417 391 346.",
+ "mapQuery": "79 Swan St, Bagdad TAS 7030",
+ "seoTitle": "Electrician in Bagdad TAS",
+ "metaDesc": "Crossover Electrical in Bagdad TAS: power points, lighting, EV chargers, smoke alarms, switchboards and fault finding. 5.0★ from 14 SureQuote reviews. Call 0417 391 346.",
+ "ownerOrUs": "Jason",
+ "badge": [
+  "5.0★ on SureQuote",
+  "Bagdad local"
+ ],
+ "hero": {
+  "title": "A punctual, friendly electrician in Bagdad.",
+  "titleHtml": "Punctual, friendly<br>electrical work.",
+  "lede": "Power points, lighting, EV chargers, smoke alarms and switchboards. Customers say Jason keeps them informed, turns up on time, works clean and gives honest advice.",
+  "trust": [
+   "Keeps you informed",
+   "Clean & tidy",
+   "Honest advice"
+  ]
+ },
+ "images": {
+  "hero": "1621905251189-08b45d6a269e",
+  "heroAlt": "Electrician working on a switchboard",
+  "about": "1544724569-5f546fd6f2b5",
+  "about2": "1758101755915-462eddc23f57",
+  "aboutAlt": "Electrician at work",
+  "gallery": [
+   "1780034766312-73825064806c",
+   "1576446468729-7674e99608f5",
+   "1635335874521-7987db781153",
+   "1783419752280-46a2073ef7dc",
+   "1646640381839-02748ae8ddf0",
+   "1660330589693-99889d60181e"
+  ]
+ },
+ "servicesHead": "Electrical services",
+ "servicesSub": "Home electrical work in Bagdad and around.",
+ "services": [
+  {
+   "id": "power",
+   "title": "Power points & switches",
+   "img": "1635335874521-7987db781153",
+   "short": "Extra power points and switches.",
+   "long": "New and extra power points and switches, and dedicated circuits where you need them.",
+   "points": [
+    "Power points",
+    "Switches",
+    "Dedicated circuits"
+   ]
+  },
+  {
+   "id": "lighting",
+   "title": "Lighting & ceiling fans",
+   "img": "1576446468729-7674e99608f5",
+   "short": "Lighting installs and upgrades.",
+   "long": "Lighting installation and upgrades, plus ceiling fans.",
+   "points": [
+    "Lighting",
+    "Upgrades",
+    "Ceiling fans"
+   ]
+  },
+  {
+   "id": "ev",
+   "title": "EV chargers",
+   "img": "1780034766312-73825064806c",
+   "short": "Home EV charger installs.",
+   "long": "EV charger installation at home, often along with extra power points.",
+   "points": [
+    "EV chargers",
+    "Extra circuits",
+    "Home installs"
+   ]
+  },
+  {
+   "id": "safety",
+   "title": "Smoke alarms & safety",
+   "img": "1646640381839-02748ae8ddf0",
+   "short": "Smoke alarms and inspections.",
+   "long": "Smoke alarms, safety inspections and fault finding, with honest advice about what you do and don't need.",
+   "points": [
+    "Smoke alarms",
+    "Safety inspections",
+    "Fault finding"
+   ]
+  },
+  {
+   "id": "switchboard",
+   "title": "Switchboards & security",
+   "img": "1758101755915-462eddc23f57",
+   "short": "Switchboard upgrades and cameras.",
+   "long": "Switchboard upgrades and security camera installs.",
+   "points": [
+    "Switchboard upgrades",
+    "Security cameras",
+    "Wiring"
+   ]
+  }
+ ],
+ "whyHead": "Why locals call Jason",
+ "whyText": "Reviewers keep coming back to the same things: punctual, great communication, clean and tidy, and honest about what you actually need.",
+ "why": [
+  "5.0★ from 14 SureQuote reviews",
+  "Keeps you informed",
+  "Clean and tidy worker",
+  "Honest advice"
+ ],
+ "galleryHead": "Electrical work",
+ "gallerySub": "Chargers, lighting and switchboards.",
+ "faq": [
+  [
+   "Where are you based?",
+   "Bagdad, Tasmania."
+  ],
+  [
+   "Do you install EV chargers?",
+   "Yes, EV chargers are installed at home, along with extra power points if needed."
+  ],
+  [
+   "Will you tell me if I don't need an upgrade?",
+   "Yes, customers say Jason is honest about what's needed and what can legally be done."
+  ],
+  [
+   "How do I book?",
+   "Call or text Jason on 0417 391 346, or send the form."
+  ]
+ ],
+ "aboutHead": "About Crossover Electrical",
+ "aboutSub": "Jason, electrician in Bagdad TAS.",
+ "aboutParas": [
+  "Crossover Electrical is an electrical business in Bagdad, Tasmania.",
+  "Jason does power points and switches, lighting, ceiling fans, smoke alarms, switchboard upgrades, safety inspections, fault finding, EV chargers and security cameras.",
+  "Customers describe him as professional, punctual and friendly, and say he keeps them informed and even tries to fit them in when he has extra time."
+ ],
+ "valuesHead": "How Jason works",
+ "values": [
+  [
+   "Communication",
+   "Lets you know when your job is coming up."
+  ],
+  [
+   "Punctual",
+   "On time on the day of the job."
+  ],
+  [
+   "Tidy",
+   "A very clean and tidy worker."
+  ]
+ ],
+ "contactHead": "Book an electrician",
+ "contactSub": "Tell Jason about the job and he'll get back to you. Or call 0417 391 346.",
+ "bandText": "Need a sparky in Bagdad?",
+ "footerBlurb": "Electrician in Bagdad TAS.",
+ "hours": [
+  [
+   "Phone",
+   "0417 391 346"
+  ],
+  [
+   "Location",
+   "79 Swan St, Bagdad"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Fantastic service Jason Really appreciated that he kept me informed when my job was coming up.",
+   "who": "Carmel",
+   "src": "SureQuote"
+  },
+  {
+   "text": "If you're looking for an electrician that is professional punctual and friendly you can't go past crossover electrical.",
+   "who": "Shaun",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Very helpful and efficient. He was punctual on the day of the job and very efficiently finished the wiring.",
+   "who": "Sharon",
+   "src": "SureQuote"
+  },
+  {
+   "text": "He was really great with communicating and he even tried to fit us in when he had extra time.",
+   "who": "Emma",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Very clean and tidy worker. Highly recommended.",
+   "who": "Meekas",
+   "src": "SureQuote"
+  }
+ ],
+ "rating": 5,
+ "reviewCount": 14,
+ "ratingSource": "SureQuote",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "Power points, lighting, EV charger or other?",
+   "jobtype"
+  ]
+ ],
+ "theme": {
+  "radius": "10px",
+  "btnRadius": "10px",
+  "h1max": "60px",
+  "logoRadius": 10,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "800",
+  "onBrand": "#FFFFFF",
+  "onAccent": "#FFFFFF",
+  "icon": "plug",
+  "fontsQuery": "family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500",
+  "headFont": "'Red Hat Display',system-ui,sans-serif",
+  "bodyFont": "'Red Hat Text',system-ui,sans-serif",
+  "bg": "#FFFFFF",
+  "surface": "#EEF2F7",
+  "ink": "#141B2D",
+  "muted": "#556079",
+  "line": "#DCE2EC",
+  "brand": "#1D3557",
+  "brand2": "#12233B",
+  "accent": "#E63946",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#1D3557",
+  "overlay": "rgba(14,24,42,.6)",
+  "footBg": "#12233B",
+  "footInk": "#A8B3C7",
+  "footHead": "#F1FAEE",
+  "logoBg": "#E63946",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "center",
+   "hero": "center",
+   "stats": "strip",
+   "services": "cards",
+   "why": "split",
+   "gallery": "strip",
+   "reviews": "light",
+   "hours": "grid",
+   "cta": "card",
+   "footer": "grid",
+   "pagehead": "solid",
+   "decor": "none",
+   "btn": "shadow",
+   "order": "D",
+   "eyebrow": true
+  },
+  "hero": "center"
+ },
+ "phoneIntl": "+61417391346"
+}

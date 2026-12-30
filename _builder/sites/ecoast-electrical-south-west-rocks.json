@@ -1,0 +1,274 @@
+{
+ "schemaType": "Electrician",
+ "formButton": "Send enquiry",
+ "street": "",
+ "reviewsSub": "From SureQuote reviews.",
+ "slug": "ecoast-electrical-south-west-rocks",
+ "name": "ECoast Electrical",
+ "short": "ECoast Electrical",
+ "tag": "Electrician · South West Rocks NSW",
+ "ctaLabel": "Get an electrical quote",
+ "formHead": "Electrical quote",
+ "reviewsHead": "What Macleay Valley customers say",
+ "suburb": "South West Rocks",
+ "state": "NSW",
+ "postcode": "2431",
+ "phone": "0423 876 945",
+ "facebook": "https://www.facebook.com/ecoastelectrical/",
+ "topline": "Locally owned electricians · South West Rocks & the Macleay Valley · 0423 876 945",
+ "addressLine": "South West Rocks NSW 2431",
+ "area": "South West Rocks, Kempsey and the Macleay Valley",
+ "areaShort": "Macleay Valley",
+ "areaText": "ECoast Electrical is locally owned and operated in South West Rocks, working across the Macleay Valley and surrounding areas. Call 0423 876 945.",
+ "mapQuery": "South West Rocks NSW 2431",
+ "seoTitle": "Electrician in South West Rocks & Kempsey NSW",
+ "metaDesc": "ECoast Electrical: locally owned electricians in South West Rocks for homes, businesses and new builds across the Macleay Valley. 5.0★ on SureQuote. Call 0423 876 945.",
+ "ownerOrUs": "us",
+ "badge": [
+  "5.0★ on SureQuote",
+  "Locally owned"
+ ],
+ "hero": {
+  "title": "Local electricians for the Macleay Valley.",
+  "titleHtml": "Local sparkies for the<br>Macleay Valley.",
+  "lede": "ECoast Electrical designs, installs and maintains electrical systems for homes, businesses and new builds around South West Rocks and Kempsey. Customers say Dylan is punctual, explains things clearly and leaves the place clean.",
+  "trust": [
+   "Punctual",
+   "Cleans up after",
+   "Fast quotes"
+  ]
+ },
+ "images": {
+  "hero": "1758101755915-462eddc23f57",
+  "heroAlt": "Electrician working on a switchboard",
+  "about": "1621905251189-08b45d6a269e",
+  "about2": "1700529289398-dd313f11c9cc",
+  "aboutAlt": "Electrician at work",
+  "gallery": [
+   "1576446468729-7674e99608f5",
+   "1635335874521-7987db781153",
+   "1660330589693-99889d60181e",
+   "1668097613572-40b7c11c8727",
+   "1555963966-b7ae5404b6ed",
+   "1682345262055-8f95f3c513ea"
+  ]
+ },
+ "servicesHead": "Electrical services",
+ "servicesSub": "Domestic, commercial and industrial work around the Macleay Valley.",
+ "services": [
+  {
+   "id": "lighting",
+   "title": "Lighting & ceiling fans",
+   "img": "1700529289398-dd313f11c9cc",
+   "short": "Downlights, pendants, fans.",
+   "long": "New light fittings, downlights, pendant lighting and ceiling fans, swapped out or installed new, with the old fittings taken away.",
+   "points": [
+    "Downlights",
+    "Pendant lighting",
+    "Ceiling fans"
+   ]
+  },
+  {
+   "id": "homes",
+   "title": "New homes & renovations",
+   "img": "1621905251189-08b45d6a269e",
+   "short": "Full electrical fit-outs.",
+   "long": "Complete electrical fit-outs on new homes, like a recent new build in Sancrox, plus rewiring and new installations in existing homes.",
+   "points": [
+    "New-home fit-outs",
+    "Rewiring",
+    "Installations & repairs"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Commercial fit-outs",
+   "img": "1555963966-b7ae5404b6ed",
+   "short": "Shops, offices and cafes.",
+   "long": "Office and business fit-outs, energy-efficient lighting and preventative maintenance, including commercial kitchen equipment for a beachside cafe and a fit-out for a Kempsey business.",
+   "points": [
+    "Business fit-outs",
+    "Cafe kitchens",
+    "Maintenance"
+   ]
+  },
+  {
+   "id": "data",
+   "title": "TV, data & security",
+   "img": "1668097613572-40b7c11c8727",
+   "short": "Data, TV and security systems.",
+   "long": "Design, installation and maintenance of TV and data cabling and security systems for homes and businesses.",
+   "points": [
+    "Data cabling",
+    "TV points",
+    "Security systems"
+   ]
+  },
+  {
+   "id": "faults",
+   "title": "Faults & emergencies",
+   "img": "1635335874521-7987db781153",
+   "short": "Power outages and faults.",
+   "long": "Rapid response for power outages, electrical faults and safety concerns around South West Rocks and Kempsey.",
+   "points": [
+    "Power outages",
+    "Fault finding",
+    "Safety concerns"
+   ]
+  }
+ ],
+ "whyHead": "Why locals call ECoast",
+ "whyText": "Reviewers keep mentioning the same things: on time for an early start, clear explanations, reasonable prices, and the job left clean.",
+ "why": [
+  "5.0★ from 54 SureQuote reviews",
+  "Locally owned & operated",
+  "Homes, businesses & new builds",
+  "Tidy, punctual work"
+ ],
+ "galleryHead": "Recent electrical work",
+ "gallerySub": "Lighting, switchboards and fit-outs.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "South West Rocks, Kempsey and the Macleay Valley and surrounding areas."
+  ],
+  [
+   "Do you do commercial work?",
+   "Yes: domestic, commercial and industrial, including business fit-outs and cafe kitchens."
+  ],
+  [
+   "Can you swap old light fittings and fans?",
+   "Yes, light fittings, downlights, pendants and ceiling fans, and the old fittings are taken away."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text 0423 876 945, or send the form."
+  ]
+ ],
+ "aboutHead": "About ECoast Electrical",
+ "aboutSub": "Locally owned electricians in South West Rocks.",
+ "aboutParas": [
+  "ECoast Electrical is a locally owned and operated electrical business based in South West Rocks NSW, working across the Macleay Valley and surrounding areas.",
+  "The team handles the design, installation and maintenance of electrical systems, TV and data for domestic, commercial and industrial customers, from new-home fit-outs to cafe kitchens.",
+  "Customers describe Dylan as professional, informative and hard working, and often mention fast quotes and a clean, tidy finish."
+ ],
+ "valuesHead": "How ECoast works",
+ "values": [
+  [
+   "On time",
+   "Turns up when booked, even for an 8am start."
+  ],
+  [
+   "Clear advice",
+   "Explains the options so you can decide."
+  ],
+  [
+   "Clean finish",
+   "Tidies up and takes the old fittings away."
+  ]
+ ],
+ "contactHead": "Get an electrical quote",
+ "contactSub": "Tell us about the job and we'll get back to you. Or call 0423 876 945.",
+ "bandText": "Need a sparky in the Macleay Valley?",
+ "footerBlurb": "Locally owned electricians in South West Rocks NSW.",
+ "hours": [
+  [
+   "Mon–Fri",
+   "7:00am – 5:00pm"
+  ],
+  [
+   "Sat–Sun",
+   "Closed"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "I highly recommend Dylan Cameron for being professional, informative, hard working, polite and a nice person.",
+   "who": "Sue-ellen",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Dylan is an excellent choice for excellent electrical services.",
+   "who": "Rhonda",
+   "src": "SureQuote"
+  },
+  {
+   "text": "I had the pleasure of working with Dylan recently, and I couldn't be more impressed with the service provided.",
+   "who": "Keely",
+   "src": "SureQuote"
+  },
+  {
+   "text": "I contacted Dylan from ECoast Electrical to install 3 overhead fans and update our lighting to down lights in our unit.",
+   "who": "Victoria",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Exceptional service.",
+   "who": "Raghavendra",
+   "src": "Google"
+  }
+ ],
+ "rating": 5,
+ "reviewCount": 54,
+ "ratingSource": "SureQuote",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "Lighting, fit-out, data or other?",
+   "jobtype"
+  ]
+ ],
+ "theme": {
+  "radius": "14px",
+  "btnRadius": "999px",
+  "h1max": "66px",
+  "logoRadius": 12,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "onAccent": "#1A1A1A",
+  "icon": "bulb",
+  "fontsQuery": "family=Outfit:wght@500;700&family=Figtree:wght@400;600",
+  "headFont": "'Outfit',system-ui,sans-serif",
+  "bodyFont": "'Figtree',system-ui,sans-serif",
+  "bg": "#F5F9FB",
+  "surface": "#E3EEF3",
+  "ink": "#0D2533",
+  "muted": "#4B6372",
+  "line": "#CFE0E8",
+  "brand": "#0B4F6C",
+  "brand2": "#073449",
+  "accent": "#FFC93C",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#0B4F6C",
+  "overlay": "rgba(5,30,45,.62)",
+  "footBg": "#073449",
+  "footInk": "#A9C3D1",
+  "footHead": "#FFC93C",
+  "logoBg": "#0B4F6C",
+  "logoFg": "#FFC93C",
+  "layout": {
+   "nav": "split",
+   "hero": "card",
+   "stats": "ticker",
+   "services": "side",
+   "why": "splitR",
+   "gallery": "strip",
+   "reviews": "slider",
+   "hours": "cards",
+   "cta": "card",
+   "footer": "bold",
+   "pagehead": "image",
+   "decor": "blob",
+   "btn": "arrow",
+   "order": "B",
+   "eyebrow": true
+  },
+  "hero": "card"
+ },
+ "phoneIntl": "+61423876945"
+}

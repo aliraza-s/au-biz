@@ -1,0 +1,236 @@
+{
+ "schemaType": "HomeAndConstructionBusiness",
+ "formButton": "Request a free quote",
+ "street": "",
+ "reviewsSub": "",
+ "slug": "tobys-grow-mow-hayborough",
+ "name": "Toby's Grow & Mow",
+ "short": "Toby's Grow & Mow",
+ "tag": "Lawn mowing & gardening · Victor Harbor SA",
+ "ctaLabel": "Get a free quote",
+ "formHead": "Free mowing quote",
+ "reviewsHead": "Rated by Victor Harbor customers",
+ "suburb": "Hayborough",
+ "state": "SA",
+ "postcode": "5211",
+ "phone": "0422 917 321",
+ "facebook": "https://www.facebook.com/624721694063497",
+ "topline": "Locally owned lawn & garden care · Victor Harbor to Goolwa · 0422 917 321",
+ "addressLine": "Hayborough SA 5211",
+ "area": "Victor Harbor, Encounter Bay, Port Elliot, Middleton, Goolwa and surrounds",
+ "areaShort": "Victor Harbor",
+ "areaText": "Toby's Grow & Mow is locally owned and operated in Hayborough, servicing Victor Harbor, Encounter Bay, Port Elliot, Middleton, Goolwa and surrounding areas. Call 0422 917 321.",
+ "mapQuery": "Hayborough SA 5211",
+ "seoTitle": "Lawn Mowing & Garden Care in Victor Harbor SA",
+ "metaDesc": "Toby's Grow & Mow: locally owned lawn mowing, edging, hedging and garden tidy-ups in Victor Harbor, Port Elliot and Goolwa. 5.0★ on Google. Free quotes: 0422 917 321.",
+ "ownerOrUs": "us",
+ "badge": [
+  "5.0★ on Google",
+  "Free quotes"
+ ],
+ "hero": {
+  "title": "Lawns and gardens kept looking sharp.",
+  "titleHtml": "Lawns & gardens,<br>kept looking sharp.",
+  "lede": "Regular fortnightly mowing, edging, hedging and garden tidy-ups around Victor Harbor, Port Elliot and Goolwa. Locally owned and operated, with free, no-obligation quotes.",
+  "trust": [
+   "Fortnightly mowing",
+   "Garden clean-outs",
+   "Free quotes"
+  ]
+ },
+ "images": {
+  "hero": "1734303023491-db8037a21f09",
+  "heroAlt": "Man mowing a lawn",
+  "about": "1668120089662-42642838cfef",
+  "about2": "1764969370921-7c8df49171cd",
+  "aboutAlt": "Green lawn and garden beds",
+  "gallery": [
+   "1458245201577-fc8a130b8829",
+   "1689728318937-17d24bc0a65c",
+   "1761637822930-fb1c1a3df94d",
+   "1779636489740-6077a4198be6",
+   "1761637823622-eaaaee0660db",
+   "1668120089662-42642838cfef"
+  ]
+ },
+ "servicesHead": "Lawn & garden services",
+ "servicesSub": "Regular care or a one-off tidy-up, across the south coast.",
+ "services": [
+  {
+   "id": "mowing",
+   "title": "Lawn mowing & edging",
+   "img": "1734303023491-db8037a21f09",
+   "short": "Regular fortnightly mowing.",
+   "long": "Lawn mowing and edging, with regular fortnightly plans to keep the yard looking neat all season.",
+   "points": [
+    "Mowing",
+    "Edging",
+    "Fortnightly plans"
+   ]
+  },
+  {
+   "id": "maintenance",
+   "title": "Garden maintenance",
+   "img": "1668120089662-42642838cfef",
+   "short": "Ongoing garden care.",
+   "long": "Regular garden maintenance, weed control and planting, so the beds stay tidy between visits.",
+   "points": [
+    "Weed control",
+    "Planting",
+    "Regular visits"
+   ]
+  },
+  {
+   "id": "hedging",
+   "title": "Hedging & pruning",
+   "img": "1764969370921-7c8df49171cd",
+   "short": "Hedges and light pruning.",
+   "long": "Hedging, light pruning and trimming of shrubs, like the Viburnum trimmed during a recent front-garden clean-out.",
+   "points": [
+    "Hedges",
+    "Light pruning",
+    "Shrub trimming"
+   ]
+  },
+  {
+   "id": "cleanups",
+   "title": "Garden clean-outs",
+   "img": "1761637822930-fb1c1a3df94d",
+   "short": "Tidy-ups and seasonal cleanups.",
+   "long": "Garden tidy-ups and seasonal cleanups, including big clean-outs of overgrown and self-seeded plants.",
+   "points": [
+    "Overgrown gardens",
+    "Seasonal cleanups",
+    "Before & after"
+   ]
+  }
+ ],
+ "whyHead": "Why locals choose Toby's",
+ "whyText": "A locally owned business that looks after lawns and gardens from Victor Harbor to Goolwa, with free, no-obligation quotes.",
+ "why": [
+  "5.0★ from 7 Google reviews",
+  "Locally owned & operated",
+  "Free, no-obligation quotes",
+  "Fortnightly mowing plans"
+ ],
+ "galleryHead": "Lawns & gardens",
+ "gallerySub": "Fresh cuts and tidy beds.",
+ "faq": [
+  [
+   "What areas do you cover?",
+   "Victor Harbor, Encounter Bay, Port Elliot, Middleton, Goolwa and surrounding areas."
+  ],
+  [
+   "Do you do regular mowing?",
+   "Yes, regular fortnightly mowing and ongoing maintenance."
+  ],
+  [
+   "Can you tackle an overgrown garden?",
+   "Yes, garden tidy-ups and big clean-outs are part of the job."
+  ],
+  [
+   "Are quotes free?",
+   "Yes, free and no obligation. Call 0422 917 321 or send the form."
+  ]
+ ],
+ "aboutHead": "About Toby's Grow & Mow",
+ "aboutSub": "Locally owned lawn and garden care.",
+ "aboutParas": [
+  "Toby's Grow & Mow is a locally owned and operated lawn mowing and garden maintenance business based in Hayborough, near Victor Harbor SA.",
+  "We service Victor Harbor, Encounter Bay, Port Elliot, Middleton, Goolwa and surrounding areas, from regular fortnightly mowing to hedging, weed control, planting and full garden clean-outs.",
+  "Call 0422 917 321 for a free, no-obligation quote."
+ ],
+ "valuesHead": "How we work",
+ "values": [
+  [
+   "Regular",
+   "Fortnightly visits keep things neat."
+  ],
+  [
+   "Local",
+   "Owned and operated on the south coast."
+  ],
+  [
+   "No obligation",
+   "Free quotes, no pressure."
+  ]
+ ],
+ "contactHead": "Get a free quote",
+ "contactSub": "Tell us about your lawn or garden and we'll get back to you. Or call 0422 917 321.",
+ "bandText": "Want your weekends back?",
+ "footerBlurb": "Lawn mowing & garden care in Victor Harbor SA.",
+ "hours": [
+  [
+   "Mon–Fri",
+   "8:00am – 5:00pm"
+  ],
+  [
+   "Sat–Sun",
+   "Closed"
+  ]
+ ],
+ "reviews": [],
+ "rating": 5,
+ "reviewCount": 7,
+ "ratingSource": "Google",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "Mowing, garden or clean-out?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "18px",
+  "btnRadius": "999px",
+  "h1max": "70px",
+  "logoRadius": 999,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "600",
+  "onBrand": "#FFFFFF",
+  "onAccent": "#1A1A1A",
+  "icon": "mower",
+  "fontsQuery": "family=Fredoka:wght@500;600&family=Nunito:wght@400;700",
+  "headFont": "'Fredoka',system-ui,sans-serif",
+  "bodyFont": "'Nunito',system-ui,sans-serif",
+  "bg": "#FAFAF3",
+  "surface": "#EEF2DF",
+  "ink": "#1F2A14",
+  "muted": "#5B6650",
+  "line": "#DCE3C8",
+  "brand": "#4C7A2A",
+  "brand2": "#355A1B",
+  "accent": "#F2C14E",
+  "headerBg": "#FAFAF3",
+  "headerInk": "#355A1B",
+  "overlay": "rgba(28,45,15,.6)",
+  "footBg": "#24361A",
+  "footInk": "#BFCBAE",
+  "footHead": "#F2C14E",
+  "logoBg": "#4C7A2A",
+  "logoFg": "#F2C14E",
+  "layout": {
+   "nav": "pill",
+   "hero": "split",
+   "stats": "pills",
+   "services": "tiles",
+   "why": "band",
+   "gallery": "bento",
+   "reviews": "cards",
+   "hours": "mapbg",
+   "cta": "dark",
+   "footer": "simple",
+   "pagehead": "light",
+   "decor": "dots",
+   "btn": "flat",
+   "order": "E",
+   "eyebrow": true
+  },
+  "hero": "split"
+ },
+ "phoneIntl": "+61422917321"
+}
