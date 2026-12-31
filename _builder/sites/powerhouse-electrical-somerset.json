@@ -1,0 +1,249 @@
+{
+ "schemaType": "Electrician",
+ "formButton": "Send electrical enquiry",
+ "street": "",
+ "reviewsSub": "From SureQuote reviews.",
+ "slug": "powerhouse-electrical-somerset",
+ "name": "PowerHouse Electrical",
+ "short": "PowerHouse Electrical",
+ "tag": "Electrician · Somerset TAS",
+ "ctaLabel": "Call Rory",
+ "formHead": "Electrical quote",
+ "reviewsHead": "What North West customers say",
+ "suburb": "Somerset",
+ "state": "TAS",
+ "postcode": "7322",
+ "phone": "0455 500 145",
+ "topline": "Prompt local electrician · Somerset & surrounds, North West Tasmania · Call Rory 0455 500 145",
+ "addressLine": "Somerset TAS 7322",
+ "area": "Somerset and surrounding areas",
+ "areaShort": "Somerset",
+ "areaText": "PowerHouse Electrical is based in Somerset and covers surrounding areas on Tasmania's North West Coast. Call Rory on 0455 500 145.",
+ "mapQuery": "Somerset TAS 7322",
+ "seoTitle": "Electrician in Somerset TAS",
+ "metaDesc": "PowerHouse Electrical: prompt, professional electrician in Somerset TAS and surrounds. Fault fixes, spa electrics and more. 5.0★ on SureQuote. Call Rory 0455 500 145.",
+ "ownerOrUs": "Rory",
+ "badge": [
+  "5.0★ on SureQuote",
+  "Prompt service"
+ ],
+ "hero": {
+  "title": "Prompt, professional electrical work in Somerset.",
+  "titleHtml": "Prompt, professional<br>sparky in Somerset.",
+  "lede": "Rory attends promptly, explains everything clearly and leaves the place spotless. Customers call him reliable, honest and easy to get hold of.",
+  "trust": [
+   "Attends promptly",
+   "Explains everything",
+   "Leaves it spotless"
+  ]
+ },
+ "images": {
+  "hero": "1758101755915-462eddc23f57",
+  "heroAlt": "Electrician working on a switchboard",
+  "about": "1621905251189-08b45d6a269e",
+  "about2": "1646640381839-02748ae8ddf0",
+  "aboutAlt": "Electrician at work",
+  "gallery": [
+   "1576446468729-7674e99608f5",
+   "1660330589693-99889d60181e",
+   "1544724569-5f546fd6f2b5",
+   "1761507320645-b11a00bfcc34",
+   "1783419752280-46a2073ef7dc",
+   "1635335874521-7987db781153"
+  ]
+ },
+ "servicesHead": "Electrical services",
+ "servicesSub": "Fast help when something's not working.",
+ "services": [
+  {
+   "id": "faults",
+   "title": "Faults & repairs",
+   "img": "1660330589693-99889d60181e",
+   "short": "Electrical problems found and fixed fast.",
+   "long": "When something electrical stops working, Rory gets out promptly, finds the problem and fixes it efficiently.",
+   "points": [
+    "Prompt call-outs",
+    "Fault finding",
+    "Efficient repairs"
+   ]
+  },
+  {
+   "id": "spa",
+   "title": "Spa electrics",
+   "img": "1783419752280-46a2073ef7dc",
+   "short": "Spa electrical issues sorted.",
+   "long": "Spa playing up? One customer reached out to Rory with a spa issue and had it fixed within 2 days.",
+   "points": [
+    "Spa issues",
+    "Fixed within days",
+    "Professional work"
+   ]
+  },
+  {
+   "id": "general",
+   "title": "General electrical",
+   "img": "1576446468729-7674e99608f5",
+   "short": "Electrical jobs around home and work.",
+   "long": "Other electrical work around the home. Rory explains everything clearly, pays attention to detail and sends prompt, detailed invoices.",
+   "points": [
+    "Clear explanations",
+    "Detailed invoices",
+    "Spotless finish"
+   ]
+  }
+ ],
+ "whyHead": "Why locals call Rory",
+ "whyText": "Five-star reviews for being prompt, professional, honest and available when you need him.",
+ "why": [
+  "5.0★ from 5 SureQuote reviews",
+  "Great availability",
+  "Attention to detail",
+  "Prompt, detailed invoices"
+ ],
+ "galleryHead": "Electrical work",
+ "gallerySub": "Around Somerset and the North West Coast.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Somerset and surrounding areas on Tasmania's North West Coast."
+  ],
+  [
+   "How quickly can you come out?",
+   "Customers say Rory attends promptly. One spa issue was fixed within 2 days of getting in touch."
+  ],
+  [
+   "Will you explain what's wrong?",
+   "Yes, customers say he explains everything clearly."
+  ],
+  [
+   "How do I get a quote?",
+   "Call Rory on 0455 500 145, or send the form."
+  ]
+ ],
+ "aboutHead": "About PowerHouse Electrical",
+ "aboutSub": "Rory, electrician in Somerset TAS.",
+ "aboutParas": [
+  "PowerHouse Electrical is an electrical business based in Somerset, on Tasmania's North West Coast, servicing Somerset and surrounding areas.",
+  "Rory looks after electrical faults, repairs and jobs around the home, including spa electrics.",
+  "Customers describe him as professional, reliable, honest and easy to get hold of. He explains everything, pays attention to detail and leaves the place spotless. Call Rory on 0455 500 145."
+ ],
+ "valuesHead": "How Rory works",
+ "values": [
+  [
+   "Prompt",
+   "Attends promptly, nothing is a problem."
+  ],
+  [
+   "Clear",
+   "Explains everything along the way."
+  ],
+  [
+   "Spotless",
+   "Leaves your place clean."
+  ]
+ ],
+ "contactHead": "Get an electrical quote",
+ "contactSub": "Tell Rory about the job and he'll get back to you. Or call 0455 500 145.",
+ "bandText": "Power problem? Call Rory.",
+ "footerBlurb": "Electrician in Somerset & North West Tasmania.",
+ "hours": [
+  [
+   "Phone",
+   "0455 500 145"
+  ],
+  [
+   "Area",
+   "Somerset & surrounds"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "I reached out to Rory with a spa issue. He had it fixed within 2 days of contacting him.",
+   "who": "Brooke H",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Excellent service! The electrician was professional and clearly knew his stuff.",
+   "who": "Jayden B",
+   "src": "SureQuote"
+  },
+  {
+   "text": "I Truly recommend. Excellent service. Very professional, reliable, honest and great availability.",
+   "who": "Leonardo P",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Attended promptly. Attention to detail. Didn't even take a lunch break.",
+   "who": "Lyn W",
+   "src": "SureQuote"
+  },
+  {
+   "text": "So great full for such prompt service. Nothing was a problem. Will definitely be recommending.",
+   "who": "Dwayne",
+   "src": "SureQuote"
+  }
+ ],
+ "rating": 5,
+ "reviewCount": 5,
+ "ratingSource": "SureQuote",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "What's the problem?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "6px",
+  "btnRadius": "6px",
+  "h1max": "82px",
+  "logoRadius": 6,
+  "headTrack": "0.02em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "onAccent": "#1C1C1E",
+  "icon": "bolt",
+  "fontsQuery": "family=Saira+Condensed:wght@600;700&family=Manrope:wght@400;500;700",
+  "headFont": "'Saira Condensed',Impact,sans-serif",
+  "bodyFont": "'Manrope',system-ui,sans-serif",
+  "bg": "#F7F7F5",
+  "surface": "#ECEBE7",
+  "ink": "#1C1C1E",
+  "muted": "#5C5C60",
+  "line": "#DCDAD4",
+  "brand": "#B3261E",
+  "brand2": "#1C1C1E",
+  "accent": "#FFD23F",
+  "headerBg": "#1C1C1E",
+  "headerInk": "#FFFFFF",
+  "overlay": "rgba(20,20,22,.64)",
+  "footBg": "#1C1C1E",
+  "footInk": "#B4B4B8",
+  "footHead": "#FFD23F",
+  "logoBg": "#B3261E",
+  "logoFg": "#FFD23F",
+  "layout": {
+   "nav": "bar",
+   "hero": "overlay",
+   "stats": "pills",
+   "services": "list",
+   "why": "split",
+   "gallery": "strip",
+   "reviews": "featured",
+   "hours": "cards",
+   "cta": "band",
+   "footer": "grid",
+   "pagehead": "light",
+   "decor": "none",
+   "btn": "shadow",
+   "order": "E",
+   "eyebrow": false
+  },
+  "hero": "overlay"
+ },
+ "phoneIntl": "+61455500145"
+}

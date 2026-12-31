@@ -1,0 +1,249 @@
+{
+ "schemaType": "HousePainter",
+ "formButton": "Send painting enquiry",
+ "street": "",
+ "reviewsSub": "From SureQuote reviews.",
+ "slug": "david-cullum-painting-shepparton",
+ "name": "David Cullum Painting",
+ "short": "David Cullum Painting",
+ "tag": "Painter · Shepparton VIC",
+ "ctaLabel": "Call David",
+ "formHead": "Painting quote",
+ "reviewsHead": "What Shepparton customers say",
+ "suburb": "Shepparton",
+ "state": "VIC",
+ "postcode": "3630",
+ "phone": "0418 579 566",
+ "topline": "House painting in Shepparton · Call David 0418 579 566",
+ "addressLine": "Shepparton VIC 3630",
+ "area": "Shepparton and surrounds",
+ "areaShort": "Shepparton",
+ "areaText": "David Cullum Painting is a Shepparton painter. Call David on 0418 579 566 to talk about your job.",
+ "mapQuery": "Shepparton VIC 3630",
+ "seoTitle": "Painter in Shepparton VIC",
+ "metaDesc": "David Cullum Painting: professional, skilled painters in Shepparton VIC with excellent attention to detail. 5.0★ on SureQuote. Call David 0418 579 566.",
+ "ownerOrUs": "David",
+ "badge": [
+  "5.0★ on SureQuote",
+  "Short notice jobs"
+ ],
+ "hero": {
+  "title": "Shepparton painters with an eye for detail.",
+  "titleHtml": "Shepparton painters<br>with an eye<br>for detail.",
+  "lede": "David and his team paint homes around Shepparton. Customers say they're efficient and friendly, even moving and replacing furniture and appliances for you.",
+  "trust": [
+   "Attention to detail",
+   "Furniture moved for you",
+   "Reasonable price"
+  ]
+ },
+ "images": {
+  "hero": "1562259949-e8e7689d7828",
+  "heroAlt": "Painter rolling an interior wall",
+  "about": "1674376360445-2996327553e7",
+  "about2": "1776269077163-e26abbc6189d",
+  "aboutAlt": "Painting a room",
+  "gallery": [
+   "1693985120993-e9b203ce7631",
+   "1742900280861-32bed068938b",
+   "1574359411659-15573a27fd0c",
+   "1595844730289-b248c919d6f9",
+   "1567361808960-dec9cb578182",
+   "1562259949-e8e7689d7828"
+  ]
+ },
+ "servicesHead": "Painting",
+ "servicesSub": "How David's team looks after your home.",
+ "services": [
+  {
+   "id": "painting",
+   "title": "House painting",
+   "img": "1693985120993-e9b203ce7631",
+   "short": "Professional painting by skilled tradesmen.",
+   "long": "Painting by skilled tradesmen with excellent attention to detail, for a fabulous result.",
+   "points": [
+    "Skilled tradesmen",
+    "Attention to detail",
+    "Fabulous result"
+   ]
+  },
+  {
+   "id": "furniture",
+   "title": "Furniture taken care of",
+   "img": "1574359411659-15573a27fd0c",
+   "short": "Furnishings moved and put back.",
+   "long": "David's team moves your furnishings and appliances out of the way and puts them all back when the job is done.",
+   "points": [
+    "Furniture moved",
+    "Appliances moved",
+    "Put back after"
+   ]
+  },
+  {
+   "id": "shortnotice",
+   "title": "Short notice jobs",
+   "img": "1595844730289-b248c919d6f9",
+   "short": "Great work, even at short notice.",
+   "long": "Customers have had very professional jobs done at short notice and at a reasonable price.",
+   "points": [
+    "Short notice",
+    "Reasonable price",
+    "Professional job"
+   ]
+  }
+ ],
+ "whyHead": "Why Shepparton calls David",
+ "whyText": "Every review on SureQuote is five stars: professional, skilled, efficient and friendly, with excellent attention to detail.",
+ "why": [
+  "5.0★ from 5 SureQuote reviews",
+  "Excellent attention to detail",
+  "Efficient & friendly",
+  "Reasonable price"
+ ],
+ "galleryHead": "Painting work",
+ "gallerySub": "Fresh paint, done right.",
+ "faq": [
+  [
+   "Where do you work?",
+   "David is based in Shepparton VIC. Call to check your area."
+  ],
+  [
+   "Do I need to move my furniture?",
+   "Customers say David's team moved and replaced all furnishings and appliances."
+  ],
+  [
+   "Can you do short notice jobs?",
+   "Customers have had great work done at short notice. Call David to check availability."
+  ],
+  [
+   "How do I get a quote?",
+   "Call David on 0418 579 566, or send the form."
+  ]
+ ],
+ "aboutHead": "About David Cullum Painting",
+ "aboutSub": "David and the team, Shepparton.",
+ "aboutParas": [
+  "David Cullum Painting is David's painting business in Shepparton, Victoria.",
+  "David and his team, including Scott, are described by customers as very professional, skilled tradesmen with excellent attention to detail.",
+  "They're known for being efficient and friendly, moving furniture and appliances for you, and doing great work even at short notice. Call David on 0418 579 566."
+ ],
+ "valuesHead": "How David works",
+ "values": [
+  [
+   "Detail",
+   "Excellent attention to detail."
+  ],
+  [
+   "Care",
+   "Furniture and appliances moved and replaced."
+  ],
+  [
+   "Value",
+   "A very professional job at a reasonable price."
+  ]
+ ],
+ "contactHead": "Get a painting quote",
+ "contactSub": "Tell David about the job and he'll get back to you. Or call 0418 579 566.",
+ "bandText": "Ready for a fresh coat?",
+ "footerBlurb": "House painting in Shepparton VIC.",
+ "hours": [
+  [
+   "Phone",
+   "0418 579 566"
+  ],
+  [
+   "Area",
+   "Shepparton & surrounds"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Very professional, skilled tradesmen, attention to detail excellent. Moved and replaced all furnishings and appliances.",
+   "who": "Judy M",
+   "src": "SureQuote"
+  },
+  {
+   "text": "David and his team were great. Short notice great work, a very professional job at a reasonable price.",
+   "who": "Keith W",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Dave and Scott were terrific to deal with. Efficient, friendly and fabulous result, we couldn't be happier.",
+   "who": "Vikki B",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Great to deal with, amazing work, very professional so happy with the end result.",
+   "who": "Theresa B",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Great job, very happy!",
+   "who": "Garrie S",
+   "src": "SureQuote"
+  }
+ ],
+ "rating": 5,
+ "reviewCount": 5,
+ "ratingSource": "SureQuote",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "Inside, outside or both?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "2px",
+  "btnRadius": "2px",
+  "h1max": "80px",
+  "logoRadius": 2,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "400",
+  "onBrand": "#FFFFFF",
+  "onAccent": "#1F2A20",
+  "icon": "swatch",
+  "fontsQuery": "family=Young+Serif&family=Work+Sans:wght@400;500;600",
+  "headFont": "'Young Serif',Georgia,serif",
+  "bodyFont": "'Work Sans',system-ui,sans-serif",
+  "bg": "#F4F1EA",
+  "surface": "#E6E3D7",
+  "ink": "#1F2A20",
+  "muted": "#5E665C",
+  "line": "#D6D2C4",
+  "brand": "#4F6B52",
+  "brand2": "#334735",
+  "accent": "#D9A441",
+  "headerBg": "#334735",
+  "headerInk": "#F4F1EA",
+  "overlay": "rgba(31,42,32,.6)",
+  "footBg": "#243325",
+  "footInk": "#B9C2B5",
+  "footHead": "#D9A441",
+  "logoBg": "#D9A441",
+  "logoFg": "#243325",
+  "layout": {
+   "nav": "stripe",
+   "hero": "card",
+   "stats": "none",
+   "services": "side",
+   "why": "stackimg",
+   "gallery": "bento",
+   "reviews": "light",
+   "hours": "grid",
+   "cta": "dark",
+   "footer": "simple",
+   "pagehead": "image",
+   "decor": "grid",
+   "btn": "arrow",
+   "order": "B",
+   "eyebrow": true
+  },
+  "hero": "card"
+ },
+ "phoneIntl": "+61418579566"
+}

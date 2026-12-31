@@ -1,0 +1,249 @@
+{
+ "schemaType": "HousePainter",
+ "formButton": "Send project enquiry",
+ "street": "",
+ "reviewsSub": "From SureQuote reviews.",
+ "slug": "rz-projects-mackay",
+ "name": "R&Z Projects",
+ "short": "R&Z Projects",
+ "tag": "Painting & repairs · Mackay QLD",
+ "ctaLabel": "Call R&Z",
+ "formHead": "Project quote",
+ "reviewsHead": "What Mackay customers say",
+ "suburb": "Mackay",
+ "state": "QLD",
+ "postcode": "4740",
+ "phone": "0439 942 618",
+ "topline": "Exterior repaints, repairs & small jobs · Mackay region · Call Rhys & Zoie 0439 942 618",
+ "addressLine": "Mackay QLD 4740",
+ "area": "the Mackay region",
+ "areaShort": "Mackay",
+ "areaText": "R&Z Projects works across the Mackay region and surrounding areas. Call 0439 942 618.",
+ "mapQuery": "Mackay QLD 4740",
+ "seoTitle": "Painting & repairs in Mackay QLD",
+ "metaDesc": "R&Z Projects: Rhys and Zoie do exterior repaints, general repairs, door fixes and small jobs around Mackay QLD. 5.0★ on SureQuote. Call 0439 942 618.",
+ "ownerOrUs": "Rhys & Zoie",
+ "badge": [
+  "5.0★ on SureQuote",
+  "Big & small jobs"
+ ],
+ "hero": {
+  "title": "Repaints, repairs and the little jobs, sorted.",
+  "titleHtml": "Repaints, repairs<br>&amp; the little jobs.",
+  "lede": "Rhys and Zoie paint, repair and tidy up homes and businesses around Mackay. Customers say they're efficient, on time and explain the process as they go.",
+  "trust": [
+   "On time",
+   "Explains the process",
+   "No job too small"
+  ]
+ },
+ "images": {
+  "hero": "1580587771525-78b9dba3b914",
+  "heroAlt": "Freshly painted house exterior",
+  "about": "1717281234297-3def5ae3eee1",
+  "about2": "1562259949-e8e7689d7828",
+  "aboutAlt": "Painting work",
+  "gallery": [
+   "1693985120993-e9b203ce7631",
+   "1742900280864-bcc27353ceba",
+   "1727786467215-116f0dbb9696",
+   "1652829069862-87874e119527",
+   "1525909002-1b05e0c869d8",
+   "1580587771525-78b9dba3b914"
+  ]
+ },
+ "servicesHead": "What R&Z do",
+ "servicesSub": "From a full exterior repaint to fixing a door.",
+ "services": [
+  {
+   "id": "exterior",
+   "title": "Exterior repaints",
+   "img": "1742900280864-bcc27353ceba",
+   "short": "Full repaints of the outside of your house.",
+   "long": "Full exterior repaints, with general repairs and touch-ups done along the way.",
+   "points": [
+    "Full exterior repaint",
+    "Touch-ups",
+    "Repairs as they go"
+   ]
+  },
+  {
+   "id": "repairs",
+   "title": "General repairs",
+   "img": "1727786467215-116f0dbb9696",
+   "short": "Doors, touch-ups and small fixes.",
+   "long": "General repairs and the smaller jobs that pile up, like fixing an internal door. Customers say they're done promptly.",
+   "points": [
+    "Internal doors",
+    "Small jobs",
+    "Done promptly"
+   ]
+  },
+  {
+   "id": "reno",
+   "title": "Renovations",
+   "img": "1652829069862-87874e119527",
+   "short": "Help with home and shop renovations.",
+   "long": "Help planning and doing renovations. Rhys and Zoie have even dropped into a local salon to see how they could help with its reno.",
+   "points": [
+    "Homes",
+    "Shops & salons",
+    "Explained up front"
+   ]
+  }
+ ],
+ "whyHead": "Why Mackay calls R&Z",
+ "whyText": "Professional, easy to deal with and genuinely caring about the work, according to every one of their reviews.",
+ "why": [
+  "5.0★ from 7 SureQuote reviews",
+  "On time",
+  "Explain the process",
+  "Big or small jobs"
+ ],
+ "galleryHead": "Recent work",
+ "gallerySub": "Painting and repairs around Mackay.",
+ "faq": [
+  [
+   "Where do you work?",
+   "The Mackay region and surrounding areas."
+  ],
+  [
+   "Do you take on small jobs?",
+   "Yes, customers have had a few small jobs and an internal door fixed."
+  ],
+  [
+   "Can you paint the outside of my house?",
+   "Yes, R&Z have done full exterior repaints with general repairs and touch-ups."
+  ],
+  [
+   "How do I get a quote?",
+   "Call 0439 942 618, or send the form."
+  ]
+ ],
+ "aboutHead": "About R&Z Projects",
+ "aboutSub": "Rhys and Zoie, Mackay region.",
+ "aboutParas": [
+  "R&Z Projects is Rhys and Zoie's painting and repairs business, working across the Mackay region, QLD.",
+  "They do full exterior repaints, general repairs and touch-ups, small jobs like door fixes, and help with home and shop renovations.",
+  "Customers call them friendly, efficient, informative and highly skilled, and say they genuinely care about the work. Call 0439 942 618."
+ ],
+ "valuesHead": "How R&Z work",
+ "values": [
+  [
+   "On time",
+   "Everything done on time."
+  ],
+  [
+   "Explained",
+   "They explain the process as they go."
+  ],
+  [
+   "Care",
+   "Genuinely care about the work."
+  ]
+ ],
+ "contactHead": "Get a quote from R&Z",
+ "contactSub": "Tell Rhys and Zoie about the job and they'll get back to you. Or call 0439 942 618.",
+ "bandText": "Got a repaint or a list of little jobs?",
+ "footerBlurb": "Painting & repairs in the Mackay region, QLD.",
+ "hours": [
+  [
+   "Phone",
+   "0439 942 618"
+  ],
+  [
+   "Area",
+   "Mackay region"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Cannot recommend these guys highly enough!! They are professional, easy to deal with and the most wonderful people.",
+   "who": "Jane H",
+   "src": "SureQuote"
+  },
+  {
+   "text": "These two were excellent, did a full repaint of the outside of our house and touched up a few general repairs.",
+   "who": "Leroy O",
+   "src": "SureQuote"
+  },
+  {
+   "text": "They were super efficient, got everything done on time, and genuinely cared about the work.",
+   "who": "Shannon G",
+   "src": "SureQuote"
+  },
+  {
+   "text": "They are friendly, efficient, informative, professional and highly skilled.",
+   "who": "June L",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Asked them to fix one of my internal doors today. The service was professional and very good.",
+   "who": "Zhao Y",
+   "src": "SureQuote"
+  }
+ ],
+ "rating": 5,
+ "reviewCount": 7,
+ "ratingSource": "SureQuote",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "Repaint, repair or reno?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "20px",
+  "btnRadius": "999px",
+  "h1max": "70px",
+  "logoRadius": 14,
+  "headTrack": "0",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "onAccent": "#FFFFFF",
+  "icon": "roller",
+  "fontsQuery": "family=Unbounded:wght@600;700&family=Nunito+Sans:wght@400;600;700",
+  "headFont": "'Unbounded',system-ui,sans-serif",
+  "bodyFont": "'Nunito Sans',system-ui,sans-serif",
+  "bg": "#FFF9F5",
+  "surface": "#F6E9E1",
+  "ink": "#2A1B33",
+  "muted": "#6E5F75",
+  "line": "#EADBD2",
+  "brand": "#4B2E5C",
+  "brand2": "#2F1B3B",
+  "accent": "#FF7A59",
+  "headerBg": "#FFF9F5",
+  "headerInk": "#2F1B3B",
+  "overlay": "rgba(47,27,59,.6)",
+  "footBg": "#2F1B3B",
+  "footInk": "#C9B9D2",
+  "footHead": "#FF9C80",
+  "logoBg": "#FF7A59",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "pill",
+   "hero": "diagonal",
+   "stats": "ticker",
+   "services": "bento",
+   "why": "dark",
+   "gallery": "tilt",
+   "reviews": "cards",
+   "hours": "grid",
+   "cta": "band",
+   "footer": "bold",
+   "pagehead": "solid",
+   "decor": "blob",
+   "btn": "flat",
+   "order": "C",
+   "eyebrow": false
+  },
+  "hero": "diagonal"
+ },
+ "phoneIntl": "+61439942618"
+}

@@ -1,0 +1,249 @@
+{
+ "schemaType": "Electrician",
+ "formButton": "Send electrical enquiry",
+ "street": "",
+ "reviewsSub": "From SureQuote reviews.",
+ "slug": "matthew-nash-electrical-cowra",
+ "name": "Matthew Nash Electrical",
+ "short": "Nash Electrical",
+ "tag": "Electrician · Cowra NSW",
+ "ctaLabel": "Call Matt",
+ "formHead": "Electrical quote",
+ "reviewsHead": "What Cowra customers say",
+ "suburb": "Cowra",
+ "state": "NSW",
+ "postcode": "2794",
+ "phone": "0408 908 714",
+ "topline": "Local electrician in Cowra · Air-con installs & switchboard faults · Call Matt 0408 908 714",
+ "addressLine": "Cowra NSW 2794",
+ "area": "Cowra and surrounds",
+ "areaShort": "Cowra",
+ "areaText": "Matthew Nash Electrical is a local electrician based in Cowra NSW. Call or text Matt on 0408 908 714 to check if he can get to you.",
+ "mapQuery": "Cowra NSW 2794",
+ "seoTitle": "Electrician in Cowra NSW",
+ "metaDesc": "Matthew Nash Electrical: local electrician in Cowra NSW. Split-system air-con supply and install, switchboard fault finding and repairs. 5.0★ on SureQuote. Call Matt 0408 908 714.",
+ "ownerOrUs": "Matt",
+ "badge": [
+  "5.0★ on SureQuote",
+  "Cowra local"
+ ],
+ "hero": {
+  "title": "Honest, neat electrical work in Cowra.",
+  "titleHtml": "Honest, neat<br>electrical work<br>in Cowra.",
+  "lede": "Matt is a local Cowra electrician. Customers say he turns up when he says he will, gives helpful advice and cleans up before he leaves.",
+  "trust": [
+   "Turns up on time",
+   "Neat & tidy",
+   "Helpful advice"
+  ]
+ },
+ "images": {
+  "hero": "1621905251189-08b45d6a269e",
+  "heroAlt": "Electrician at work on a switchboard",
+  "about": "1660330589693-99889d60181e",
+  "about2": "1544724569-5f546fd6f2b5",
+  "aboutAlt": "Electrical work",
+  "gallery": [
+   "1758101755915-462eddc23f57",
+   "1635335874521-7987db781153",
+   "1576446468729-7674e99608f5",
+   "1780034766312-73825064806c",
+   "1646640381839-02748ae8ddf0",
+   "1761507320645-b11a00bfcc34"
+  ]
+ },
+ "servicesHead": "Electrical work",
+ "servicesSub": "What Cowra customers have called Matt for.",
+ "services": [
+  {
+   "id": "aircon",
+   "title": "Split-system air-con",
+   "img": "1780034766312-73825064806c",
+   "short": "Supply and installation of split systems.",
+   "long": "Matt supplies and installs split-system air conditioners, with advice up front on where and how to install so there's no hassle later.",
+   "points": [
+    "Supply & install",
+    "Placement advice",
+    "Neat finish"
+   ]
+  },
+  {
+   "id": "switchboards",
+   "title": "Switchboard faults",
+   "img": "1758101755915-462eddc23f57",
+   "short": "Finding and fixing switchboard problems.",
+   "long": "When the switchboard is playing up, Matt finds the problem and fixes it, often on the spot.",
+   "points": [
+    "Fault finding",
+    "Repairs on the spot",
+    "Clear explanation"
+   ]
+  },
+  {
+   "id": "general",
+   "title": "General electrical",
+   "img": "1635335874521-7987db781153",
+   "short": "Electrical jobs around the home.",
+   "long": "Other electrical jobs around the house. Call Matt, tell him what you need and he'll give you honest advice on the best way to do it.",
+   "points": [
+    "Honest advice",
+    "Reliable",
+    "Cleans up after"
+   ]
+  }
+ ],
+ "whyHead": "Why Cowra calls Matt",
+ "whyText": "Reviews keep coming back to the same things: professional, honest, punctual and tidy, with helpful advice along the way.",
+ "why": [
+  "5.0★ from 10 SureQuote reviews",
+  "Out within the week",
+  "Neat, clean work",
+  "Honest and reliable"
+ ],
+ "galleryHead": "On the job",
+ "gallerySub": "Electrical work around Cowra.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Matt is based in Cowra NSW. Call to check if he covers your area."
+  ],
+  [
+   "Do you install air conditioners?",
+   "Yes, Matt supplies and installs split-system air-cons."
+  ],
+  [
+   "Can you fix a switchboard fault?",
+   "Yes, customers say he found and fixed their switchboard problems on the spot."
+  ],
+  [
+   "How do I get a quote?",
+   "Call or text Matt on 0408 908 714, or send the form."
+  ]
+ ],
+ "aboutHead": "About Matthew Nash Electrical",
+ "aboutSub": "Matt, electrician in Cowra.",
+ "aboutParas": [
+  "Matthew Nash Electrical is Matt's electrical business in Cowra, NSW.",
+  "Locals have called Matt for split-system air-con installs, switchboard faults and other jobs around the home.",
+  "Customers describe him as professional, honest and reliable: he turns up when he says he will, gives helpful advice and cleans up before leaving. Call or text Matt on 0408 908 714."
+ ],
+ "valuesHead": "How Matt works",
+ "values": [
+  [
+   "On time",
+   "Turns up when he says he will."
+  ],
+  [
+   "Honest advice",
+   "Helpful advice that saves hassle later."
+  ],
+  [
+   "Tidy",
+   "Cleans up before leaving."
+  ]
+ ],
+ "contactHead": "Get an electrical quote",
+ "contactSub": "Tell Matt about the job and he'll get back to you. Or call 0408 908 714.",
+ "bandText": "Need a sparky in Cowra?",
+ "footerBlurb": "Local electrician in Cowra NSW.",
+ "hours": [
+  [
+   "Phone",
+   "0408 908 714"
+  ],
+  [
+   "Area",
+   "Cowra & surrounds"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "One of the best electricians. Perfect, honest, neat, clean work. Reliable and quick.",
+   "who": "MFM",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Matt was so professional. Gave some really helpful advice. He turned up when he said he would and cleaned up before leaving.",
+   "who": "Nick R",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Very prompt was out within the week of us contacting them.",
+   "who": "DB",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Done a fantastic job supplying and installing my new air-con. Honest and reliable.",
+   "who": "Emily K",
+   "src": "SureQuote"
+  },
+  {
+   "text": "Very friendly and top class work highly recommended.",
+   "who": "Mick B",
+   "src": "SureQuote"
+  }
+ ],
+ "rating": 5,
+ "reviewCount": 10,
+ "ratingSource": "SureQuote",
+ "formExtra": [
+  [
+   "Suburb",
+   "suburb"
+  ],
+  [
+   "What needs doing?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "4px",
+  "btnRadius": "999px",
+  "h1max": "86px",
+  "logoRadius": 8,
+  "headTrack": "0.01em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "onAccent": "#13232B",
+  "icon": "gpo",
+  "fontsQuery": "family=Big+Shoulders+Display:wght@700;800&family=Figtree:wght@400;500;600",
+  "headFont": "'Big Shoulders Display',Impact,sans-serif",
+  "bodyFont": "'Figtree',system-ui,sans-serif",
+  "bg": "#F5F7F6",
+  "surface": "#E3EAE8",
+  "ink": "#13232B",
+  "muted": "#53646B",
+  "line": "#D0DAD7",
+  "brand": "#12343B",
+  "brand2": "#0A2228",
+  "accent": "#F2C14E",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#12343B",
+  "overlay": "rgba(10,34,40,.66)",
+  "footBg": "#0A2228",
+  "footInk": "#A9BABE",
+  "footHead": "#F2C14E",
+  "logoBg": "#F2C14E",
+  "logoFg": "#12343B",
+  "layout": {
+   "nav": "split",
+   "hero": "editorial",
+   "stats": "strip",
+   "services": "tiles",
+   "why": "band",
+   "gallery": "grid",
+   "reviews": "slider",
+   "hours": "mapbg",
+   "cta": "dark",
+   "footer": "simple",
+   "pagehead": "light",
+   "decor": "lines",
+   "btn": "arrow",
+   "order": "D",
+   "eyebrow": true
+  },
+  "hero": "editorial"
+ },
+ "phoneIntl": "+61408908714"
+}
