@@ -1,0 +1,270 @@
+{
+ "schemaType": "MovingCompany",
+ "street": "",
+ "formButton": "Send moving enquiry",
+ "reviewsSub": "From Google reviews.",
+ "slug": "bell-koo-removalist-cranbourne",
+ "name": "Bell & Koo Removalist",
+ "short": "Bell & Koo",
+ "tag": "Removalists · Cranbourne & SE Melbourne",
+ "ctaLabel": "Get a moving quote",
+ "formHead": "Moving quote",
+ "reviewsHead": "What Melbourne movers say",
+ "suburb": "Cranbourne",
+ "state": "VIC",
+ "postcode": "3977",
+ "phone": "0432 368 309",
+ "topline": "Family-owned removalists · Cranbourne, South-East Melbourne & beyond · Free moving quotes · 0432 368 309",
+ "addressLine": "Cranbourne VIC 3977",
+ "area": "South-East Melbourne, Melbourne and surrounding areas",
+ "areaShort": "SE Melbourne",
+ "areaText": "Bell & Koo Removalist is based in Cranbourne and moves homes and offices across South-East Melbourne, Melbourne and surrounding areas, locally and long distance. Call 0432 368 309.",
+ "mapQuery": "Cranbourne VIC 3977",
+ "seoTitle": "Removalists in Cranbourne & South-East Melbourne",
+ "metaDesc": "Bell & Koo Removalist: family-owned removalists in Cranbourne with 15+ years' experience. House moves, office relocations, furniture deliveries. 5.0★ from 81 Google reviews. Call 0432 368 309.",
+ "ownerOrUs": "us",
+ "badge": [
+  "5.0★ · 81 Google reviews",
+  "Family-owned"
+ ],
+ "hero": {
+  "title": "Family-owned removalists in Cranbourne.",
+  "titleHtml": "Careful, family-owned<br>removalists in Cranbourne.",
+  "lede": "Over 15 years in the industry. A police-checked team for house moves, office relocations and furniture deliveries, local and long distance.",
+  "trust": [
+   "15+ years' experience",
+   "Police-checked team",
+   "Fully insured"
+  ]
+ },
+ "images": {
+  "hero": "1783473007464-1dbf2ff30dec",
+  "heroAlt": "Removal truck and a mover carrying furniture",
+  "about": "1714647211902-bb711d643a17",
+  "about2": "1766040923580-16ad32fae8b4",
+  "aboutAlt": "Movers loading a truck",
+  "gallery": [
+   "1758523670991-ee93bc48d81d",
+   "1769972557854-7eae6f95585b",
+   "1620455800201-7f00aeef12ed",
+   "1694113372786-2553caec0c76",
+   "1566576721346-d4a3b4eaeb55",
+   "1758523671893-0ba21cf4260f"
+  ]
+ },
+ "servicesHead": "Removal services",
+ "servicesSub": "From a single bed to a whole office.",
+ "services": [
+  {
+   "id": "house",
+   "title": "House moves",
+   "img": "1758523670991-ee93bc48d81d",
+   "short": "Whole homes moved with care.",
+   "long": "Residential moves of every size. One customer had a 4-bedroom home moved quickly, with items wrapped and a reasonable price.",
+   "points": [
+    "Homes of all sizes",
+    "Items wrapped",
+    "Fair, fixed pricing"
+   ]
+  },
+  {
+   "id": "office",
+   "title": "Office relocations",
+   "img": "1620455800201-7f00aeef12ed",
+   "short": "Business moves, planned and handled.",
+   "long": "Office relocations for businesses around Melbourne, handled by the same careful, police-checked team.",
+   "points": [
+    "Offices",
+    "Planned moves",
+    "Careful team"
+   ]
+  },
+  {
+   "id": "furniture",
+   "title": "Furniture deliveries",
+   "img": "1769972557854-7eae6f95585b",
+   "short": "Single items and pick-ups.",
+   "long": "Furniture deliveries and pick-ups, including heavy and expensive pieces handled with care.",
+   "points": [
+    "Heavy items",
+    "Expensive furniture",
+    "Pick-ups"
+   ]
+  },
+  {
+   "id": "longdistance",
+   "title": "Local & long distance",
+   "img": "1783473007464-1dbf2ff30dec",
+   "short": "Across Melbourne and beyond.",
+   "long": "Local and long-distance removals, in-state and interstate. Clean trucks, proper equipment and careful furniture protection on every job.",
+   "points": [
+    "Local moves",
+    "In-state",
+    "Interstate"
+   ]
+  }
+ ],
+ "whyHead": "Why Melbourne families choose Bell & Koo",
+ "whyText": "A 5.0★ Google rating from 81 reviews, for careful handling, hard work and fair, fixed prices.",
+ "why": [
+  "5.0★ from 81 Google reviews",
+  "Family-owned, 15+ years",
+  "Police-checked team",
+  "Public liability & goods-in-transit insurance"
+ ],
+ "galleryHead": "Moving day",
+ "gallerySub": "Homes and offices across South-East Melbourne.",
+ "faq": [
+  [
+   "Where do you move?",
+   "Bell & Koo is based in Cranbourne and covers South-East Melbourne, Melbourne and surrounding areas, with local and long-distance moves."
+  ],
+  [
+   "Are you insured?",
+   "Yes, public liability and goods-in-transit insurance."
+  ],
+  [
+   "Is the team police-checked?",
+   "Yes, the team is police-checked."
+  ],
+  [
+   "How do I get a quote?",
+   "Moving quotes are free. Call 0432 368 309, or send the form."
+  ]
+ ],
+ "aboutHead": "About Bell & Koo Removalist",
+ "aboutSub": "Family-owned removalists in Cranbourne.",
+ "aboutParas": [
+  "Bell & Koo Removalist is a family-owned removal business based in Cranbourne, with over 15 years in the industry.",
+  "The police-checked team handles house moves, office relocations, furniture deliveries, and local and long-distance removals, with clean trucks, proper equipment and careful furniture protection.",
+  "Customers say Amin and the team are punctual, friendly and careful, and that they work hard with fair, fixed prices. Call 0432 368 309 for a free moving quote."
+ ],
+ "valuesHead": "How we move you",
+ "values": [
+  [
+   "Careful",
+   "Furniture wrapped and protected."
+  ],
+  [
+   "Hard-working",
+   "No job too long or too heavy."
+  ],
+  [
+   "Upfront",
+   "Clear, fair, fixed pricing."
+  ]
+ ],
+ "contactHead": "Get a free moving quote",
+ "contactSub": "Tell us about your move and we'll get back to you. Or call 0432 368 309.",
+ "bandText": "Moving soon? Get a free quote.",
+ "footerBlurb": "Family-owned removalists in Cranbourne & South-East Melbourne.",
+ "hours": [
+  [
+   "Phone",
+   "0432 368 309"
+  ],
+  [
+   "Based in",
+   "Cranbourne VIC"
+  ],
+  [
+   "Area",
+   "SE Melbourne & beyond"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Amin and his team did a magnificent job with my expensive furniture.",
+   "who": "Monalisa W",
+   "src": "Google"
+  },
+  {
+   "text": "They’re efficient, communicative and great to deal with.",
+   "who": "Hayley Browne",
+   "src": "Google"
+  },
+  {
+   "text": "They handled everything with care and made the whole moving process smooth and stress-free.",
+   "who": "Ismail",
+   "src": "Google"
+  },
+  {
+   "text": "They were patient and worked incredibly hard for 12 hours, never once complaining.",
+   "who": "Garth D'Rozario",
+   "src": "Google"
+  },
+  {
+   "text": "Nothing fazed them at all.",
+   "who": "Alison Pert",
+   "src": "Google"
+  },
+  {
+   "text": "Great service from start to finish.",
+   "who": "Omzy",
+   "src": "Google"
+  }
+ ],
+ "rating": 5,
+ "reviewCount": 81,
+ "ratingSource": "Google",
+ "formExtra": [
+  [
+   "Moving from",
+   "from"
+  ],
+  [
+   "Moving to & when",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "12px",
+  "btnRadius": "12px",
+  "h1max": "74px",
+  "logoRadius": 12,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#FFFFFF",
+  "onAccent": "#0E1B3D",
+  "icon": "truck",
+  "fontsQuery": "family=Sora:wght@600;700&family=Karla:wght@400;500;700",
+  "headFont": "'Sora',system-ui,sans-serif",
+  "bodyFont": "'Karla',system-ui,sans-serif",
+  "bg": "#F7F8FC",
+  "surface": "#E8ECF8",
+  "ink": "#0E1B3D",
+  "muted": "#525E7A",
+  "line": "#D5DBEE",
+  "brand": "#2346C9",
+  "brand2": "#0E1B3D",
+  "accent": "#FFB020",
+  "headerBg": "#FFFFFF",
+  "headerInk": "#0E1B3D",
+  "overlay": "rgba(14,27,61,.6)",
+  "footBg": "#0E1B3D",
+  "footInk": "#A9B3CF",
+  "footHead": "#FFB020",
+  "logoBg": "#2346C9",
+  "logoFg": "#FFB020",
+  "layout": {
+   "nav": "bar",
+   "hero": "stack",
+   "stats": "strip",
+   "services": "cards",
+   "why": "stackimg",
+   "gallery": "bento",
+   "reviews": "light",
+   "hours": "cards",
+   "cta": "card",
+   "footer": "bold",
+   "pagehead": "image",
+   "decor": "grid",
+   "btn": "shadow",
+   "order": "F",
+   "eyebrow": true
+  },
+  "hero": "stack"
+ },
+ "phoneIntl": "+61432368309"
+}

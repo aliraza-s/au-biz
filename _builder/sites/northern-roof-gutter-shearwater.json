@@ -1,0 +1,231 @@
+{
+ "schemaType": "RoofingContractor",
+ "street": "7 Arthur Street",
+ "formButton": "Send roofing enquiry",
+ "reviewsSub": "From Yellow Pages reviews.",
+ "slug": "northern-roof-gutter-shearwater",
+ "name": "Northern Roof & Gutter Solutions",
+ "short": "Northern Roof & Gutter",
+ "tag": "Roofing & Gutters · Shearwater TAS",
+ "ctaLabel": "Call Anthony",
+ "formHead": "Roofing quote",
+ "reviewsHead": "What customers say",
+ "suburb": "Shearwater",
+ "state": "TAS",
+ "postcode": "7307",
+ "phone": "0474 029 628",
+ "topline": "Roofing, gutters & skylights · Shearwater & North West Tasmania · Fast call-backs · 0474 029 628",
+ "addressLine": "7 Arthur Street, Shearwater TAS 7307",
+ "area": "Shearwater, Port Sorell and surrounding areas",
+ "areaShort": "Shearwater",
+ "areaText": "Northern Roof & Gutter Solutions is based at 7 Arthur Street, Shearwater. Call Anthony on 0474 029 628 about your roof, gutters or skylight.",
+ "mapQuery": "7 Arthur Street, Shearwater TAS 7307",
+ "seoTitle": "Roofing & Gutters in Shearwater TAS",
+ "metaDesc": "Northern Roof & Gutter Solutions, Shearwater TAS: roofing, gutters and skylights. Calls returned within minutes, quotes the same evening. Call Anthony 0474 029 628.",
+ "ownerOrUs": "Anthony",
+ "badge": [
+  "Same-evening quotes",
+  "Budget-friendly options"
+ ],
+ "hero": {
+  "title": "Roofs, gutters and skylights in Shearwater.",
+  "titleHtml": "Roofs, gutters<br>&amp; skylights, sorted.",
+  "lede": "Local roofing and gutter work from Shearwater. Customers say calls are returned within minutes, quotes arrive the same evening and the work is finished without fault.",
+  "trust": [
+   "Fast call-backs",
+   "Same-evening quotes",
+   "Honest advice"
+  ]
+ },
+ "images": {
+  "hero": "1632759145351-1d592919f522",
+  "heroAlt": "Roofer standing on a house roof",
+  "about": "1779941674155-429b26d214c4",
+  "about2": "1673645652350-6a4c31c1c78f",
+  "aboutAlt": "Roofer at work",
+  "gallery": [
+   "1787672357715-46d73872fe79",
+   "1779941373840-a93f6e0d5db0",
+   "1635424709961-f3a150459ad4",
+   "1780445392484-5fb7d5610708",
+   "1518736346281-76873166a64a",
+   "1763665814485-a0a1b6f51ed7"
+  ]
+ },
+ "servicesHead": "Roofing services",
+ "servicesSub": "Keeping the weather out.",
+ "services": [
+  {
+   "id": "roofing",
+   "title": "Roofing",
+   "img": "1787672357715-46d73872fe79",
+   "short": "Roof work for local homes.",
+   "long": "Roofing construction and services for homes around Shearwater and surrounds.",
+   "points": [
+    "Roof work",
+    "Local service",
+    "Honest advice"
+   ]
+  },
+  {
+   "id": "gutters",
+   "title": "Gutters",
+   "img": "1779941373840-a93f6e0d5db0",
+   "short": "Gutter work done properly.",
+   "long": "Gutter work to keep water where it belongs. Call Anthony to talk through the job.",
+   "points": [
+    "Gutters",
+    "Downpipes",
+    "Quick quotes"
+   ]
+  },
+  {
+   "id": "skylights",
+   "title": "Skylights",
+   "img": "1780445392484-5fb7d5610708",
+   "short": "Skylights with budget-friendly options.",
+   "long": "Skylight installation. One customer says Anthony spent time going through the options and helped them choose one that suited their budget and desired outcome.",
+   "points": [
+    "Skylights",
+    "Budget-friendly options",
+    "Reliable & honest"
+   ]
+  }
+ ],
+ "whyHead": "Why locals call Anthony",
+ "whyText": "Reliable and honest, with A1 service and workmanship, according to customers.",
+ "why": [
+  "Calls returned within minutes",
+  "Quotes the same evening",
+  "Budget-friendly options",
+  "Work finished without fault"
+ ],
+ "galleryHead": "Roofing work",
+ "gallerySub": "Around Shearwater and surrounds.",
+ "faq": [
+  [
+   "Where are you based?",
+   "7 Arthur Street, Shearwater TAS 7307."
+  ],
+  [
+   "How fast will I hear back?",
+   "One customer says their call was returned within minutes and the quote arrived the same evening."
+  ],
+  [
+   "Do you do skylights?",
+   "Yes. Customers have chosen Northern Roof & Gutter Solutions for skylight work."
+  ],
+  [
+   "How do I get a quote?",
+   "Call Anthony on 0474 029 628, or send the form."
+  ]
+ ],
+ "aboutHead": "About Northern Roof & Gutter Solutions",
+ "aboutSub": "Roofing, gutters and skylights in Shearwater TAS.",
+ "aboutParas": [
+  "Northern Roof & Gutter Solutions is a roofing business based in Shearwater, on Tasmania's north coast.",
+  "Anthony looks after roofing, gutter and skylight work for local homes, and customers say he arrives on time and takes time to go through the options.",
+  "Customers describe the service as reliable and honest, with fast call-backs, same-evening quotes, budget-friendly options and work finished without fault. Call Anthony on 0474 029 628."
+ ],
+ "valuesHead": "How Anthony works",
+ "values": [
+  [
+   "Fast",
+   "Calls returned within minutes."
+  ],
+  [
+   "Honest",
+   "Straight advice and budget-friendly options."
+  ],
+  [
+   "Thorough",
+   "Work finished without fault."
+  ]
+ ],
+ "contactHead": "Get a roofing quote",
+ "contactSub": "Tell Anthony about the job and he'll get back to you. Or call 0474 029 628.",
+ "bandText": "Roof, gutter or skylight job? Call Anthony.",
+ "footerBlurb": "Roofing, gutters & skylights in Shearwater TAS.",
+ "hours": [
+  [
+   "Phone",
+   "0474 029 628"
+  ],
+  [
+   "Address",
+   "7 Arthur St, Shearwater"
+  ],
+  [
+   "Area",
+   "Shearwater & surrounds"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "We got a few quotes for the skylight we wanted installed... Anthony spent quite a bit of time with us going through our options and helped us make a decision that suited our budget and desired outcome. He then made it happen and we couldn't be happier.",
+   "who": "Gladys1970",
+   "src": "Yellow Pages"
+  },
+  {
+   "text": "First-class service. Our call was returned within minutes... Anthony arrived on time and the quote was in our inbox that night. Once we accepted the quote we were scheduled in and the work was completed without fault.",
+   "who": "George001",
+   "src": "Yellow Pages"
+  }
+ ],
+ "formExtra": [
+  [
+   "Roof, gutters or skylight?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "0px",
+  "btnRadius": "0px",
+  "h1max": "84px",
+  "logoRadius": 0,
+  "headTrack": "-0.01em",
+  "headExtra": "",
+  "headWeight": "800",
+  "onBrand": "#FFFFFF",
+  "onAccent": "#FFFFFF",
+  "icon": "gutter",
+  "fontsQuery": "family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Source+Sans+3:wght@400;600;700",
+  "headFont": "'Bricolage Grotesque',system-ui,sans-serif",
+  "bodyFont": "'Source Sans 3',system-ui,sans-serif",
+  "bg": "#F3F4F5",
+  "surface": "#E3E6E8",
+  "ink": "#1D262D",
+  "muted": "#58636B",
+  "line": "#CDD3D7",
+  "brand": "#B5462A",
+  "brand2": "#1D262D",
+  "accent": "#B5462A",
+  "headerBg": "#1D262D",
+  "headerInk": "#F3F4F5",
+  "overlay": "rgba(29,38,45,.64)",
+  "footBg": "#1D262D",
+  "footInk": "#A7B0B6",
+  "footHead": "#E07A5F",
+  "logoBg": "#B5462A",
+  "logoFg": "#FFFFFF",
+  "layout": {
+   "nav": "stripe",
+   "hero": "editorial",
+   "stats": "none",
+   "services": "list",
+   "why": "split",
+   "gallery": "grid",
+   "reviews": "cards",
+   "hours": "grid",
+   "cta": "band",
+   "footer": "grid",
+   "pagehead": "solid",
+   "decor": "none",
+   "btn": "flat",
+   "order": "B",
+   "eyebrow": false
+  },
+  "hero": "editorial"
+ },
+ "phoneIntl": "+61474029628"
+}

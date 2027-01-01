@@ -1,0 +1,266 @@
+{
+ "schemaType": "HousePainter",
+ "street": "",
+ "formButton": "Send painting enquiry",
+ "reviewsSub": "From Google reviews.",
+ "slug": "painting-all-sorts-newcastle",
+ "name": "Painting All Sorts",
+ "short": "Painting All Sorts",
+ "tag": "Painters · Newcastle & Hunter NSW",
+ "ctaLabel": "Call Jimmy",
+ "formHead": "Painting quote",
+ "reviewsHead": "What Newcastle customers say",
+ "suburb": "Newcastle",
+ "state": "NSW",
+ "postcode": "2300",
+ "phone": "0428 759 376",
+ "topline": "Family-run painters · Newcastle, Hunter & Central Coast · Mon–Fri 8–4, Sat 8–12 · Call Jimmy 0428 759 376",
+ "addressLine": "Newcastle NSW",
+ "area": "Newcastle, the Hunter Region and the Central Coast",
+ "areaShort": "Newcastle",
+ "areaText": "Painting All Sorts services Newcastle, the Hunter Region (including Beresfield and Rutherford) and the Central Coast (including Gosford and West Gosford). Call Jimmy on 0428 759 376.",
+ "mapQuery": "Newcastle NSW",
+ "seoTitle": "Painters in Newcastle NSW",
+ "metaDesc": "Painting All Sorts: family-run residential, commercial and industrial painters in Newcastle, the Hunter and Central Coast. 5.0★ on Google. Call Jimmy 0428 759 376.",
+ "ownerOrUs": "Jimmy",
+ "badge": [
+  "5.0★ · 13 Google reviews",
+  "Family-run"
+ ],
+ "hero": {
+  "title": "Family-run painters for Newcastle and the Hunter.",
+  "titleHtml": "Family-run painters<br>for Newcastle &amp; the Hunter.",
+  "lede": "Residential, commercial and industrial painting, inside and out. Customers say Jimmy and the crew turn up on time, take pride in the finish and leave zero mess.",
+  "trust": [
+   "On time",
+   "Flawless finish",
+   "Zero mess"
+  ]
+ },
+ "images": {
+  "hero": "1742900280861-32bed068938b",
+  "heroAlt": "Painter on a ladder painting a wall",
+  "about": "1574359411659-15573a27fd0c",
+  "about2": "1717281234297-3def5ae3eee1",
+  "aboutAlt": "Painter rolling a wall",
+  "gallery": [
+   "1734475318787-b2b737296469",
+   "1688372199140-cade7ae820fe",
+   "1745665777586-09381ba528d6",
+   "1599619585752-c3edb42a414c",
+   "1679018179962-06922435f6bc",
+   "1776269077163-e26abbc6189d"
+  ]
+ },
+ "servicesHead": "Painting services",
+ "servicesSub": "Homes, businesses and industrial sites.",
+ "services": [
+  {
+   "id": "interior",
+   "title": "Interior painting",
+   "img": "1717281234297-3def5ae3eee1",
+   "short": "Walls, ceilings and colour changes.",
+   "long": "Interior repaints and colour changes. Customers say the crew protects surfaces carefully and tidies up afterwards.",
+   "points": [
+    "Colour changes",
+    "Surfaces protected",
+    "Tidy finish"
+   ]
+  },
+  {
+   "id": "exterior",
+   "title": "Exterior painting",
+   "img": "1742900280864-bcc27353ceba",
+   "short": "Houses, decks and front doors.",
+   "long": "Exterior painting for homes, including decks and front doors. The crew has met tight deadlines and worked through bad weather on difficult sites.",
+   "points": [
+    "Houses",
+    "Decks & doors",
+    "Tight deadlines"
+   ]
+  },
+  {
+   "id": "newhomes",
+   "title": "New homes & renovations",
+   "img": "1679018179962-06922435f6bc",
+   "short": "New builds, renos and investment properties.",
+   "long": "Painting for new homes and renovations, including plastering and painting on investment properties, with a fair quote and the timeframe met.",
+   "points": [
+    "New homes",
+    "Renovations",
+    "Plaster & paint"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Commercial & industrial",
+   "img": "1734475318787-b2b737296469",
+   "short": "Shops, offices and industrial sites.",
+   "long": "Commercial and industrial painting, including a commercial project at Westfield Kotara, with help from quote through to completion.",
+   "points": [
+    "Commercial",
+    "Industrial",
+    "Quote to completion"
+   ]
+  }
+ ],
+ "whyHead": "Why locals call Jimmy",
+ "whyText": "A 5.0★ Google rating from 13 reviews, for punctual, polite crews and a finish people are proud of.",
+ "why": [
+  "5.0★ from 13 Google reviews",
+  "Answers the phone & quotes fast",
+  "Arrives on time, meets deadlines",
+  "Leaves no mess"
+ ],
+ "galleryHead": "Painting work",
+ "gallerySub": "Around Newcastle, the Hunter and Central Coast.",
+ "faq": [
+  [
+   "Where do you work?",
+   "Newcastle, the Hunter Region (including Beresfield and Rutherford) and the Central Coast (including Gosford and West Gosford)."
+  ],
+  [
+   "What are your hours?",
+   "Monday to Friday 8am–4pm and Saturday 8am–12pm. Closed Sunday."
+  ],
+  [
+   "How quickly can you quote?",
+   "One customer says Jimmy answered on the first call, quoted the next day and booked the work for the following week."
+  ],
+  [
+   "How do I get a quote?",
+   "Call Jimmy on 0428 759 376, or send the form."
+  ]
+ ],
+ "aboutHead": "About Painting All Sorts",
+ "aboutSub": "A family-run painting business in Newcastle.",
+ "aboutParas": [
+  "Painting All Sorts is a family-run painting business doing residential, commercial and industrial work across Newcastle, the Hunter Region and the Central Coast.",
+  "Jimmy and his crew, including apprentice Thomas, handle interior and exterior painting, decks and doors, new homes, renovations and commercial projects.",
+  "Customers describe the crew as polite, punctual and professional, with a flawless finish and zero mess. Call Jimmy on 0428 759 376."
+ ],
+ "valuesHead": "How the crew works",
+ "values": [
+  [
+   "Punctual",
+   "On time, and deadlines met."
+  ],
+  [
+   "Careful",
+   "Surfaces protected, zero mess left."
+  ],
+  [
+   "Proud",
+   "A finish they take real pride in."
+  ]
+ ],
+ "contactHead": "Get a painting quote",
+ "contactSub": "Tell Jimmy about the job and he'll get back to you. Or call 0428 759 376.",
+ "bandText": "Ready for a fresh coat? Call Jimmy.",
+ "footerBlurb": "Family-run painters in Newcastle, the Hunter & Central Coast.",
+ "hours": [
+  [
+   "Mon–Fri",
+   "8am – 4pm"
+  ],
+  [
+   "Saturday",
+   "8am – 12pm"
+  ],
+  [
+   "Sunday",
+   "Closed"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Jimmy and his crew from Painting All Sorts were fantastic.",
+   "who": "Kasi Jane",
+   "src": "Google"
+  },
+  {
+   "text": "Jimmy & Tom did an excellent job.",
+   "who": "Kevin Hocking",
+   "src": "Google"
+  },
+  {
+   "text": "They were quick, professional and left zero mess.",
+   "who": "Helene McCain",
+   "src": "Google"
+  },
+  {
+   "text": "The finish is absolutely flawless — you can tell they take real pride in their work.",
+   "who": "Ashleigh",
+   "src": "Google"
+  },
+  {
+   "text": "Jimmy answered his phone the first time I called, which is not common from Tradesman.",
+   "who": "Kayla Payne",
+   "src": "Google"
+  },
+  {
+   "text": "I would not consider using another painter in the future.",
+   "who": "David McIntyre",
+   "src": "Google"
+  }
+ ],
+ "rating": 5,
+ "reviewCount": 13,
+ "ratingSource": "Google",
+ "formExtra": [
+  [
+   "Inside, outside or both?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "18px",
+  "btnRadius": "999px",
+  "h1max": "76px",
+  "logoRadius": 18,
+  "headTrack": "-0.01em",
+  "headExtra": "",
+  "headWeight": "600",
+  "onBrand": "#FFFFFF",
+  "onAccent": "#2A1630",
+  "icon": "paintcan",
+  "fontsQuery": "family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600",
+  "headFont": "'Fraunces',Georgia,serif",
+  "bodyFont": "'Inter',system-ui,sans-serif",
+  "bg": "#FBF7F4",
+  "surface": "#F2E8E3",
+  "ink": "#2A1630",
+  "muted": "#6B5A6E",
+  "line": "#E6D8D2",
+  "brand": "#6D2E6B",
+  "brand2": "#2A1630",
+  "accent": "#FF8A65",
+  "headerBg": "#FBF7F4",
+  "headerInk": "#2A1630",
+  "overlay": "rgba(42,22,48,.6)",
+  "footBg": "#2A1630",
+  "footInk": "#C9B8C9",
+  "footHead": "#FF8A65",
+  "logoBg": "#FF8A65",
+  "logoFg": "#2A1630",
+  "layout": {
+   "nav": "pill",
+   "hero": "mosaic",
+   "stats": "ticker",
+   "services": "alt",
+   "why": "splitR",
+   "gallery": "tilt",
+   "reviews": "slider",
+   "hours": "cards",
+   "cta": "band",
+   "footer": "grid",
+   "pagehead": "image",
+   "decor": "blob",
+   "btn": "shadow",
+   "order": "C",
+   "eyebrow": false
+  },
+  "hero": "mosaic"
+ },
+ "phoneIntl": "+61428759376"
+}

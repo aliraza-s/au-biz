@@ -1,0 +1,246 @@
+{
+ "schemaType": "Electrician",
+ "street": "",
+ "formButton": "Send electrical enquiry",
+ "reviewsSub": "From Google reviews.",
+ "slug": "ttb-electrical-adelaide",
+ "name": "TTB Electrical",
+ "short": "TTB Electrical",
+ "tag": "Electrician · Northern Suburbs, Adelaide SA",
+ "ctaLabel": "Call Tim",
+ "formHead": "Electrical quote",
+ "reviewsHead": "What customers say about Tim",
+ "suburb": "Northern Suburbs, Adelaide",
+ "state": "SA",
+ "postcode": "",
+ "phone": "0411 741 949",
+ "topline": "Licensed electrician · Based in Adelaide's Northern Suburbs, servicing all of SA · 24/7 · Call Tim 0411 741 949",
+ "addressLine": "Northern Suburbs, Adelaide SA",
+ "area": "Adelaide's Northern Suburbs and all of South Australia",
+ "areaShort": "Northern Adelaide",
+ "areaText": "TTB Electrical is based in Adelaide's Northern Suburbs and services all of SA, including the Barossa Valley and the Eastern, Western and Northern Suburbs. Call Tim on 0411 741 949.",
+ "mapQuery": "Northern Suburbs Adelaide SA",
+ "seoTitle": "Electrician in Adelaide's Northern Suburbs",
+ "metaDesc": "TTB Electrical: licensed electrician in Adelaide's Northern Suburbs, servicing all of SA. Fault finding, repairs, installs and upgrades, 24/7 emergency service. Call Tim 0411 741 949.",
+ "ownerOrUs": "Tim",
+ "badge": [
+  "5.0★ on Google",
+  "24/7 emergency service"
+ ],
+ "hero": {
+  "title": "Licensed electrician for Adelaide's north.",
+  "titleHtml": "Licensed sparky for<br>Adelaide's north.",
+  "lede": "Domestic, commercial and industrial electrical work. Fault finding, repairs, installations and upgrades, with 24/7 emergency and after-hours service.",
+  "trust": [
+   "Licensed",
+   "24/7 emergencies",
+   "Senior card discounts"
+  ]
+ },
+ "images": {
+  "hero": "1621905251189-08b45d6a269e",
+  "heroAlt": "Electrician working on a switchboard",
+  "about": "1544724569-5f546fd6f2b5",
+  "about2": "1646640381839-02748ae8ddf0",
+  "aboutAlt": "Electrician at work",
+  "gallery": [
+   "1555963966-b7ae5404b6ed",
+   "1682345262055-8f95f3c513ea",
+   "1624397640148-949b1732bb0a",
+   "1700529289398-dd313f11c9cc",
+   "1660330589693-99889d60181e",
+   "1576446468729-7674e99608f5"
+  ]
+ },
+ "servicesHead": "Electrical services",
+ "servicesSub": "Homes, businesses and industrial sites.",
+ "services": [
+  {
+   "id": "faults",
+   "title": "Fault finding & repairs",
+   "img": "1660330589693-99889d60181e",
+   "short": "Electrical faults tracked down and fixed.",
+   "long": "Tim is skilled in fault finding and repairs, so power problems get found and fixed properly.",
+   "points": [
+    "Fault finding",
+    "Repairs",
+    "Clear communication"
+   ]
+  },
+  {
+   "id": "install",
+   "title": "Installations & upgrades",
+   "img": "1576446468729-7674e99608f5",
+   "short": "New work and upgrades done right.",
+   "long": "Electrical installations and upgrades, including power outlet and switch installation and relocation.",
+   "points": [
+    "Outlets & switches",
+    "Relocations",
+    "Upgrades"
+   ]
+  },
+  {
+   "id": "commercial",
+   "title": "Domestic, commercial & industrial",
+   "img": "1555963966-b7ae5404b6ed",
+   "short": "Experience across every type of job.",
+   "long": "A licensed electrician with domestic, commercial and industrial experience.",
+   "points": [
+    "Domestic",
+    "Commercial",
+    "Industrial"
+   ]
+  },
+  {
+   "id": "emergency",
+   "title": "24/7 emergencies",
+   "img": "1624397640148-949b1732bb0a",
+   "short": "After-hours and emergency call-outs.",
+   "long": "TTB Electrical offers 24/7 emergency and after-hours service. Senior card discounts are available.",
+   "points": [
+    "24/7",
+    "After hours",
+    "Senior card discounts"
+   ]
+  }
+ ],
+ "whyHead": "Why customers call Tim",
+ "whyText": "Five-star Google reviews for being reliable, professional and easy to deal with, at great prices.",
+ "why": [
+  "5.0★ Google reviews",
+  "Licensed electrician",
+  "24/7 emergency service",
+  "Senior card discounts"
+ ],
+ "galleryHead": "Electrical work",
+ "gallerySub": "Across Adelaide and South Australia.",
+ "faq": [
+  [
+   "Where do you work?",
+   "TTB Electrical is based in Adelaide's Northern Suburbs and services all of SA, including the Barossa Valley and the Eastern, Western and Northern Suburbs."
+  ],
+  [
+   "Do you do emergency work?",
+   "Yes. TTB Electrical offers 24/7 emergency and after-hours service."
+  ],
+  [
+   "Do you offer discounts?",
+   "Yes, senior card discounts are available."
+  ],
+  [
+   "How do I get a quote?",
+   "Call Tim on 0411 741 949, or send the form."
+  ]
+ ],
+ "aboutHead": "About TTB Electrical",
+ "aboutSub": "Tim, licensed electrician in Adelaide's Northern Suburbs.",
+ "aboutParas": [
+  "TTB Electrical is run by Tim, a licensed electrician based in Adelaide's Northern Suburbs and servicing all of South Australia.",
+  "Tim has domestic, commercial and industrial experience and is skilled in fault finding, repairs, installations and upgrades. He offers 24/7 emergency and after-hours service, plus senior card discounts.",
+  "Customers describe him as reliable, professional and easy to communicate with, with great prices. Call Tim on 0411 741 949."
+ ],
+ "valuesHead": "How Tim works",
+ "values": [
+  [
+   "Reliable",
+   "Turns up and gets it done."
+  ],
+  [
+   "Clear",
+   "Easy communication from start to finish."
+  ],
+  [
+   "Fair",
+   "Great prices, senior card discounts."
+  ]
+ ],
+ "contactHead": "Get an electrical quote",
+ "contactSub": "Tell Tim about the job and he'll get back to you. Or call 0411 741 949.",
+ "bandText": "Power problem? Call Tim, 24/7.",
+ "footerBlurb": "Licensed electrician in Adelaide's Northern Suburbs, servicing all of SA.",
+ "hours": [
+  [
+   "Hours",
+   "Open 24/7"
+  ],
+  [
+   "Phone",
+   "0411 741 949"
+  ],
+  [
+   "Area",
+   "Northern Suburbs & all of SA"
+  ]
+ ],
+ "reviews": [
+  {
+   "text": "Great price, professional, easy communication and fantastic work, will be making contact for any future work, thanks Tim!",
+   "who": "Lincoln Turner",
+   "src": "Google"
+  },
+  {
+   "text": "Tim is a very reliable electrician — professional, easy to communicate with, and offering unbeatable prices.",
+   "who": "CC N",
+   "src": "Google"
+  }
+ ],
+ "rating": 5,
+ "reviewCount": 3,
+ "ratingSource": "Google",
+ "formExtra": [
+  [
+   "What's the problem?",
+   "job"
+  ]
+ ],
+ "theme": {
+  "radius": "4px",
+  "btnRadius": "4px",
+  "h1max": "80px",
+  "logoRadius": 4,
+  "headTrack": "-0.02em",
+  "headExtra": "",
+  "headWeight": "700",
+  "onBrand": "#11140F",
+  "onAccent": "#11140F",
+  "icon": "plug",
+  "fontsQuery": "family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600",
+  "headFont": "'Space Grotesk',system-ui,sans-serif",
+  "bodyFont": "'IBM Plex Sans',system-ui,sans-serif",
+  "bg": "#F6F7F3",
+  "surface": "#E9ECE3",
+  "ink": "#11140F",
+  "muted": "#565C52",
+  "line": "#D7DBCF",
+  "brand": "#B6E02A",
+  "brand2": "#11140F",
+  "accent": "#B6E02A",
+  "headerBg": "#11140F",
+  "headerInk": "#F6F7F3",
+  "overlay": "rgba(17,20,15,.66)",
+  "footBg": "#11140F",
+  "footInk": "#A8AEA2",
+  "footHead": "#B6E02A",
+  "logoBg": "#B6E02A",
+  "logoFg": "#11140F",
+  "layout": {
+   "nav": "split",
+   "hero": "arch",
+   "stats": "pills",
+   "services": "bento",
+   "why": "band",
+   "gallery": "strip",
+   "reviews": "featured",
+   "hours": "mapbg",
+   "cta": "dark",
+   "footer": "simple",
+   "pagehead": "light",
+   "decor": "lines",
+   "btn": "arrow",
+   "order": "D",
+   "eyebrow": true
+  },
+  "hero": "arch"
+ },
+ "phoneIntl": "+61411741949"
+}
